@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T20:22:49.856Z",
+ "updated": "2026-12-11T21:36:40.680Z",
  "errors": [],
  "news": [
   {
@@ -72,7 +72,7 @@
    "h": "David Moyes rules Christian Norgaard out for months and says Everton knew of Achilles injury",
    "src": "Liverpool Echo",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLXlmTkhvclRaVGNHeG9OUHFtcHF4a25MWE01QlNoT05reFVEWWYtLWIzRHJsQ3dYR1F2S0hXZ2xHWTBTaTcxdW5idUQ2N19CVTZpMnZaVXVkeXVkVHpkNVVJVk5FalYwT2cweVFKbmNFOFE1Xy1zVEc3dDJTR3VlRGRady0wTGxrVmxnMVJMOGNIT1RsV24xLWhxMGEtc1gtdVNMZHUzaExKUQ?oc=5",
-   "iso": "2026-12-11T14:39:00.000Z"
+   "iso": "2026-12-11T14:45:33.000Z"
   },
   {
    "h": "The opposition lowdown: Leeds United",
@@ -88,6 +88,14 @@
   }
  ],
  "gossip": [
+  {
+   "h": "Trent Alexander-Arnold: Jose Mourinho reaches decision on selling Real Madrid flop to Liverpool in January",
+   "src": "TEAMtalk",
+   "url": "https://www.teamtalk.com/news/jose-mourinho-trent-alexander-arnold-real-madrid-sale-decision-fabrizio-romano-update",
+   "iso": "2026-12-11T12:08:00.000Z",
+   "s": "Fabrizio Romano has revealed Real Madrid manager Jose Mourinho’s stance on selling Trent Alexander-Arnold, amid interest from Liverpool to bring the right-back back to Anfield. TEAMtalk’s transfer…",
+   "tag": "RUMOUR"
+  },
   {
    "h": "There's a chance he'll leave: Fabrizio Romano shares concerning Liverpool contract update on Alexis Mac Allister",
    "src": "Yardbarker on MSN",
@@ -151,30 +159,22 @@
    "iso": "2026-12-11T03:57:00.000Z",
    "s": "In an ideal world, Liverpool would be looking at options like Lamine Camara to bolster the midfield in January.However, David Ornstein now reports for The Athletic on X (formerly Twitter) that Monaco…",
    "tag": "TRUSTED"
-  },
-  {
-   "h": "Trey Nyoni: How Liverpool midfielder has become integral to Andoni Iraola's side",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/13621935/trey-nyoni-how-liverpool-midfielder-has-become-integral-to-andoni-iraolas-side",
-   "iso": "2026-12-11T03:52:00.000Z",
-   "s": "Trey Nyoni is now a key member of Liverpools midfield; 19-year-old has already made more appearances than all of last season and is set to start again in the league against Leeds; follow Liverpool vs…",
-   "tag": "TRUSTED"
   }
  ],
  "inj": [
+  {
+   "h": "Liverpool vs Leeds United Premier League game preview: Team news and injury latest",
+   "src": "GOAL",
+   "url": "https://www.goal.com/en-gb/news/liverpool-v-leeds-united-preview-team-news-injury-latest/blt02fb38e6a466520c",
+   "iso": "2026-12-11T13:00:00.000Z",
+   "s": "Find out where to watch Liverpool vs Leeds United in the Premier League at Anfield, with team news, recent form, head-to-head record and the latest standings."
+  },
   {
    "h": "Virgil van Dijk & Gravenberch - Liverpool's injury news, suspensions & availability for Leeds Premier League clash",
    "src": "Khel Now",
    "url": "https://khelnow.com/football/liverpool-injury-update-leeds-premier-league-clash-202612",
    "iso": "2026-12-11T10:55:00.000Z",
    "s": "Both teams will attempt to use this information to help prepare for their forthcoming Premier League match to try and secure vital marks. Whilst Liverpool will be looking to get Van Dijk and other key…"
-  },
-  {
-   "h": "Liverpool vs Leeds United: Team news and predicted lineups",
-   "src": "Last Word On Sports on MSN",
-   "url": "https://www.msn.com/en-au/sport/football/liverpool-vs-leeds-united-team-news-and-predicted-lineups/ar-AA2jmL2N",
-   "iso": "2026-12-11T06:51:35.000Z",
-   "s": "Last Word on Sports brings you the latest team news and predicted lineups for the Liverpool vs Leeds United match at Anfield on Saturday. Andoni Iraola’s Liverpool need a positive performance after…"
   },
   {
    "h": "David Moyes rules Christian Norgaard out for months and says Everton knew of Achilles injury",
@@ -191,18 +191,18 @@
    "s": "Liverpool head coach Andoni Iraola provides an injury update on Virgil van Dijk ahead of Saturday&#039;s Premier League meeting with Leeds United."
   },
   {
-   "h": "Is Virgil van Dijk injured this weekend? Premier League injury update",
-   "src": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/articles/virgil-van-dijk-injured-weekend-124742671.html",
-   "iso": "2026-12-11T04:47:00.000Z",
-   "s": "The Dutchman didn't train on Thursday, having sustained an issue with his knee, and with Liverpool having dropped points in their last two fixtures – against Porto in the Champions League and Chelsea…"
-  },
-  {
    "h": "Andoni Iraola Liverpool press conference RECAP - Virgil van Dijk, Ryan Gravenberch injury latest",
    "src": "Liverpool Echo",
    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-liverpool-press-conference-35041528",
    "iso": "2026-12-11T04:41:00.000Z",
    "s": "Andoni Iraola will be facing the press at 11am ahead of Liverpool's Premier League clash with Leeds United on Saturday afternoon…"
+  },
+  {
+   "h": "Iraola gives Van Dijk injury update ahead of Liverpool vs Leeds",
+   "src": "The Independent on MSN",
+   "url": "https://www.msn.com/en-us/sports/soccer/iraola-gives-van-dijk-injury-update-ahead-of-liverpool-vs-leeds/ar-AA2jlGcB",
+   "iso": "2026-12-11T03:57:20.000Z",
+   "s": "Andoni Iraola gives Virgil van Dijk injury update ahead of Liverpool’s clash with Leeds - Liverpool captain and defensive mainstay Van Dijk missed the Reds’ 2-1 defeat against Porto in midweek…"
   },
   {
    "h": "Virgil van Dijk injury update with three Liverpool stars ruled out of Leeds clash",
@@ -256,7 +256,7 @@
    "h": "Sunderland v Liverpool"
   },
   {
-   "iso": "2027-01-09T15:00:00.000Z",
+   "iso": "2027-01-09T17:15:00.000Z",
    "comp": "FA Cup",
    "home": false,
    "h": "Nottingham Forest v Liverpool"

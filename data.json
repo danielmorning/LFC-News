@@ -1,122 +1,51 @@
 {
- "updated": "2026-12-11T12:42:31.710Z",
+ "updated": "2026-12-11T13:00:51.589Z",
  "errors": [],
  "news": [
-  {
-   "h": "LFC 25/26 Home, Away & Third Kits Badge",
-   "src": "Liverpool FC",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWFVBT2d3WHB2OWRoOTJZcHJmM3NTTmZEUzRycEhoWUJnV0ZXQUNwOFNPOEhDOTh2eV9zb1lEeW9qeTdseGJIX3kybk5TMV9pbU0tenpjTURSazZRZVJJZnhfMXNLbE5GUG1mdVl2dWV0S3FHYS1JRTlUazVfN21qWXMwSQ?oc=5",
-   "iso": "2026-12-11T12:34:56.000Z"
-  },
-  {
-   "h": "Liverpool to face Villarreal in Youth League Round of 32",
-   "src": "Liverpool FC",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQa0VOSmJOeURtbzRwcDYxb1NlQnZ1RmtEbVhRdUNOc29oc3RQaEYyQnNJdXZ6QlpfakNMWVpQUHB1aTY5S2h3V19UU1lBSy1PUlQwSDJRSURMRm9qcC1SVWs3S2JqeUtLSnJPeTl5Q3o4U1BkZFA2WVdHa2dnTWNuUzExb0ZhWFNlai1kWXMtVXVKbVlVSXc?oc=5",
-   "iso": "2026-12-11T11:24:16.000Z"
-  },
-  {
-   "h": "Video: Liverpool's 10 best Premier League wins against Leeds United",
-   "src": "Liverpool FC",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV2llc3d6VlN4c1RJT2dMc05oWmlCMDJrS2E4NnNnbXlQZWVEbmo1UkFETE90VU1pQ1N5MC1VVVFOdEhjUzRrOVRPYi1UempwdTVJNEp6X0F4NFltN1REWWQ4djNKOVlwb1JGUVgxbzl3Nk9fYWhCcE8wamJRNEpTWmM1bHRWUm1ZX1BmamI1bzBHNWlYTmtfVWp3?oc=5",
-   "iso": "2026-12-11T09:21:11.000Z"
-  },
-  {
-   "h": "Kostas Tsimikas: Porto defeat hurts - we've got to work harder, all together",
-   "src": "Liverpool FC",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU002SlR3WVNVRVJ3WERULXlCdzJiT0k5c3VlbGZMV3I4RmJRZXZ3MHZZZVpFaURjbzM5dlFNUzI3VHpOYk41UGNlQzgxVUtpQnBYUjhmb1NvbERvMHBOR3dIMGdvdUs0UFplSlFycHBpYTVMZHppSTQzSlE3MmpWanRoZU1QSHp0VWtzUFUycnJRem9vb2lFT2VNbUE3T2hoUWc1ZWktNA?oc=5",
-   "iso": "2026-12-11T08:58:14.000Z"
-  },
-  {
-   "h": "11am GMT: Watch Andoni Iraola's pre-Leeds press conference live",
-   "src": "Liverpool FC",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaHJjb0Y2NzBNcGNCenNSalkzeFJwdWFmU3RzbU1IM3N6S0JDZFpUZnJ6TWh6V2pqcGhSeG1jVmRZOHdmUnFXVEtTSTUwMUl2c0xDSjRPMjVjakY2NFh2MnRZUHkwT3hTZ3htSmotelhKMm9sM3FpU1JlNzVVWmJJblB3NzBBdVpkN3JIS1VhYzNpcGxOMjdR?oc=5",
-   "iso": "2026-12-11T08:58:14.000Z"
-  },
-  {
-   "h": "Pre-match stats: Liverpool v Leeds United",
-   "src": "Liverpool FC",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTC1hZERRc251UjFWa1hmUDk4NnQ2MlR6UENCNWlVSTBfSkMzMjN0N3RLelRfZl9GRmdaaE9wblk5ZER4dS1hVkhmVkRNclBpdnowQV9udktRTnkzT2VxVTQ3T0NaUmJ5X0Q4bjhQUWRVSWY0M1BuZTNQc0c3MWdSQ1pEaVpyYzduVmt0TVl4VmI3UQ?oc=5",
-   "iso": "2026-12-11T08:37:39.000Z"
-  },
-  {
-   "h": "\"Fobbed off\" MPs demand action as Kirkby waste site remains after whole year",
-   "src": "Liverpool Echo",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQd3BuMUw5QmJBZzc3Nzk2WnBnZi1QMkNrcDBIUHJheko5OURNdjFTVVE1anBYLVZWa2lkekFVUElseTdVZWdhVlBLay1RN0l6enVWQThobjZfM3VKU250RldzOVdONDY4R3ZPZWhrc1RpMklZV1VCUzV0d05GSkozNGhsX0x5Yk9uRkNyUVNfQjNibVHSAZgBQVVfeXFMT09lbzFfUExzdU9qSnhHdEo4NGVGTGtUTkRzUFJJTGJCMXp2OFFrVXI0TGpweGhtSG5Sd3hoQ1RxU1F5UFV0NzhGa1lWQlhYTG01VlZiN0xlVF82QUxIZXpZYzFRSVN5OFFfbFBzQzZ0U0VvLTZOekN4dVVMM1pNemJnVGtaTW5IbF8wT2U5OXlYV19iTDRNajg?oc=5",
-   "iso": "2026-12-11T07:00:00.000Z"
-  },
-  {
-   "h": "Andoni Iraola could take Liverpool to next level with January transfer swoop",
-   "src": "Liverpool Echo",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdlJLWWRuQ05sQm5IUHZtY1h0OHA2NE10SmtZMWRVblZHeWkzU1hRVkwteWhTa05mM0pST2oxTGF1UHFfRHNPQm5oRTFOYVNyUFZPRWdHVHBNZ24xVkJFSDJRYUZmMEFmbDBUWHotR3VXbjRKVWl4d3BoY1NCM0RqMVpBUGtFYUUzVmM4M2VJbWJwZUtDaEp0OUVYZ0dWMkFUMHE2TjFiWdIBrAFBVV95cUxPSkwycnJuRjg2bks0U0NZMFhJRG9UaUxwZHBWSVF0cE9BNzlmdUtHSExfRDlpUWVZLUJkQnowWXJfak9wQkV0US1yMVFhRGxsdl9yWk5qU19kd05Uam9DTUo4WExRMFNkOGVVYmM5U1RyR2JDV2FSbElvbGMtOTZvclNONmdUNEUxZ0MtZlk0MUFBUmpJNk9veXB4SGhwLUN3RjhLbXdrdVdsdk9j?oc=5",
-   "iso": "2026-12-11T06:00:00.000Z"
-  },
-  {
-   "h": "Will Lankshear transfer stance emerges after Everton interest and David Moyes January admission",
-   "src": "Liverpool Echo",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR0M1b3RySEUzZXVoeXVlUTVCSGZUMVpLWkhaRUdYNWlYRkRBeGhMZFVfTldjZ1lqV1NZWjc0UEUxNXpKU2JXakV0RVFmWmt4b1NvRnZhQ1k5Z3NzbXoxYlotNzd0OGE3ZGpfMnBCVEFGSzhwajRNU2xiOVRXNUNnRC0tQWRzeXdIUGZhd3BZNnIyc2otYjB5bnFKWGRhZ1pxbGthMXNzZ1lsczBIbEHSAbMBQVVfeXFMUHNldG1hWjF3eFhMMXB2WDhvZ0tyS1hnZHhwVm84QXliZ1dTX1dGN2d0MTY1NXh3bzFqTFh5bXJSMkJpalR6NGFvVC1ma0VOQlhzZHE5dTlHOUYxSEEtd2tabHl4SS1naFNyUjBQRUNzd1k2UWdzWWVTb0VuWHpTR3JLLW9zQjBaUGpRVTVRMkFTZmlZZ0dXVFR1TXhxTDNZMGI1eXhQd3pmTUlOdnBOT3VJRjQ?oc=5",
-   "iso": "2026-12-11T06:00:00.000Z"
-  },
-  {
-   "h": "Andoni Iraola's pre-Leeds press conference",
-   "src": "Liverpool FC",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FWkpCX1U4WUZRdVZSdDlKZE5wNE9Na3pldF9FMVdIVDU4aE1VdmFKdG9fWXNPS0hNaXdqRkpfZnJMZWJYbGJuTDZXQUZ1Y2FxbFhQX3VRUk82dlc1SWktMlhNQ2dybHNOc2wzNEdXMWNLcTBIek84RDROVXR0dms?oc=5",
-   "iso": "2026-12-11T05:55:07.000Z"
-  },
-  {
-   "h": "Southport man is back in jail just one month after being released",
-   "src": "Liverpool Echo",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdmdrWEZyUC1GVXhnblNGdEF6UmRlUFpmcGViSFY0bVhyTmExZlg2Sm4ya043ekFkaVVTb005alRWRWdkcUxLa2doN0dVdHFISnNTQTlLNHQtY2NfMXk1dXlBcnZ2ZzIxU0lXdXdOX2N0bXFMSmdEbHNXNkNkNU96ZmJraXc5VEJaNjhsZ1dkSXpSaEJXeXFaZw?oc=5",
-   "iso": "2026-12-11T05:00:56.000Z"
-  },
-  {
-   "h": "Carlo Ancelotti has already exposed brutal Everton truth as damning Friedkin Group verdict issued",
-   "src": "Liverpool Echo",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYmtyQUhHbktlNi1lVjQyNFBMcDZtUlhROFVjbUdFcDJ1SmE3dzI3dzFQMTQxbW53eEZmai1xVVZCZ3JuRDhQeFhjMkRkeTRvajdoZHY3bUJ0dW1ObER5NVYwYThwdWlCbzFPanZfYzJHZW5DU1BKZDJ4emVkaUpvZTB6TkpnMHZITi0tcTlobzRBTjUxWnVLMVpMSlNveUNwbm5wc1g3dUNjdTRr0gGyAUFVX3lxTE1CTjdTdGowcmE0amdQUEU4ZVZyMWZNNnM1eUlrVEdONTFBcFlkRUplYnZaTDhiVk1tbG5VRjJ5c1ZLTG42c2pSdFFsendKUkNETEhyb0t6Si1hel9rSUozUVlSOF9hMW9MajQ4bnFDVGZxZEJaWWNRaUIxSlhkUl8tdmNHRTRNeVhLRWoxbVMyM204YjBaa1J2TVNqVF8xMGV1ZEhKUFl5STdSX24yaV96ZGc?oc=5",
-   "iso": "2026-12-11T05:00:00.000Z"
-  },
-  {
-   "h": "Aigburth woman found husband on floor of Royal Hospital in 'pool of blood' after fall",
-   "src": "Liverpool Echo",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUi1lR1l0bkNBTDMyT1czVmgtcXpXM0lfakJtQVJNOVlLcmhzU3NNdEt4ZnlHd1BvaFFySlA3UnRpc21LVThVaHJDMTRJcDI0S3FrcUhaWTlvZkxzQVh0eURpV3BxMWl2cXRMdlA2LVMwUWZQUjB4NEMyMGVfTXN1ZXFoZlJIdEhuZlg2LThjNU9RTjRMV2x1Um1nQdIBoAFBVV95cUxNSGk5amU3TER0QXFhSVVuZEhSbUtqeWxZbU90XzdPWU96NFVGRDNPOXpIWXN0dkd0RzB5VnF0N3BMOHpuZFVRMmROOXVaZmo5X2FpX0Q1WjNZdHJGdkY3dWp6SmFLVnJEQkpJdVp2ZjdjS05NYm0yeGlkeHRjSGNjbXlRcmI4X05OZFJpeHVEekd4c3B1VUtDRkFrU3NoYnZQ?oc=5",
-   "iso": "2026-12-11T05:00:00.000Z"
-  },
   {
    "h": "Jeremy Jacquet interview: Liverpool defender reveals why he's settled into life at Anfield so well, including the help from Virgil van Dijk",
    "src": "Sky Sports",
    "url": "https://www.skysports.com/football/news/13622648/jeremy-jacquet-interview-liverpool-defender-reveals-why-hes-settled-into-life-at-anfield-so-well-including-the-help-from-virgil-van-dijk",
    "iso": "2026-12-11T03:49:00.000Z",
    "s": "Jeremy Jacquet speaks to Sky Sports Sam Blitz about how hes settled in so well at Liverpool; the French defender has formed a promising partnership with Virgil van Dijk, who has helped him settle in…"
+  },
+  {
+   "h": "Virgil van Dijk in race against time to face Leeds as Andoni Iraola delivers new update",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/virgil-van-dijk-race-against-35042274",
+   "iso": "2026-12-11T03:47:00.000Z",
+   "s": "The Liverpool captain sat out training on Thursday afternoon and Andoni Iraola says he is being managed 'day to day'"
+  },
+  {
+   "h": "Andoni Iraola Liverpool press conference LIVE - Ryan Gravenberch injury latest, team news",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-liverpool-press-conference-35041528",
+   "iso": "2026-12-11T02:39:00.000Z",
+   "s": "Andoni Iraola will be facing the press at 11am ahead of Liverpool's Premier League clash with Leeds United on Saturday afternoon…"
+  },
+  {
+   "h": "Liverpool transfer news LIVE: Alex Mac Allister contract talks 'stall' as coach drops exit hint",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-january-transfer-news-live-35040519",
+   "iso": "2026-12-11T01:01:00.000Z",
+   "s": "Liverpool are all set to clash with Leeds United in the Premier League on Saturday, but the Reds continue to pull transfer strings behind the scenes…"
+  },
+  {
+   "h": "Trey Nyoni: How Liverpool midfielder has become integral to Andoni Iraola's side",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/news/13621935/trey-nyoni-how-liverpool-midfielder-has-become-integral-to-andoni-iraolas-side",
+   "iso": "2026-12-10T23:03:00.000Z",
+   "s": "Trey Nyoni is now a key member of Liverpools midfield; 19-year-old has already made more appearances than all of last season and is set to start again in the league against Leeds; follow Liverpool vs…"
+  },
+  {
+   "h": "Liverpool must do business in January transfer window - Andoni Iraola has been left short",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-must-business-january-transfer-35040291",
+   "iso": "2026-12-10T21:01:00.000Z",
+   "s": "Our Liverpool FC fans' jury deliver their verdicts after the disappointing defeat at Chelsea was compounded by a late loss at home to Porto"
   }
  ],
  "gossip": [
-  {
-   "h": "Liverpool could hijack Bayern Munich deal to instantly improve fullback positions – opinion",
-   "src": "The Empire of The Kop",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOME11dk5yYXUtM3JpRnQ4NlB0S3N3LVlrc1U4V2phMEZUSjA0a0VKTkU2bk1KSGJsSW9HeHd0UVE3MGhFZU1pNzNsWk1JWl9UVlp2LUdLRGRhUWNfY0V6ZVNyTGwzY0t0bFA4ekc3MC1kU2tuQWVZZUxFOHN0SjJMVzRyWVloaGxmcUdTczMwam5WenFEbUh3amNmbXZlVTZIYUdSc0p4dEtyaTM0dlB2WnpqNUNyZUdfaXRiVzhHUC1nQdIBxwFBVV95cUxNZG9kVWR6aG53MmdDMDFsQ2cyRTBFZVBNRnRNU1ZkMXFSU1dwSVdKOFBuZDhxc3lUZWMxUEdaSFZKcjZnT1hXWHp3OEpZVzB5RDNXbWRNVWlCVXJsZ0xnRjk1UmZiYS1YQVZSYVlfaE9Ic1dsb21Gc002OXAzRGpiNjNzRUpfTVlPUzhRaF9DZ2RnRVFXc3hIcWpBVDZoSWt6cGI5OVUwWWJIVXhLN193NVFvc0l1OEhBQmNEa3dHaTZUTTJXUmw4?oc=5",
-   "iso": "2026-12-11T11:01:13.000Z",
-   "tag": "RUMOUR"
-  },
-  {
-   "h": "Fabrizio Romano Transfer News: Vini Jr latest, Liverpool talks, Richarlison to Man Utd?",
-   "src": "FootballTransfers.com",
-   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQMU84a0lDU0JnLTZTdGJpTDJJWGRtLTZlNXMxeTdNR3dzNEdmQzd2VW5rUTg0NlAtb3BFUnpHVVhQczVZOTV5bnNLX3o2ZkhMdmRxSWVyREhlVmMyWTFnV2pDSnpvdFh3R3BZTER4QVh2NTJKaGtlZnpUY2lHbzFDTjVhNDZQc0xaU2pVRTk0eHlQSGJEbGp0NXpOQlZUa3htSGgtOS03NzZvSS1vMUNiR1cyTVdobXV3OWFyS2pUU1oxbXBoUTFKbWR5RGp3UUQxaWRjM3dNa19TRDZlR1BuY0pqdzdsLTdUYUVYenM4R2FISmYxSlk4c191UjZNRXpPY05naXhBZDY?oc=5",
-   "iso": "2026-12-11T09:55:00.000Z",
-   "tag": "TRUSTED"
-  },
-  {
-   "h": "Lamine Camara struggles against Brighton as Liverpool fans issue transfer concern",
-   "src": "Liverpool.com",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZDRVU2NjSlNrMDhVZkU5VG1aYW1sOC1RdXV4ZDd1VEtGdExtVWNsbzdhLWZYaU12RDlXQkVTVlhnSnlHdEdKT0pEbkVKdHMxNm5qWHhydHhDVkd4YW9JWXdzSkdpeDYxa2hiSG1nQVQ0eU9PTTEwN3B1cUFQVzlVM2ZzUFNfSS1fYnRHMFIxWENkZ0g3WTFXYmZsMEFIMEtI0gGmAUFVX3lxTE5KNkhUdndJTXhfSnpqeVVpNllmaEw0b3FyeHE4akpncDE1dnJMUUdFNHljZFBkaVl5SEpJODRFQm44UEUtVGZmS3hBTzJfZ2ZvVGNBU0N2ckFNamVJUGo3d3VWQ3h0UnlHcGtNUVM2NldjY1FjR2lvdlVMcjJrSUtKRUE2RWY1SERjSWZCem9mYnJJVkhjTWk4WllfRmJwV1dXZEFjc2c?oc=5",
-   "iso": "2026-12-11T08:48:28.000Z",
-   "tag": "RUMOUR"
-  },
-  {
-   "h": "La Liga duo keeping close eye on Liverpool star’s transfer situation",
-   "src": "CaughtOffside",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQ2VtdTc1eENUajNmTFhQSC1iVkdXZDdUQVJzYV9ESVdIV2NfNDhvMTB2Sk1yd2l4UXlsOEx6eU1SQ2dSeGZCUVBJZHJ2dHN6WV9uY0c3U19OTjd4Zk4tZDEwSEk1akZ5MUFxTWVQUktLLTRrNVFNalpTNkwyN0s2TEluN2k4Unl5ekRLRkN3Z0xQTDVYSDgwYnFtYnE0dXFCQUxIS2xja9IBrAFBVV95cUxPeGpxMU95SXJPZ015QzJ3V25zVVowMUZUQnNnWWVUcFRJWXBVZGtNeF90Vm11azZpMUwyajk3WjUtRUJxdlplNXlRaUx1SVp1ZUprREdYSlVnWThvN3FYbHJRSnluWjYyMG00WVJXTF9YaF9vMG1EeWFFYUZDdU9qSGREVmNocGNJbmxnZ0tMSTAtTmd3aWFDMnZNcFBHemVqN1dGUDJobVktVjQ5?oc=5",
-   "iso": "2026-12-11T06:06:11.000Z",
-   "tag": "RUMOUR"
-  },
   {
    "h": "What David Ornstein has now heard about Liverpool & Lamine Camara transfer",
    "src": "Yahoo Sports",
@@ -131,13 +60,6 @@
    "url": "https://www.skysports.com/football/news/13622648/jeremy-jacquet-interview-liverpool-defender-reveals-why-hes-settled-into-life-at-anfield-so-well-including-the-help-from-virgil-van-dijk",
    "iso": "2026-12-11T03:49:00.000Z",
    "s": "Jeremy Jacquet speaks to Sky Sports Sam Blitz about how hes settled in so well at Liverpool; the French defender has formed a promising partnership with Virgil van Dijk, who has helped him settle in…",
-   "tag": "TRUSTED"
-  },
-  {
-   "h": "Andoni Iraola faces major Liverpool left-back decision as changes to be made in attack",
-   "src": "Liverpool Echo",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZnVfMlI2dGZiY3ZmUlF3ZnhVQzg1TlFHX01HejlZYTNjOFdvbmpNRHEtSjRncDV2RU0yZFV0S2NkdFBVU3pqaG53ek1oaEV5VnNrNXJybGhCRDVaQjlvdndsYmc3T2RZUE1pSHFCRUpvbzd3VUM1QVMyLTVsaGFmMmgwdTFBX2ZFeS1aUmc5TUFfNW5tWE05N3pWdm84b2dwQl9FYnB1czXSAa4BQVVfeXFMUEQ5eFlTcDYzSHkwdEQ3TDl0R2Zob01XMDFpVEZqRERmbXhWWW83cmR0WUlBZ1U1X2NvQ2pfX29NN2VBYXB0YVcycjNUTjJqdlltRGs1ckYxLVZlN0JVaTM1cm1senMwNWxPWEp6aXBEUDBsaGF4MjVIZkU3TlpYWVNGcWFlXzRGWHRId1BzOTZGQWQ3al91bG1ydlhBVjA5ZF9selJ3WElzN2pleXpB?oc=5",
-   "iso": "2026-12-11T01:05:18.000Z",
    "tag": "TRUSTED"
   },
   {
@@ -157,13 +79,6 @@
    "tag": "RUMOUR"
   },
   {
-   "h": "Romano reacts to Alexis Mac Allister exit bombshell as Liverpool stance revealed",
-   "src": "TEAMtalk",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY2t1YThYTnozNVYzNXJsb0Rlb05nWUczd0pyZUkzb2lhWWs2NDJjYVRxN0F0Slo3S2JVMGg1QlNET2ZsOVBTVGJyYzhjbldxWldrcEJWdkxGYVNCRnJNUHY2cDVTLTg0aGN5Z1Fjb2c1dnFaR21vc1U4T0J5ZGlYWGhtNERGNGdYQUk5STVUSmtaU1BveHYyWEtwT0JDTVBRZS1hdXNR?oc=5",
-   "iso": "2026-12-10T23:28:11.000Z",
-   "tag": "TRUSTED"
-  },
-  {
    "h": "Trey Nyoni: How Liverpool midfielder has become integral to Andoni Iraola's side",
    "src": "Sky Sports",
    "url": "https://www.skysports.com/football/news/13621935/trey-nyoni-how-liverpool-midfielder-has-become-integral-to-andoni-iraolas-side",
@@ -178,47 +93,37 @@
    "iso": "2026-12-10T22:00:00.000Z",
    "s": "Lamine Camara was on the verge of signing for Chelsea on summer transfer deadline day but he is now also of interest to Liverpool…",
    "tag": "TRUSTED"
+  },
+  {
+   "h": "Liverpool must do business in January transfer window - Andoni Iraola has been left short",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-must-business-january-transfer-35040291",
+   "iso": "2026-12-10T21:01:00.000Z",
+   "s": "Our Liverpool FC fans' jury deliver their verdicts after the disappointing defeat at Chelsea was compounded by a late loss at home to Porto",
+   "tag": "TRUSTED"
   }
  ],
  "inj": [
   {
-   "h": "Liverpool XI vs Leeds: Confirmed team news and predicted lineup",
-   "src": "London Evening Standard",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQOWl6WnJleUZXaDVqRkZXNHJwMkhrX2tsNHBIbzZJdm1VTVd0Uk5UdnJRZUFjd1BKYTdIV3RZMVZfM3YyNkhfYXJ5SmthZWYzMGpZT2ljY3B5cDRFQk04NkVBQWpwUFpuN2xmR3ZIcjVsNTk3LUVya1lxUmFIaUhvQUlMSUx1Q3N5SHFzZUVDckJnTDF2TjE4ZTQyUVFUcGFRWlVWUmZiellfNzRmNWNISUFKUDNCZGJzMUVmaXRkQjJWcG1KdlpzeVRJbVVDbHV0cXgzcEdkQ0FXdV9DRjJ3?oc=5",
-   "iso": "2026-12-11T12:27:19.000Z"
-  },
-  {
-   "h": "Virgil van Dijk in race against time to face Leeds as Andoni Iraola delivers new update",
-   "src": "Liverpool Echo",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTzE0cGo3dkNneGF0Q0xUbkp3eDdxa3p3dklpMVYyOFI3dWh5NmZnOTkxSk1waVcxek42STFDelludERnNTdhWUdoOW01VDBUczRCSDcwSjdtY2REWXV0SUVYZlBwMTZob3ZLQWFabjMyb1BPaWMwT3c0YkdIaV9aeGtNR19YNXAyLV9fcTNHSEZEaWpSWngwbWw3dW1xOTjSAaQBQVVfeXFMUE8xLTRrclRnRHpHR19pNndKS2hLU09FMklEZGlJalNlQnN3aUpMUkdHSXVLaWxzbTZza3phSnRhS2RLVjRCaXN2MGpiRUVBSS1vRmRPQUFLTmRsUnUyNnNCR0ZFemkwbzZxODBTLWdwcEl6NlN0MVhwcVN2akc1eXFyZ2hjZGRVQVpTRjB6cF9peWZ5SVVDYUVVT2hvNVBHWGFGWUE?oc=5",
-   "iso": "2026-12-11T11:47:00.000Z"
-  },
-  {
-   "h": "Liverpool vs Leeds Lineups and Team News: Van Dijk Doubt, Nyoni Has to Start",
-   "src": "The False 9",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVndFSHRDeklSQllhME9JZU9VYmZFVGlsMnFkaU1WTDYzMHBUeDZRdFZyMGtHRV8tZVZnZExKSlZQbnVySkxiWTZOaG1aRjRfWTAtNEhULWpoeGdxUS1VcnpOcDNfdnAtcXlURVplMjQ2R2hicV9YeUdmVHhDMXNVZW5MX2w1TzdRdm9Odl83NXNDMXNPaTRZd01jX2kycW8?oc=5",
-   "iso": "2026-12-11T04:42:14.000Z"
+   "h": "Iraola gives Van Dijk injury update ahead of Liverpool vs Leeds",
+   "src": "The Independent on MSN",
+   "url": "https://www.msn.com/en-gb/news/other/iraola-gives-van-dijk-injury-update-ahead-of-liverpool-vs-leeds/ar-AA2jl7fq",
+   "iso": "2026-12-11T04:16:31.000Z",
+   "s": "Andoni Iraola gives Virgil van Dijk injury update ahead of Liverpool’s clash with Leeds - Liverpool captain and defensive mainstay Van Dijk missed the Reds’ 2-1 defeat against Porto in midweek…"
   },
   {
    "h": "Virgil van Dijk a doubt for Leeds United match as Andoni Iraola provides knee injury update",
-   "src": "GOAL",
-   "url": "https://www.goal.com/en/news/andoni-iraola-virgil-van-dijk-injury-liverpool-leeds-united/blte90ea138559c3a43",
-   "iso": "2026-12-11T04:09:00.000Z",
-   "s": "Liverpool manager Andoni Iraola confirms Virgil van Dijk faces a late fitness test for knee discomfort ahead of Saturday's Premier League match against Leeds United."
-  },
-  {
-   "h": "Andoni Iraola gives Virgil van Dijk injury update ahead of Liverpool’s clash with Leeds",
-   "src": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/soccer/articles/andoni-iraola-gives-virgil-van-115720147.html",
-   "iso": "2026-12-11T03:57:00.000Z",
-   "s": "Andoni Iraola says Virgil van Dijk 's fitness is being assessed on a \"day by day\" basis with the Liverpool skipper's availability for Saturday's clash against Leeds in doubt."
+   "src": "GOAL on MSN",
+   "url": "https://www.msn.com/en-us/news/other/virgil-van-dijk-a-doubt-for-leeds-united-match-as-andoni-iraola-provides-knee-injury-update/ar-AA2jl4Wp",
+   "iso": "2026-12-11T04:09:47.000Z",
+   "s": "Liverpool face a nervous wait over Virgil van Dijk's fitness ahead of Saturday's Premier League clash against Leeds United. Manager Andoni Iraola has revealed the defender missed training due to…"
   },
   {
    "h": "Virgil van Dijk injury update with three Liverpool stars ruled out of Leeds clash",
-   "src": "Metro on MSN",
-   "url": "https://www.msn.com/en-ca/sports/soccer/virgil-van-dijk-injury-update-with-three-liverpool-stars-ruled-out-of-leeds-clash/ar-AA2jlDYH",
-   "iso": "2026-12-11T03:44:47.000Z",
-   "s": "Virgil van Dijk remains a huge doubt for Liverpool’s Premier League clash with Leeds United this weekend. The Netherlands international picked up a knee problem during last Saturday’s 3-0 defeat to…"
+   "src": "Metro",
+   "url": "https://metro.co.uk/2026/12/11/virgil-van-dijk-injury-update-three-liverpool-stars-ruled-leeds-clash-29846127/",
+   "iso": "2026-12-11T03:45:00.000Z",
+   "s": "Virgil van Dijk remains a huge doubt for Liverpool ’s Premier League clash with Leeds United this weekend. The Netherlands international picked up a knee problem during last Saturday’s 3-0 defeat to…"
   },
   {
    "h": "Andoni Iraola reveals Virgil van Dijk injury latest in new Liverpool update",
@@ -226,6 +131,13 @@
    "url": "https://www.standard.co.uk/sport/football/virgil-van-dijk-liverpool-fc-injury-update-b1308648.html",
    "iso": "2026-12-11T03:19:00.000Z",
    "s": "Liverpool boss Andoni Iraola has delivered an update on Virgil van Dijk ahead of the Premier League clash against Leeds. Van Dijk, the Liverpool captain, was a surprise absentee from the matchday…"
+  },
+  {
+   "h": "Andoni Iraola gives Virgil van Dijk update amid Liverpool injury doubt for Leeds",
+   "src": "Liverpool.com on MSN",
+   "url": "https://www.msn.com/en-us/sports/soccer/andoni-iraola-gives-virgil-van-dijk-update-amid-liverpool-injury-doubt-for-leeds/ar-AA2jl6FF",
+   "iso": "2026-12-11T03:04:19.000Z",
+   "s": "Liverpool head coach Andoni Iraola has provided an update on Virgil van Dijk's fitness, with the Reds' captain having emerged as a doubt to face Leeds after missing the defeat to Porto…"
   },
   {
    "h": "Andoni Iraola Liverpool press conference LIVE - Ryan Gravenberch injury latest, team news",
@@ -247,9 +159,84 @@
    "url": "https://sports.yahoo.com/soccer/articles/liverpool-star-still-facing-injury-075000980.html",
    "iso": "2026-12-10T23:50:00.000Z",
    "s": "Ryan Gravenberch Injury Latest as Liverpool Wait on Midfield ReturnLiverpool have a Ryan Gravenberch problem, and there is no point dressing it up. The midfielder’s heel injury has drifted well…"
+  },
+  {
+   "h": "Man City vs. Chelsea team news, injury updates",
+   "src": "ESPN United Kingdom",
+   "url": "https://www.espn.co.uk/football/story/_/id/50740391/manchester-city-vs-chelsea-team-news-injury-updates",
+   "iso": "2026-12-10T23:34:00.000Z",
+   "s": "Like Manchester City, Chelsea are also suffering from inconsistency, although they are coming in after a big win over Liverpool in their previous league match. Xabi Alonso's side produced arguably…"
+  },
+  {
+   "h": "Liverpool team news vs Leeds: Mac Allister and Barcola suspended, Van Dijk a doubt",
+   "src": "Rousing The Kop",
+   "url": "https://www.rousingthekop.com/2026/12/11/liverpool-team-news-vs-leeds-mac-allister-and-barcola-suspended-van-dijk-a-doubt/",
+   "iso": "2026-12-10T23:29:00.000Z",
+   "s": "Liverpool are sweating on the fitness of skipper Virgil van Dijk ahead of Saturday's clash against Leeds United at Anfield."
   }
  ],
- "fix": [],
+ "fix": [
+  {
+   "iso": "2026-12-12T15:00:00.000Z",
+   "comp": "Premier League",
+   "home": true,
+   "h": "Liverpool v Leeds United"
+  },
+  {
+   "iso": "2026-12-16T20:00:00.000Z",
+   "comp": "Carabao Cup",
+   "home": true,
+   "h": "Liverpool v AFC Bournemouth"
+  },
+  {
+   "iso": "2026-12-19T17:30:00.000Z",
+   "comp": "Premier League",
+   "home": true,
+   "h": "Liverpool v Tottenham Hotspur"
+  },
+  {
+   "iso": "2026-12-26T17:30:00.000Z",
+   "comp": "Premier League",
+   "home": false,
+   "h": "Hull City v Liverpool"
+  },
+  {
+   "iso": "2026-12-30T20:15:00.000Z",
+   "comp": "Premier League",
+   "home": false,
+   "h": "Aston Villa v Liverpool"
+  },
+  {
+   "iso": "2027-01-02T15:00:00.000Z",
+   "comp": "Premier League",
+   "home": true,
+   "h": "Liverpool v Coventry City"
+  },
+  {
+   "iso": "2027-01-05T20:15:00.000Z",
+   "comp": "Premier League",
+   "home": false,
+   "h": "Sunderland v Liverpool"
+  },
+  {
+   "iso": "2027-01-09T15:00:00.000Z",
+   "comp": "FA Cup",
+   "home": false,
+   "h": "Nottingham Forest v Liverpool"
+  },
+  {
+   "iso": "2027-01-16T15:00:00.000Z",
+   "comp": "Premier League",
+   "home": true,
+   "h": "Liverpool v Crystal Palace"
+  },
+  {
+   "iso": "2027-01-19T20:00:00.000Z",
+   "comp": "Champions League",
+   "home": false,
+   "h": "Internazionale v Liverpool"
+  }
+ ],
  "pl": [
   {
    "team": "Arsenal",

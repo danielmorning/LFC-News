@@ -1,13 +1,34 @@
 {
- "updated": "2026-12-11T13:23:22.613Z",
+ "updated": "2026-12-11T15:09:25.756Z",
  "errors": [],
  "news": [
+  {
+   "h": "Andoni Iraola Liverpool press conference RECAP - Virgil van Dijk, Ryan Gravenberch injury latest",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-liverpool-press-conference-35041528",
+   "iso": "2026-12-11T04:41:00.000Z",
+   "s": "Andoni Iraola will be facing the press at 11am ahead of Liverpool's Premier League clash with Leeds United on Saturday afternoon…"
+  },
+  {
+   "h": "Andoni Iraola dismisses Liverpool pressure but admits 'you want a quick reaction'",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-dismisses-liverpool-pressure-35042489",
+   "iso": "2026-12-11T04:38:00.000Z",
+   "s": "Iraola also admitted in his press conference that captain Virgil van Dijk is uncertain to feature the Leeds game having nursed a knee injury, while Ryan Gravenberch remains out and Liverpool are also…"
+  },
   {
    "h": "Jeremy Jacquet interview: Liverpool defender reveals why he's settled into life at Anfield so well, including the help from Virgil van Dijk",
    "src": "Sky Sports",
    "url": "https://www.skysports.com/football/news/13622648/jeremy-jacquet-interview-liverpool-defender-reveals-why-hes-settled-into-life-at-anfield-so-well-including-the-help-from-virgil-van-dijk",
-   "iso": "2026-12-11T03:49:00.000Z",
+   "iso": "2026-12-11T04:29:00.000Z",
    "s": "Jeremy Jacquet speaks to Sky Sports Sam Blitz about how hes settled in so well at Liverpool; the French defender has formed a promising partnership with Virgil van Dijk, who has helped him settle in…"
+  },
+  {
+   "h": "Trey Nyoni: How Liverpool midfielder has become integral to Andoni Iraola's side",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/news/13621935/trey-nyoni-how-liverpool-midfielder-has-become-integral-to-andoni-iraolas-side",
+   "iso": "2026-12-11T03:52:00.000Z",
+   "s": "Trey Nyoni is now a key member of Liverpools midfield; 19-year-old has already made more appearances than all of last season and is set to start again in the league against Leeds; follow Liverpool vs…"
   },
   {
    "h": "Virgil van Dijk in race against time to face Leeds as Andoni Iraola delivers new update",
@@ -15,30 +36,33 @@
    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/virgil-van-dijk-race-against-35042274",
    "iso": "2026-12-11T03:47:00.000Z",
    "s": "The Liverpool captain sat out training on Thursday afternoon and Andoni Iraola says he is being managed 'day to day'"
-  },
-  {
-   "h": "Andoni Iraola Liverpool press conference LIVE - Ryan Gravenberch injury latest, team news",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-liverpool-press-conference-35041528",
-   "iso": "2026-12-11T02:39:00.000Z",
-   "s": "Andoni Iraola will be facing the press at 11am ahead of Liverpool's Premier League clash with Leeds United on Saturday afternoon…"
-  },
-  {
-   "h": "Liverpool transfer news LIVE: Alex Mac Allister contract talks 'stall' as coach drops exit hint",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-january-transfer-news-live-35040519",
-   "iso": "2026-12-11T01:01:00.000Z",
-   "s": "Liverpool are all set to clash with Leeds United in the Premier League on Saturday, but the Reds continue to pull transfer strings behind the scenes…"
-  },
-  {
-   "h": "Trey Nyoni: How Liverpool midfielder has become integral to Andoni Iraola's side",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/13621935/trey-nyoni-how-liverpool-midfielder-has-become-integral-to-andoni-iraolas-side",
-   "iso": "2026-12-10T23:03:00.000Z",
-   "s": "Trey Nyoni is now a key member of Liverpools midfield; 19-year-old has already made more appearances than all of last season and is set to start again in the league against Leeds; follow Liverpool vs…"
   }
  ],
  "gossip": [
+  {
+   "h": "Liverpool or Chelsea? Ornstein reveals latest on possibility of Camara winter transfer",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/liverpool-chelsea-ornstein-latest-camara-winter-transfer",
+   "iso": "2026-12-11T06:34:00.000Z",
+   "s": "The Athletic journalist David Ornstein has revealed that Liverpool and Chelsea target Lamine Camara is likely to move in the summer and not winter. Chelsea attempted to sign the Monaco midfielder late…",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "Liverpool ‘trying to get agreement now’ for massive summer 2027 signing",
+   "src": "TEAMtalk on MSN",
+   "url": "https://www.msn.com/en-gb/news/other/liverpool-trying-to-get-agreement-now-for-massive-summer-2027-signing/ar-AA2jmqv6",
+   "iso": "2026-12-11T05:25:33.000Z",
+   "s": "David Ornstein has shared a tantalising update on Liverpool and their plans to secure an early agreement for a massive signing next summer…",
+   "tag": "RUMOUR"
+  },
+  {
+   "h": "Jeremy Jacquet interview: Liverpool defender reveals why he's settled into life at Anfield so well, including the help from Virgil van Dijk",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/news/13622648/jeremy-jacquet-interview-liverpool-defender-reveals-why-hes-settled-into-life-at-anfield-so-well-including-the-help-from-virgil-van-dijk",
+   "iso": "2026-12-11T04:29:00.000Z",
+   "s": "Jeremy Jacquet speaks to Sky Sports Sam Blitz about how hes settled in so well at Liverpool; the French defender has formed a promising partnership with Virgil van Dijk, who has helped him settle in…",
+   "tag": "TRUSTED"
+  },
   {
    "h": "What David Ornstein has now heard about Liverpool & Lamine Camara transfer",
    "src": "Yahoo Sports",
@@ -48,12 +72,20 @@
    "tag": "TRUSTED"
   },
   {
-   "h": "Jeremy Jacquet interview: Liverpool defender reveals why he's settled into life at Anfield so well, including the help from Virgil van Dijk",
+   "h": "Trey Nyoni: How Liverpool midfielder has become integral to Andoni Iraola's side",
    "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/13622648/jeremy-jacquet-interview-liverpool-defender-reveals-why-hes-settled-into-life-at-anfield-so-well-including-the-help-from-virgil-van-dijk",
-   "iso": "2026-12-11T03:49:00.000Z",
-   "s": "Jeremy Jacquet speaks to Sky Sports Sam Blitz about how hes settled in so well at Liverpool; the French defender has formed a promising partnership with Virgil van Dijk, who has helped him settle in…",
+   "url": "https://www.skysports.com/football/news/13621935/trey-nyoni-how-liverpool-midfielder-has-become-integral-to-andoni-iraolas-side",
+   "iso": "2026-12-11T03:52:00.000Z",
+   "s": "Trey Nyoni is now a key member of Liverpools midfield; 19-year-old has already made more appearances than all of last season and is set to start again in the league against Leeds; follow Liverpool vs…",
    "tag": "TRUSTED"
+  },
+  {
+   "h": "Liverpool & Chelsea battling to agree summer transfer now",
+   "src": "CaughtOffside",
+   "url": "https://www.caughtoffside.com/2026/12/11/liverpool-and-chelsea-linked-with-lamine-camara-transfer/",
+   "iso": "2026-12-11T03:31:00.000Z",
+   "s": "Liverpool and Chelsea are both interested in Monaco midfielder Lamine Camara, with clubs battling now to sign him in the summer.",
+   "tag": "RUMOUR"
   },
   {
    "h": "Liverpool transfer news LIVE: Alex Mac Allister contract talks 'stall' as coach drops exit hint",
@@ -61,22 +93,6 @@
    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-january-transfer-news-live-35040519",
    "iso": "2026-12-11T01:01:00.000Z",
    "s": "Liverpool are all set to clash with Leeds United in the Premier League on Saturday, but the Reds continue to pull transfer strings behind the scenes…",
-   "tag": "TRUSTED"
-  },
-  {
-   "h": "Transfer news LIVE: New Arsenal striker target, Baena deal; Scott to Chelsea; Man Utd, Liverpool latest",
-   "src": "London Evening Standard",
-   "url": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-thuram-baena-scott-b1303142.html?page=15",
-   "iso": "2026-12-11T01:00:00.000Z",
-   "s": "Chelsea are rumoured to be close to a deal for Alex Scott that could see Valentin Barco make a swift exit from Stamford Bridge. Tottenham are reported to have been contacted over a deal for Ollie…",
-   "tag": "RUMOUR"
-  },
-  {
-   "h": "Trey Nyoni: How Liverpool midfielder has become integral to Andoni Iraola's side",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/13621935/trey-nyoni-how-liverpool-midfielder-has-become-integral-to-andoni-iraolas-side",
-   "iso": "2026-12-10T23:03:00.000Z",
-   "s": "Trey Nyoni is now a key member of Liverpools midfield; 19-year-old has already made more appearances than all of last season and is set to start again in the league against Leeds; follow Liverpool vs…",
    "tag": "TRUSTED"
   },
   {
@@ -98,11 +114,32 @@
  ],
  "inj": [
   {
-   "h": "Iraola gives Van Dijk injury update ahead of Liverpool vs Leeds",
-   "src": "The Independent on MSN",
-   "url": "https://www.msn.com/en-gb/news/other/iraola-gives-van-dijk-injury-update-ahead-of-liverpool-vs-leeds/ar-AA2jl7fq",
-   "iso": "2026-12-11T04:16:31.000Z",
-   "s": "Andoni Iraola gives Virgil van Dijk injury update ahead of Liverpool’s clash with Leeds - Liverpool captain and defensive mainstay Van Dijk missed the Reds’ 2-1 defeat against Porto in midweek…"
+   "h": "Liverpool injury news: Andoni Iraola issues Virgil van Dijk update ahead of Leeds clash",
+   "src": "Sports Mole",
+   "url": "https://www.sportsmole.co.uk/football/liverpool/injury-news/news/iraola-reveals-van-dijk-injury-latest-in-liverpool-squad-update-before-leeds-clash_610997.html",
+   "iso": "2026-12-11T05:26:00.000Z",
+   "s": "Liverpool head coach Andoni Iraola provides an injury update on Virgil van Dijk ahead of Saturday&#039;s Premier League meeting with Leeds United."
+  },
+  {
+   "h": "Is Virgil van Dijk injured this weekend? Premier League injury update",
+   "src": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/articles/virgil-van-dijk-injured-weekend-124742671.html",
+   "iso": "2026-12-11T04:47:00.000Z",
+   "s": "The Dutchman didn't train on Thursday, having sustained an issue with his knee, and with Liverpool having dropped points in their last two fixtures – against Porto in the Champions League and Chelsea…"
+  },
+  {
+   "h": "Andoni Iraola Liverpool press conference RECAP - Virgil van Dijk, Ryan Gravenberch injury latest",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-liverpool-press-conference-35041528",
+   "iso": "2026-12-11T04:41:00.000Z",
+   "s": "Andoni Iraola will be facing the press at 11am ahead of Liverpool's Premier League clash with Leeds United on Saturday afternoon…"
+  },
+  {
+   "h": "Andoni Iraola dismisses Liverpool pressure but admits 'you want a quick reaction'",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-dismisses-liverpool-pressure-35042489",
+   "iso": "2026-12-11T04:38:00.000Z",
+   "s": "Iraola also admitted in his press conference that captain Virgil van Dijk is uncertain to feature the Leeds game having nursed a knee injury, while Ryan Gravenberch remains out and Liverpool are also…"
   },
   {
    "h": "Virgil van Dijk a doubt for Leeds United match as Andoni Iraola provides knee injury update",
@@ -112,46 +149,11 @@
    "s": "Liverpool face a nervous wait over Virgil van Dijk's fitness ahead of Saturday's Premier League clash against Leeds United. Manager Andoni Iraola has revealed the defender missed training due to…"
   },
   {
-   "h": "Virgil van Dijk injury update with three Liverpool stars ruled out of Leeds clash",
-   "src": "Metro",
-   "url": "https://metro.co.uk/2026/12/11/virgil-van-dijk-injury-update-three-liverpool-stars-ruled-leeds-clash-29846127/",
-   "iso": "2026-12-11T03:45:00.000Z",
-   "s": "Virgil van Dijk remains a huge doubt for Liverpool ’s Premier League clash with Leeds United this weekend. The Netherlands international picked up a knee problem during last Saturday’s 3-0 defeat to…"
-  },
-  {
-   "h": "Andoni Iraola reveals Virgil van Dijk injury latest in new Liverpool update",
-   "src": "London Evening Standard",
-   "url": "https://www.standard.co.uk/sport/football/virgil-van-dijk-liverpool-fc-injury-update-b1308648.html",
-   "iso": "2026-12-11T03:19:00.000Z",
-   "s": "Liverpool boss Andoni Iraola has delivered an update on Virgil van Dijk ahead of the Premier League clash against Leeds. Van Dijk, the Liverpool captain, was a surprise absentee from the matchday…"
-  },
-  {
    "h": "Andoni Iraola gives Virgil van Dijk update amid Liverpool injury doubt for Leeds",
    "src": "Liverpool.com on MSN",
    "url": "https://www.msn.com/en-us/sports/soccer/andoni-iraola-gives-virgil-van-dijk-update-amid-liverpool-injury-doubt-for-leeds/ar-AA2jl6FF",
    "iso": "2026-12-11T03:04:19.000Z",
    "s": "Liverpool head coach Andoni Iraola has provided an update on Virgil van Dijk's fitness, with the Reds' captain having emerged as a doubt to face Leeds after missing the defeat to Porto…"
-  },
-  {
-   "h": "Andoni Iraola Liverpool press conference LIVE - Ryan Gravenberch injury latest, team news",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-liverpool-press-conference-35041528",
-   "iso": "2026-12-11T02:39:00.000Z",
-   "s": "Andoni Iraola will be facing the press at 11am ahead of Liverpool's Premier League clash with Leeds United on Saturday afternoon…"
-  },
-  {
-   "h": "Daniel Farke news conference live with Noah Okafor injury update ahead of Leeds United vs Liverpool",
-   "src": "Leeds Live",
-   "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-news-conference-live-35041261",
-   "iso": "2026-12-11T02:25:00.000Z",
-   "s": "Leeds fans will be keen to hear how Noah Okafor has recovered from his calf injury that forced him off at half-time in last weekend's 2-1 win over Ipswich Town. Farke said after the match he did not…"
-  },
-  {
-   "h": "Liverpool star still facing injury struggles ahead of Leeds United clash",
-   "src": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/soccer/articles/liverpool-star-still-facing-injury-075000980.html",
-   "iso": "2026-12-10T23:50:00.000Z",
-   "s": "Ryan Gravenberch Injury Latest as Liverpool Wait on Midfield ReturnLiverpool have a Ryan Gravenberch problem, and there is no point dressing it up. The midfielder’s heel injury has drifted well…"
   },
   {
    "h": "Man City vs. Chelsea team news, injury updates",

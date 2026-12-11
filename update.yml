@@ -1,0 +1,30 @@
+name: Update Liverpool inbox
+on:
+  schedule:
+    - cron: "*/30 * * * *"   # about every 30 minutes (GitHub may delay runs a little)
+  workflow_dispatch:         # lets you press "Run workflow" to update on demand
+permissions:
+  contents: write
+concurrency:
+  group: update
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Build data.json
+        run: node scripts/build.mjs
+      - name: Commit if changed
+        run: |
+          if [ -n "$(git status --porcelain data.json)" ]; then
+            git config user.name "lfc-inbox-bot"
+            git config user.email "actions@users.noreply.github.com"
+            git add data.json
+            git commit -m "Update data"
+            git pull --rebase
+            git push
+          fi

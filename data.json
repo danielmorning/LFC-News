@@ -1,0 +1,535 @@
+{
+ "updated": "2026-12-09T10:50:00.000Z",
+ "errors": [],
+ "news": [
+  {
+   "h": "Porto at Anfield tonight: win secures a knockout place",
+   "src": "Liverpool FC (official)",
+   "url": "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-liverpool-porto-analysis-massive-ucl-contest",
+   "iso": "2026-12-08T12:00:00.000Z",
+   "s": "Liverpool host Porto in the Champions League at 20:00 GMT. A win would take the Reds to 15 points and guarantee a knockout-round place with two games to spare. Iraola says the aim is still a top-eight finish, which would mean skipping the play-off round."
+  },
+  {
+   "h": "Gakpo back in training, Gravenberch still out",
+   "src": "Liverpool FC (official)",
+   "url": "https://www.liverpoolfc.com/news/injury-update-cody-gakpo-ryan-gravenberch-fc-porto",
+   "iso": "2026-12-08T12:00:00.000Z",
+   "s": "Cody Gakpo trained on Tuesday for the first time since the November international break. Iraola says it is early and they will see where he is, and a place on the bench looks the most likely outcome. Ryan Gravenberch (heel) could not train and is out. Jeremie Frimpong, who missed Chelsea through illness, rejoined the group."
+  },
+  {
+   "h": "Iraola on Chelsea: we struggled in the first 30 minutes",
+   "src": "Liverpool FC (official)",
+   "url": "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-liverpool-porto-analysis-massive-ucl-contest",
+   "iso": "2026-12-08T12:00:00.000Z",
+   "s": "Iraola says the problems at Chelsea began in the first phase of the press, with the consequences building like a chain. He felt Liverpool improved once the wingers were changed. He expects Porto to attack the half-spaces well and to press man to man."
+  },
+  {
+   "h": "Barcola and Mac Allister banned for Leeds",
+   "src": "Liverpool FC (official)",
+   "url": "https://www.liverpoolfc.com/en/news/liverpool-v-fc-porto-team-news-champions-league",
+   "iso": "2026-12-08T12:00:00.000Z",
+   "s": "Both players miss Saturday's league game against Leeds. Iraola says his first thought is beating Porto, but he accepts rest will be needed at the weekend. Barcola was sent off in the 3-0 defeat at Chelsea, according to Sky Sports."
+  },
+  {
+   "h": "Jota and Silva to be honoured before kick-off",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-porto-diogo-jota-uefa-35025441",
+   "iso": "2026-12-08T12:00:00.000Z",
+   "s": "Both captains will display commemorative shirts before the game, and a Porto delegation including Diogo Jota's widow Rute Cardoso will pay tribute at the Anfield memorial. Reports say UEFA turned down a proposal to wear commemorative badges on the match shirts."
+  },
+  {
+   "h": "Porto unbeaten in nine, without Smalling and Gimenez",
+   "src": "Liverpool FC (official)",
+   "url": "https://www.liverpoolfc.com/news/the-opposition-lowdown-fc-porto",
+   "iso": "2026-12-08T12:00:00.000Z",
+   "s": "Francesco Farioli's side have won their last two Champions League games and dropped their first domestic points of the season at Santa Clara on Saturday. Chris Smalling, Santiago Gimenez and Vasco Sousa are out. Liverpool have not lost to Porto in any previous meeting."
+  },
+  {
+   "h": "Echo: Chelsea defeat underlines the January need",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-january-transfer-move-now-35018734",
+   "iso": "2026-12-06T12:00:00.000Z",
+   "s": "The Echo argues Liverpool were overpowered in midfield at Chelsea and that it shows what the January window must address. Monaco's Lamine Camara is named as one option."
+  },
+  {
+   "h": "Chelsea 3-0 Liverpool: progress stalls",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/liverpool",
+   "iso": "2026-12-05T12:00:00.000Z",
+   "s": "Sky's hits and misses piece says Liverpool's progress stalled amid squad depth issues. Chelsea also had two penalty appeals turned down, which Sky's Ref Watch examined."
+  }
+ ],
+ "gossip": [
+  {
+   "h": "Ngumoha: staying in January, new deal pushed",
+   "src": "Fabrizio Romano via DAZN",
+   "tag": "TRUSTED",
+   "url": "https://www.teamtalk.com/liverpool/rio-ngumoha-bayern-munich-liverpool-fabrizio-romano-transfer-update",
+   "iso": "2026-12-08T12:00:00.000Z",
+   "s": "Romano says Ngumoha will definitely stay at Liverpool in January and that the club are pushing to agree a new contract quickly, despite Bayern's interest. His current deal runs to 2028."
+  },
+  {
+   "h": "Camara tops the midfield wish list",
+   "src": "Liverpool Echo / FootballTransfers",
+   "tag": "RUMOUR",
+   "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/liverpool-january-2027-targets-signings",
+   "iso": "2026-12-06T12:00:00.000Z",
+   "s": "Monaco's Lamine Camara is reported as one of Liverpool's main midfield targets. Monaco are said to be reluctant to sell mid-season, and his earlier move to Chelsea collapsed on deadline day."
+  },
+  {
+   "h": "Quansah buy-back likely in 2027",
+   "src": "Sky Germany via Read Liverpool",
+   "tag": "RUMOUR",
+   "url": "https://readliverpoolfc.com/news/liverpool-increasingly-likely-to-complete-50m-deal-in-2027/",
+   "iso": "2026-12-08T12:00:00.000Z",
+   "s": "Sky Germany report Liverpool are likely to re-sign Jarell Quansah from Leverkusen using a release clause that expires on 15 June 2027, at a fee reported around 50-60m euros."
+  },
+  {
+   "h": "Alisson and club 'on the same page'",
+   "src": "Sky Sports",
+   "tag": "TRUSTED",
+   "url": "https://www.skysports.com/liverpool",
+   "iso": "2026-12-08T12:00:00.000Z",
+   "s": "Sky Sports report that Liverpool and Alisson are aligned on him staying. His contract runs to the summer of 2027."
+  },
+  {
+   "h": "N'Guessan deal agreed",
+   "src": "FootballTransfers",
+   "tag": "AGREED",
+   "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/liverpool-january-2027-targets-signings",
+   "iso": "2026-12-06T12:00:00.000Z",
+   "s": "Striker Djylian N'Guessan has been confirmed as a Liverpool signing, but he stays in France until the summer."
+  },
+  {
+   "h": "Mac Allister offered new deal",
+   "src": "FootballTransfers",
+   "tag": "RUMOUR",
+   "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/liverpool-january-2027-targets-signings",
+   "iso": "2026-12-06T12:00:00.000Z",
+   "s": "Alexis Mac Allister has reportedly been offered a new contract but nothing is agreed. Real Madrid are said to be monitoring him for a summer 2027 move."
+  }
+ ],
+ "inj": [
+  {
+   "h": "Cody Gakpo: back in training",
+   "src": "Calf | Out since November",
+   "url": "https://www.liverpoolfc.com/news/injury-update-cody-gakpo-ryan-gravenberch-fc-porto",
+   "iso": "2026-12-08T17:00:00.000Z",
+   "s": "Trained with the squad on Tuesday. Likely at best to be on the bench against Porto."
+  },
+  {
+   "h": "Ryan Gravenberch: out",
+   "src": "Heel | Not training",
+   "url": "https://www.liverpoolfc.com/news/injury-update-cody-gakpo-ryan-gravenberch-fc-porto",
+   "iso": "2026-12-08T17:00:00.000Z",
+   "s": "Could not train on Tuesday and is unavailable for Porto."
+  },
+  {
+   "h": "Jeremie Frimpong: recovered",
+   "src": "Illness | Back in training",
+   "url": "https://www.liverpoolfc.com/en/news/liverpool-v-fc-porto-team-news-champions-league",
+   "iso": "2026-12-08T17:00:00.000Z",
+   "s": "Missed Chelsea through illness and took part in Tuesday's session."
+  },
+  {
+   "h": "Virgil van Dijk: load management",
+   "src": "Not an injury",
+   "url": "https://www.thisisanfield.com/2026/12/virgil-van-dijk-training-absence-explained-cody-gakpo-porto/",
+   "iso": "2026-12-08T17:00:00.000Z",
+   "s": "Missed Tuesday's training session for load management, according to The Athletic's Andy Jones, as reported by This Is Anfield."
+  },
+  {
+   "h": "Barcola and Mac Allister: suspended",
+   "src": "Ban | Leeds (H), Sat 12 Dec",
+   "url": "https://www.liverpoolfc.com/en/news/liverpool-v-fc-porto-team-news-champions-league",
+   "iso": "2026-12-08T17:00:00.000Z",
+   "s": "Both are available for Porto and miss the Leeds game."
+  },
+  {
+   "h": "Giovanni Leoni: comeback",
+   "src": "Knee | Long-term",
+   "url": "https://www.liverpoolfc.com/en/news/liverpool-v-fc-porto-team-news-champions-league",
+   "iso": "2026-12-08T17:00:00.000Z",
+   "s": "Played an hour for the U21s on Tuesday as his return continues."
+  },
+  {
+   "h": "Conor Bradley and Hugo Ekitike: long-term",
+   "src": "Knee / Achilles",
+   "url": "https://www.liverpoolfc.com/en/news/liverpool-v-fc-porto-team-news-champions-league",
+   "iso": "2026-12-08T17:00:00.000Z",
+   "s": "Both are still in their own recovery processes."
+  }
+ ],
+ "fix": [
+  {
+   "iso": "2026-12-09T20:00:00.000Z",
+   "h": "Liverpool v Porto",
+   "comp": "Champions League",
+   "home": true
+  },
+  {
+   "iso": "2026-12-12T15:00:00.000Z",
+   "h": "Liverpool v Leeds United",
+   "comp": "Premier League",
+   "home": true
+  },
+  {
+   "iso": "2026-12-16T20:00:00.000Z",
+   "h": "Liverpool v Bournemouth",
+   "comp": "Premier League",
+   "home": true
+  },
+  {
+   "iso": "2026-12-19T17:30:00.000Z",
+   "h": "Liverpool v Tottenham Hotspur",
+   "comp": "Premier League",
+   "home": true
+  },
+  {
+   "iso": "2026-12-26T17:30:00.000Z",
+   "h": "Hull City v Liverpool",
+   "comp": "Premier League",
+   "home": false
+  },
+  {
+   "iso": "2026-12-30T20:15:00.000Z",
+   "h": "Aston Villa v Liverpool",
+   "comp": "Premier League",
+   "home": false
+  },
+  {
+   "iso": "2027-01-19T20:00:00.000Z",
+   "h": "Inter v Liverpool",
+   "comp": "Champions League",
+   "home": false
+  }
+ ],
+ "pl": [
+  {
+   "team": "Arsenal",
+   "p": 14,
+   "w": 9,
+   "d": 4,
+   "l": 1,
+   "gd": 10,
+   "pts": 31
+  },
+  {
+   "team": "Manchester City",
+   "p": 14,
+   "w": 8,
+   "d": 3,
+   "l": 3,
+   "gd": 10,
+   "pts": 27
+  },
+  {
+   "team": "Liverpool",
+   "p": 14,
+   "w": 7,
+   "d": 4,
+   "l": 3,
+   "gd": 6,
+   "pts": 25
+  },
+  {
+   "team": "Brighton",
+   "p": 14,
+   "w": 7,
+   "d": 3,
+   "l": 4,
+   "gd": 16,
+   "pts": 24
+  },
+  {
+   "team": "Leeds United",
+   "p": 14,
+   "w": 6,
+   "d": 5,
+   "l": 3,
+   "gd": 7,
+   "pts": 23
+  },
+  {
+   "team": "Brentford",
+   "p": 14,
+   "w": 5,
+   "d": 7,
+   "l": 2,
+   "gd": 13,
+   "pts": 22
+  },
+  {
+   "team": "Chelsea",
+   "p": 14,
+   "w": 7,
+   "d": 1,
+   "l": 6,
+   "gd": 3,
+   "pts": 22
+  },
+  {
+   "team": "Bournemouth",
+   "p": 14,
+   "w": 6,
+   "d": 4,
+   "l": 4,
+   "gd": 3,
+   "pts": 22
+  },
+  {
+   "team": "Hull City",
+   "p": 14,
+   "w": 5,
+   "d": 6,
+   "l": 3,
+   "gd": 5,
+   "pts": 21
+  },
+  {
+   "team": "Tottenham",
+   "p": 14,
+   "w": 5,
+   "d": 5,
+   "l": 4,
+   "gd": 3,
+   "pts": 20
+  },
+  {
+   "team": "Aston Villa",
+   "p": 14,
+   "w": 4,
+   "d": 7,
+   "l": 3,
+   "gd": -2,
+   "pts": 19
+  },
+  {
+   "team": "Newcastle",
+   "p": 14,
+   "w": 5,
+   "d": 4,
+   "l": 5,
+   "gd": -2,
+   "pts": 19
+  },
+  {
+   "team": "Everton",
+   "p": 14,
+   "w": 4,
+   "d": 6,
+   "l": 4,
+   "gd": -3,
+   "pts": 18
+  },
+  {
+   "team": "Coventry City",
+   "p": 14,
+   "w": 5,
+   "d": 0,
+   "l": 9,
+   "gd": -11,
+   "pts": 15
+  },
+  {
+   "team": "Nottm Forest",
+   "p": 14,
+   "w": 3,
+   "d": 5,
+   "l": 6,
+   "gd": -5,
+   "pts": 14
+  },
+  {
+   "team": "Fulham",
+   "p": 14,
+   "w": 2,
+   "d": 7,
+   "l": 5,
+   "gd": -3,
+   "pts": 13
+  },
+  {
+   "team": "Ipswich Town",
+   "p": 14,
+   "w": 3,
+   "d": 3,
+   "l": 8,
+   "gd": -10,
+   "pts": 12
+  },
+  {
+   "team": "Sunderland",
+   "p": 14,
+   "w": 3,
+   "d": 3,
+   "l": 8,
+   "gd": -11,
+   "pts": 12
+  },
+  {
+   "team": "Manchester Utd",
+   "p": 14,
+   "w": 2,
+   "d": 5,
+   "l": 7,
+   "gd": -12,
+   "pts": 11
+  },
+  {
+   "team": "Crystal Palace",
+   "p": 14,
+   "w": 2,
+   "d": 2,
+   "l": 10,
+   "gd": -17,
+   "pts": 8
+  }
+ ],
+ "cl": [
+  {
+   "team": "Real Madrid",
+   "p": 5,
+   "gd": 10,
+   "pts": 15
+  },
+  {
+   "team": "Paris Saint-Germain",
+   "p": 5,
+   "gd": 15,
+   "pts": 13
+  },
+  {
+   "team": "Como",
+   "p": 5,
+   "gd": 14,
+   "pts": 12
+  },
+  {
+   "team": "Barcelona",
+   "p": 5,
+   "gd": 11,
+   "pts": 12
+  },
+  {
+   "team": "Liverpool",
+   "p": 5,
+   "gd": 7,
+   "pts": 12
+  },
+  {
+   "team": "Real Betis",
+   "p": 5,
+   "gd": 4,
+   "pts": 12
+  },
+  {
+   "team": "Arsenal",
+   "p": 5,
+   "gd": 5,
+   "pts": 11
+  },
+  {
+   "team": "Manchester City",
+   "p": 5,
+   "gd": 5,
+   "pts": 10
+  },
+  {
+   "team": "Sporting CP",
+   "p": 5,
+   "gd": 4,
+   "pts": 10
+  },
+  {
+   "team": "Borussia Dortmund",
+   "p": 5,
+   "gd": 2,
+   "pts": 10
+  },
+  {
+   "team": "Aston Villa",
+   "p": 5,
+   "gd": 5,
+   "pts": 9
+  },
+  {
+   "team": "Inter",
+   "p": 5,
+   "gd": 4,
+   "pts": 9
+  },
+  {
+   "team": "Club Brugge",
+   "p": 5,
+   "gd": 1,
+   "pts": 9
+  },
+  {
+   "team": "Galatasaray",
+   "p": 5,
+   "gd": 0,
+   "pts": 9
+  },
+  {
+   "team": "Bayern Munich",
+   "p": 5,
+   "gd": 6,
+   "pts": 8
+  },
+  {
+   "team": "Fenerbahce",
+   "p": 5,
+   "gd": -4,
+   "pts": 8
+  },
+  {
+   "team": "Stuttgart",
+   "p": 5,
+   "gd": 1,
+   "pts": 7
+  },
+  {
+   "team": "Atletico Madrid",
+   "p": 5,
+   "gd": 1,
+   "pts": 7
+  },
+  {
+   "team": "Manchester Utd",
+   "p": 5,
+   "gd": 0,
+   "pts": 7
+  },
+  {
+   "team": "Bodo/Glimt",
+   "p": 5,
+   "gd": -4,
+   "pts": 7
+  },
+  {
+   "team": "LASK",
+   "p": 5,
+   "gd": 0,
+   "pts": 6
+  },
+  {
+   "team": "Porto",
+   "p": 5,
+   "gd": 0,
+   "pts": 6
+  },
+  {
+   "team": "RB Leipzig",
+   "p": 5,
+   "gd": -4,
+   "pts": 6
+  },
+  {
+   "team": "Villarreal",
+   "p": 5,
+   "gd": -5,
+   "pts": 6
+  }
+ ]
+}

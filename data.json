@@ -1,24 +1,18 @@
 {
- "updated": "2026-12-12T19:47:46.630Z",
+ "updated": "2026-12-12T20:56:13.756Z",
  "errors": [],
  "news": [
+  {
+   "h": "Match report: Liverpool play out Anfield draw with Leeds United",
+   "src": "Liverpool FC",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaTN4N1NJUDZGZkFWRzBmYUR3dUE4eVlTRnA3RUptR09hS2VOSzFtOTFXS0Z4OEZKWjVMYlRNa1U4OF8zSnptZ3puNk93RGZ0dGVtcXRaSE9zSElReHM4bDhYakFMc1JOWG9nWW11ZlJJU3VjOVhCcWx0S0ZneDNBcDNweWZENldfb0hTVm9JMWQ?oc=5",
+   "iso": "2026-12-12T20:13:46.000Z"
+  },
   {
    "h": "Liverpool 0-0 Leeds United: Watch free highlights",
    "src": "Liverpool FC",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbzNxWmJFaWRaWUlKSHpUM2h4Wld2X3JCZTVwU295YUVOdWtvT3dTZXNObGdyNlp2eU1vYktWek96SWdxZWNad3ZqUEdWTUlMYV9vRGJyRWlJS05kR0FORjNuN3M5N2VXb1JZM0tLV3hvNVByLVR4ZllFX0NqYVEwMkRrZjU5RlUtbGY2V0tJeVd2LWNR?oc=5",
    "iso": "2026-12-12T19:07:26.000Z"
-  },
-  {
-   "h": "Liverpool 0-0 Leeds: Anfield crowd show frustration as Andoni Iraola's side held to goalless draw in Premier League",
-   "src": "Sky Sports",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPWjA1VWdVU2xhWUNVV0U5b19STHdYdHEyWnFoQVEyYlFHaXgycGEwMl9fdUtIZXZTU3BaN0toX2w1cVVzbDVzUU44M0MwQWROd2NuaFZPdUo2U0lPQUg4ekp4dmtzWnpweDNnNDhTSzlHU3M2ZEFjWXlYblNCYThrd3dENFlfY0NPWkVWS3J6a2dEbmtKdjV5QWI5LWRrV3hkM21RSW1UM2lMRi1EMHozLS1JOXRNaXB0aFdOSDAzSmwzZXkwSVMzanRtclU4OUNlRmVJX3lsa0x2VXhkTmI4aVk5dGx6UVpGbEZZTW5fU2NKM1pG?oc=5",
-   "iso": "2026-12-12T18:56:41.000Z"
-  },
-  {
-   "h": "Liverpool / Leeds United - Premier League - Anfield, Liverpool",
-   "src": "Liverpool FC",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdEdveGtMWmR5S1ZubHNNeTZ2WFRDRGJULTNoZWVFdWpTLWpYY0RWYjA3R0QzUEhCRnJNM0R1TGJRMXQyMDhGbkZERkVyZ1VjaHJhQzJDT3lrLWJIZnQtU1o1cHpxY2tlZS0xUVZZUWVPcmN5R2dGQkh3WmRtSkdQSUZWQ1ZoeUwwOEhnS1QwYlFWRUF2dy1FeFoxMTdaOTBsODVDbA?oc=5",
-   "iso": "2026-12-12T18:43:31.000Z"
   },
   {
    "h": "Video | Liverpool 0-0 Leeds: Andoni Iraola's post-match press conference",
@@ -69,12 +63,6 @@
    "iso": "2026-12-12T17:03:00.000Z"
   },
   {
-   "h": "Match report: Liverpool play out Anfield draw with Leeds United",
-   "src": "Liverpool FC",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaTN4N1NJUDZGZkFWRzBmYUR3dUE4eVlTRnA3RUptR09hS2VOSzFtOTFXS0Z4OEZKWjVMYlRNa1U4OF8zSnptZ3puNk93RGZ0dGVtcXRaSE9zSElReHM4bDhYakFMc1JOWG9nWW11ZlJJU3VjOVhCcWx0S0ZneDNBcDNweWZENldfb0hTVm9JMWQ?oc=5",
-   "iso": "2026-12-12T17:00:45.000Z"
-  },
-  {
    "h": "Body in freezer accused says it took him a day to 'dissect' woman with hand saw",
    "src": "Liverpool Echo",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMG93WE0wWXlqSE1XN1BlYmYxaWlUc3hKc19qT2p3TTNPNnZTM3hvZGl6TkVGd3FHb0xTUGl0enhaY3ZMWFI4WWV5anNLVzF6QlZQOUlJQ2ZZOS1kREtJU0F4bXpzMkU3VXJvVUI4dlhMdHVGTWU3Y19uRlY0cnNaRHZQOWR5SVYwWmY1dkJzRDJDUmxnVXhlY1NBcE05YzlPMUHSAacBQVVfeXFMTTJVOXpxeEdyOHVoRlBOb2dCZWdvU3pSd05UTUowdE1VRGVzR294OFBqanZnN3pQVXFEOW9JRkpiZm1GcFhud1NGaDBBd0kwcWFJM3luVGNjY1l1RWpTMlE4OWhoUUd1MzY3RkczN29SYnZvMjVGbGJ6X1EzZDhHc0ZqNHY1dHltYklUaXZ0aDk0N3lqQ2ROOWQ5ZVBNY0lOejFRQUROME0?oc=5",
@@ -85,6 +73,18 @@
    "src": "Sky Sports",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPN0NhMGMzOTNhR2FHd2hOUXhJU09pZXVmUGVHZURqZFhJSTA0S0tnSTktcWxtNDZUWXQ4a0hXbk1DR01zbTE4MHZsOGM0SjhCdmZSWXd0dXlEeTMydUtlZ0p4ODlxZWRkaWUybnp5YjRITU92Ukd2SDNTaXU4RVoxVlBtV0l4TDVETDBsMHlhSQ?oc=5",
    "iso": "2026-12-12T15:30:55.000Z"
+  },
+  {
+   "h": "Dad was 'trapped hostage' in Trafford Centre car park, then he got a £100 fine",
+   "src": "Liverpool Echo",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYWFPUGpZaEFQXzdCM0RJTHl6SnV2TjVEakh3X3hwX2ZaYTVSLUNTdURsNTNSQmwxbHNBQ1FhOHhHZlFXVUtkeUhILUhVU1ZqRVVTSlV1V0d3T01UNDhKVERmdUl1a0lzVWpiVmJyb0N4dmc5aEhOT2ExazBRN3g4VVBIMW1LbkxYT0N3VWtySFNBWi1yS0ZGdTcyc9IBoAFBVV95cUxNdUh6Q2dvSk1TZTBGUEpDZEFuV0RfNkNHVFgwc2hEaXVGLVpQVUNxTlJFS2tqUkRsRW9sN3BpOEhnNlhOT3BuaXRlTkRjVHdhRXNUSndVRmR6cldfd0RQRkVEc3lFbkpOWU5halZGRWRYSVhva1JPdldRRW5pc0xndTR0RjhNYjJ5NnFjMDZPX3VkNGhmVjk5UXZad2I2UnRF?oc=5",
+   "iso": "2026-12-12T15:21:00.000Z"
+  },
+  {
+   "h": "Vote: Liverpool's Carlsberg Player of the Match against Leeds",
+   "src": "Liverpool FC",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOXVTZEhlY2ttY2ktc2RVM2hYOHZwTmdlZ2lkSjJ0NWp5dDFJM2stamZ4aTNGTWlhdWFmM1hGMjVUUlBGSmxPM2VBMGRha0R5a3pEd2xUVVhZcFpDS2dmNDdiTm1iUTE3UXY1eXhCTmtyVTJsbVRLemllZ1RQcm9ieF9MVXd5V29lbHdJUw?oc=5",
+   "iso": "2026-12-12T14:52:52.000Z"
   }
  ],
  "gossip": [
@@ -131,6 +131,13 @@
    "tag": "RUMOUR"
   },
   {
+   "h": "Alex Scott moves towards Liverpool deal after Mac Allister bombshell",
+   "src": "FootballTransfers.com",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPeDJIa3ZNbGR1YUctTWEzSDl5SG5ncmFJalczQTNidEpjNnZuVl9FZ04yQTZhd2VQVXVJckxpNlhjbkM1WEpFWkdPZ2gtYndGWml5dzExNFdiMEpPY0JoNFhVb0djeFZwbUQ1Wml0RUhoc2xPTmNoMWw3cEVLZER0eFlTYVlBSHh0dnNjR01QSnBwbEY5d2tfOE01QUpITlNhVGw5bld6UUJwQVM0LXRpc2tZUzVmblEyaThiS05NMjFhLVpXaWwwSzFIN3V5QldxYjJMZXYtZ2NHeFpMRWc?oc=5",
+   "iso": "2026-12-12T11:58:00.000Z",
+   "tag": "RUMOUR"
+  },
+  {
    "h": "Meet the La Vias - the family behind Liverpool's favourite restaurant",
    "src": "Liverpool Echo",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQREJudTUwbGU5RVJlamdaZHdDUDZpbXdVZW80TWxETlRFQ2IxMWNVaHJxanBjWkh2bXZoeE1NWmRrdlFEWVpQRUdLRmU4Ui1zLTI0aXZfXzdxaDZCLU9mRG15N3dRa2EyT3A1N2x6MVRMRlAwbW9CV2FRRVBpMFJja2FsRjF1ZEltQjFFa1NnVlpyY3kyQlR30gGcAUFVX3lxTFBjMWtoTDlUQWpERkhpMjRHQlJDTGlrdEZlUGxmbXdPYzgta2RSdUZVMjRNU1pMZzFkUGFxY1hrSHdSdWQxR19JdlJIbUZTWjFOTlRKd0l2ZEpKSTBrcTFMMTluY1FqUlBCRXhtc2FoWFR3RTlmd25XMEVHSnJJYS1IZzBBSU16aUlHa3RhYjVFamNnSEtxOFFudDdSMQ?oc=5",
@@ -166,13 +173,6 @@
    "iso": "2026-12-12T10:10:00.000Z",
    "s": "Ian Doyle with the main talking point from Liverpool's Premier League clash at home to Leeds United on Saturday afternoon",
    "tag": "TRUSTED"
-  },
-  {
-   "h": "'Many times I thought I should have left Liverpool, but my wife convinced me to stay'",
-   "src": "Liverpool Echo",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaUZvZEdWYlR6TXBLS2hzOUNENFdZQVZJV2JMSmRHYnRaSFc3VHpjRnNrejlVVEd5STJ5amZRb2RZY09iSVliVmg5SlJLendBdWhzRmh2QnpTRmtMU0xVZmNqZE5FRWJBYWY2ZVI2NnQtSGRTUkpJVzd0UFQ4VjFuN2s4ZndyUHJHN0M0ZUM4RUdSQnVWWUhCcnUzbXNiWU05a1HSAacBQVVfeXFMT1lMaUswc1I2WVpKSzh6V2tVTzdPYzlCVDZieVk0b19FbjE2ZjQzYmFCZ0tNNktXaENKTUdkNnFEMWR5NklRVS1CM2NPaDZoMU9yV1BuZFZMUUpHNEVGYkIzVktGbzZ1cXJzdDlhZGJBX3l1bVN5bXhxODRhYjN0U3VtQWtrZ2w5MlhhQmRzNkRNWkY2ODB1bnBuRTU5eFlxWDVBZ3RNV3M?oc=5",
-   "iso": "2026-12-12T09:51:00.000Z",
-   "tag": "TRUSTED"
   }
  ],
  "inj": [
@@ -191,13 +191,6 @@
    "s": "Andoni Iraola provides latest injury update on Virgil van Dijk as the Liverpool skipper misses Premier League clash against Leeds United."
   },
   {
-   "h": "Liverpool vs Leeds LIVE - team news, TV channel, kick-off time, score and commentary stream",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/match-reports/liverpool-leeds-live-score-stream-35045026",
-   "iso": "2026-12-12T05:32:00.000Z",
-   "s": "This meeting with Leeds United has suddenly become a big game for Liverpool and Andoni Iraola. Back to back defeats to Chelsea in the Premier League and Porto in the Champions League have punctured…"
-  },
-  {
    "h": "Liverpool vs Leeds United: Team news and confirmed lineups",
    "src": "Last Word On Sports on MSN",
    "url": "https://www.msn.com/en-au/sport/football/liverpool-vs-leeds-united-team-news-and-confirmed-lineups/ar-AA2jpPfh",
@@ -207,8 +200,8 @@
   {
    "h": "Liverpool star drops team news hint after training update",
    "src": "London Evening Standard on MSN",
-   "url": "https://www.msn.com/en-gb/news/other/liverpool-star-drops-team-news-hint-after-training-update/ar-AA2joQh9",
-   "iso": "2026-12-12T04:45:35.000Z",
+   "url": "https://www.msn.com/en-us/sports/soccer/liverpool-star-drops-team-news-hint-after-training-update/ar-AA2jpkEL",
+   "iso": "2026-12-12T03:42:01.000Z",
    "s": "Liverpool star sends message ahead of Leeds clash after training update from Andoni Iraola - Good news, potentially, for Liverpool fans ahead of Leeds clash…"
   }
  ],

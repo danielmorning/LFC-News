@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T02:14:36.420Z",
+ "updated": "2026-12-12T03:58:54.600Z",
  "errors": [],
  "news": [
   {
@@ -19,12 +19,6 @@
    "src": "Liverpool FC",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Db19sMlJxb2ZTY0lTWEhPcHhtZEF5MXhnT0MxZzR5Q0I2a2h6U0U5N056cVBseVp1dmJvWVJiMnV4WjdUVFdnWkJSRGFFWFNKRi1DTi02Xzloc0NJZTNwR01WVVVKZXc2UExZa1EzaUhVVzZ2MENj?oc=5",
    "iso": "2026-12-11T22:54:03.000Z"
-  },
-  {
-   "h": "Andoni Iraola says Virgil van Dijk 'fundamental' at Liverpool as potential free transfer exit looms",
-   "src": "Liverpool Echo",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQkpia2w0U3YyWjJ6dXRsejZXQW1lM21MMUpFMjRENVpmMnBZdEVpdGplS1RRblRXZGlKUkdsT25JVTZZVXh1Q0Rha2c2dmQ4Zk9xUTVjcTJSTVNUMlhfTWxZTTVtbVlwX2FDS1RsQUJoOWxiN1BKaGJxUjlBSzg2WnRTTlhZX0dZVGVZNkQ4b1VvcEZKS2ZodDJXYUszTEIz?oc=5",
-   "iso": "2026-12-11T22:30:00.000Z"
   },
   {
    "h": "Dad 'had long wait for knock on door' but is now 'facing the music' for previous life",
@@ -55,6 +49,13 @@
    "src": "Liverpool FC",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcmdBLWprX2p2MkUzZ3pyVG9QM1NQb0pVUDdMdk1IaWxrWTIyN1FQakVYOXZnM1FBRmdINGhYZWx1ZWMySEh6R2NoY2luN0d2WlB0ay1vazE3U2dlN3ZMUUZEQmMySHhpLWNhR3ZNMlRhLU44c05VYlVhNjNBNUQ0MTVDd2ZlTkxENjhiWlVkYzZjYnM?oc=5",
    "iso": "2026-12-11T17:18:01.000Z"
+  },
+  {
+   "h": "Andoni Iraola pinpoints 'red flag' worry as he seeks Liverpool improvement",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-pinpoints-red-flag-35045562",
+   "iso": "2026-12-11T17:00:00.000Z",
+   "s": "Andoni Iraola says Liverpool's defeat at Chelsea was \"a red flag\" for him as he demanded an improvement against Leeds United"
   },
   {
    "h": "Liverpool city centre office block work could start 'early in the New Year'",
@@ -89,20 +90,20 @@
  ],
  "gossip": [
   {
+   "h": "Andoni Iraola says Virgil van Dijk 'fundamental' at Liverpool as potential free transfer exit looms",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-says-virgil-van-35045199",
+   "iso": "2026-12-11T14:30:00.000Z",
+   "s": "Andoni Iraola opens up on Virgil van Dijk's importance with the Liverpool captain able to discuss a free transfer from January 1",
+   "tag": "TRUSTED"
+  },
+  {
    "h": "Fabrizio Romano reveals Liverpool actively trying to sign &#163;47m midfielder",
    "src": "TEAMtalk on MSN",
    "url": "https://www.msn.com/en-gb/news/other/fabrizio-romano-reveals-liverpool-actively-trying-to-sign-47m-midfielder/ar-AA2jnxb1",
    "iso": "2026-12-11T13:56:43.000Z",
    "s": "The transfer guru brings an update on the Reds’ quest to sign the Senegal international star…",
    "tag": "TRUSTED"
-  },
-  {
-   "h": "Trent Alexander-Arnold: Jose Mourinho reaches decision on selling Real Madrid flop to Liverpool in January",
-   "src": "TEAMtalk",
-   "url": "https://www.teamtalk.com/news/jose-mourinho-trent-alexander-arnold-real-madrid-sale-decision-fabrizio-romano-update",
-   "iso": "2026-12-11T12:08:00.000Z",
-   "s": "Fabrizio Romano has revealed Real Madrid manager Jose Mourinho’s stance on selling Trent Alexander-Arnold, amid interest from Liverpool to bring the right-back back to Anfield. TEAMtalk’s transfer…",
-   "tag": "RUMOUR"
   },
   {
    "h": "Jeremy Jacquet interview: Liverpool defender reveals why he's settled into life at Anfield so well, including the help from Virgil van Dijk",
@@ -115,9 +116,17 @@
   {
    "h": "There's a chance he'll leave: Fabrizio Romano shares concerning Liverpool contract update on Alexis Mac Allister",
    "src": "Yardbarker on MSN",
-   "url": "https://www.msn.com/en-gb/news/other/theres-a-chance-hell-leave-fabrizio-romano-shares-concerning-liverpool-contract-update-on-alexis-mac-allister/ar-AA2jnw0c",
+   "url": "https://www.msn.com/en-gb/sport/football/there-s-a-chance-he-ll-leave-fabrizio-romano-shares-concerning-liverpool-contract-update-on-alexis-mac-allister/ar-AA2jnw0c",
    "iso": "2026-12-11T11:23:50.000Z",
    "s": "Liverpool remain in negotiations with Alexis Mac Allister over a new contract, but transfer expert Fabrizio Romano has revealed that the midfielder could leave Anfield next summer if an agreement…",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "Andoni Iraola can be satisfied with where Liverpool are going - but help has to come soon",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-can-satisfied-liverpool-35043615",
+   "iso": "2026-12-11T08:02:00.000Z",
+   "s": "As we approach the midway point of the busiest and most intense period of the season, Andoni Iraola might be forgiven for briefly taking stock at Liverpool. The Reds' head coach may not necessarily…",
    "tag": "TRUSTED"
   },
   {

@@ -18,6 +18,8 @@ jobs:
           node-version: 20
       - name: Build data.json
         run: node scripts/build.mjs
+        env:
+          ONESIGNAL_API_KEY: ${{ secrets.ONESIGNAL_API_KEY }}
       - name: Commit if changed
         run: |
           if [ -n "$(git status --porcelain data.json)" ]; then

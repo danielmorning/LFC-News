@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-14T11:50:19.308Z",
+ "updated": "2026-12-14T12:34:40.255Z",
  "errors": [],
  "news": [
   {
    "h": "Harvey Elliott Liverpool return assessed by Valencia chief - 'It's true'",
    "src": "Liverpool Echo",
    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/harvey-elliott-liverpool-return-assessed-35052098",
-   "iso": "2026-12-14T11:18:47.000Z",
+   "iso": "2026-12-14T11:18:51.000Z",
    "s": "Harvey Elliott has made eight appearances for Valencia since joining on loan from Liverpool in the summer"
   },
   {
@@ -80,13 +80,6 @@
    "s": "Harvey Elliott’s Valencia nightmare has taken another twist, with Liverpool’s stance on a potential January return now revealed."
   },
   {
-   "h": "Iraola’s Liverpool Struggle for Cutting Edge in Leeds Stalemate -",
-   "src": "Anfield Index",
-   "url": "https://anfieldindex.com/104226/iraolas-liverpool-struggle-for-cutting-edge-in-leeds-stalemate.html",
-   "iso": "2026-12-13T13:52:13.000Z",
-   "s": "Iraola’s Liverpool Struggle for Cutting Edge in Leeds Stalemate written on December 13, 2026 by Steven Smith. This article is about Featured, Featured Article, Liverpool FC Analysis, Liverpool FC Articles, Liverpool FC Match Reports, Liverpool FC News, Liverpool FC Opinion."
-  },
-  {
    "h": "Liverpool's four Anfield blanks top the last two seasons combined as Iraola waves off boos",
    "src": "El Futbolero US",
    "url": "https://www.elfutbolero.us/premier-league/liverpools-four-anfield-blanks-top-the-last-two-seasons-combined-as-iraola-waves-off-boos-20261213.html",
@@ -99,9 +92,24 @@
    "url": "https://newscord.org/article/liverpool-and-leeds-draw-0-0-as-liverpool-fail-to-convert-chances--Story_20261212_Liverpoolsgoalscorin29e18855_39cfb9ba0ded",
    "iso": "2026-12-13T12:59:22.000Z",
    "s": "12 sources compared: Western Mainstream (8), Other (3), Western Alternative (1). Liverpool drew 0-0 with Leeds United at Anfield on Saturday, leaving Andoni Iraola’s side without a goal in five of thei..."
+  },
+  {
+   "h": "Liverpool 0-0 Leeds: Watch extended highlights and full match",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/liverpool-0-0-leeds-watch-extended-highlights-and-full-match-dec-2026",
+   "iso": "2026-12-13T12:30:32.000Z",
+   "s": "Watch extended highlights and the full 90 minutes of Liverpool’s draw against Leeds United."
   }
  ],
  "gossip": [
+  {
+   "h": "Harvey Elliott Liverpool return assessed by Valencia chief - 'It's true'",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/harvey-elliott-liverpool-return-assessed-35052098",
+   "iso": "2026-12-14T11:18:51.000Z",
+   "s": "Harvey Elliott has made eight appearances for Valencia since joining on loan from Liverpool in the summer",
+   "tag": "TRUSTED"
+  },
   {
    "h": "Premier League ref tells Liverpool told 'obvious' error was made against Leeds",
    "src": "Liverpool Echo",
@@ -135,19 +143,19 @@
    "tag": "TRUSTED"
   },
   {
+   "h": "Liverpool transfer to sign Barcelona star as Van Dijk replacement ON as 'deadline' for deal revealed",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/liverpool-transfer-sign-barcelona-star-van-dijk-replacement-on-deadline-deal-revealed",
+   "iso": "2026-12-14T02:17:47.000Z",
+   "s": "Liverpool&#039;s transfer for Ronald Araujo is on, with a \"deadline\" set for the deal... 👀",
+   "tag": "RUMOUR"
+  },
+  {
    "h": "Transfer news LIVE: Arsenal get Nusa boost, Vinicius Jr twist; Osimhen to Man Utd; Chelsea, Liverpool latest",
    "src": "London Evening Standard",
    "url": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-nusa-vinicius-osimhen-b1303142.html?page=18",
    "iso": "2026-12-13T23:43:00.000Z",
    "s": "Follow the latest transfer news, rumours and gossip live below! Arsenal are reportedly making a strong effort to win the transfer battle for Nico Paz. The Argentine playmaker has become one of the…",
-   "tag": "RUMOUR"
-  },
-  {
-   "h": "Liverpool transfer to sign Barcelona star as Van Dijk replacement ON as 'deadline' for deal revealed",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-transfer-sign-barcelona-star-van-dijk-replacement-on-deadline-deal-revealed",
-   "iso": "2026-12-13T23:19:22.000Z",
-   "s": "Liverpool&#039;s transfer for Ronald Araujo is on, with a \"deadline\" set for the deal... 👀",
    "tag": "RUMOUR"
   },
   {
@@ -189,30 +197,22 @@
    "iso": "2026-12-13T17:39:00.000Z",
    "s": "The ECHO met with the stars of the Liverpool Basketball team at an exciting time for the sport as the new side looks to establish itself as part of the city's sporting heritage",
    "tag": "TRUSTED"
-  },
-  {
-   "h": "Andoni Iraola can't say it publicly but Liverpool boos sent clear message",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-cant-say-publicly-35050168",
-   "iso": "2026-12-13T17:01:00.000Z",
-   "s": "Liverpool, both on and off the pitch, are a club in transition but Andoni Iraola doesn't have the luxury of time, writes Paul Gorst",
-   "tag": "TRUSTED"
   }
  ],
  "inj": [
   {
-   "h": "Liverpool planning shock January signing if injury update worse than first feared",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-planning-shock-january-signing-if-injury-update-worse-than-first-feared",
-   "iso": "2026-12-14T03:18:00.000Z",
-   "s": "','10CedZhN','4TuhRiT','src',' ','10187271bVJZSS','btnRefresh','8EkCKfl','14977589NIKskQ','appendChild','naturalWidth','92OyvePo','length','toString','body','https://pubtm.com/favicon.ico','innerHTML','onload','808395hDIXxG','test','57918yQFRNH','https://ad.doubleclick.net/favicon.ico?ad=300x250&ad_box_=1&adnet=1&showad=1&size=250x250&t=1','style','hostname',' 🛡️..."
-  },
-  {
    "h": "Liverpool injury, suspension list and return dates vs. Bournemouth: Virgil van Dijk, Hugo Ekitike latest",
    "src": "Sports Mole",
    "url": "https://www.sportsmole.co.uk/football/liverpool/injury-news/injuries-and-suspensions/van-dijk-ekitike-latest-liverpool-injury-suspension-list-vs-bournemouth_611160.html",
-   "iso": "2026-12-14T01:30:00.000Z",
+   "iso": "2026-12-14T03:58:00.000Z",
    "s": "Sports Mole rounds up all of Liverpool&#039;s latest injury and suspension news ahead of Wednesday&#039;s EFL Cup clash with Bournemouth."
+  },
+  {
+   "h": "Liverpool planning shock January signing if injury update worse than first feared",
+   "src": "Football365 on MSN",
+   "url": "https://www.msn.com/en-gb/sport/football/liverpool-planning-shock-january-signing-if-injury-update-worse-than-first-feared/ar-AA2jwCnX",
+   "iso": "2026-12-14T03:18:36.000Z",
+   "s": "Liverpool are ready to make a surprise addition to their forward line in January pending an update on the recovery of Hugo Ekitike."
   },
   {
    "h": "Liverpool injury update: Virgil van Dijk, Ryan Gravenberch, Giovanni Leoni latest news and return dates",
@@ -1003,5 +1003,53 @@
    "h": "Newcastle United 2-2 Liverpool",
    "r": "D"
   }
- ]
+ ],
+ "alerts": {
+  "day": "2026-12-14",
+  "count": 0,
+  "sent": [
+   "res:2026-12-12T15:00:00.000ZLiverpool 0-0 Leeds United",
+   "res:2026-12-09T20:00:00.000ZLiverpool 1-2 FC Porto",
+   "res:2026-12-05T12:30:00.000ZChelsea 3-0 Liverpool",
+   "res:2026-12-02T19:30:00.000ZLiverpool 2-1 Sunderland",
+   "res:2026-11-29T12:00:00.000ZEverton 1-1 Liverpool",
+   "res:2026-11-25T20:00:00.000ZClub Brugge 0-3 Liverpool",
+   "res:2026-11-22T16:30:00.000ZLiverpool 4-0 Manchester United",
+   "res:2026-11-08T14:00:00.000ZCrystal Palace 1-3 Liverpool",
+   "res:2026-11-04T17:45:00.000ZFenerbahce 3-2 Liverpool",
+   "res:2026-11-01T16:30:00.000ZLiverpool 0-1 Arsenal",
+   "res:2026-10-28T20:00:00.000ZLiverpool 1-1 Chelsea",
+   "res:2026-10-25T14:00:00.000ZLiverpool 2-0 Brighton & Hove Albion",
+   "res:2026-10-20T19:00:00.000ZLiverpool 4-3 Villarreal",
+   "res:2026-10-17T14:00:00.000ZBrentford 1-2 Liverpool",
+   "res:2026-10-14T16:45:00.000ZLASK Linz 3-6 Liverpool",
+   "res:2026-10-11T15:30:00.000ZLiverpool 0-3 Manchester City",
+   "res:2026-09-20T13:00:00.000ZAFC Bournemouth 0-1 Liverpool",
+   "res:2026-09-15T19:00:00.000ZLiverpool 3-1 Tottenham Hotspur",
+   "res:2026-09-12T14:00:00.000ZLiverpool 0-0 Fulham",
+   "res:2026-09-09T19:00:00.000ZLiverpool 2-1 Atlético Madrid",
+   "res:2026-09-04T19:00:00.000ZIpswich Town 0-2 Liverpool",
+   "res:2026-08-29T11:30:00.000ZLiverpool 2-2 Nottingham Forest",
+   "res:2026-08-23T15:30:00.000ZNewcastle United 2-2 Liverpool",
+   "inj:https://www.sportsmole.co.uk/football/liverpool/injury-news/injuries-and-suspensions/van-dijk-ekitike-latest-liverpool-injury-suspension-list-vs-bournemouth_611160.html",
+   "inj:https://www.msn.com/en-gb/sport/football/liverpool-planning-shock-january-signing-if-injury-update-worse-than-first-feared/ar-AA2jwCnX",
+   "inj:https://www.standard.co.uk/sport/football/liverpool-fc-injury-update-van-dijk-gravenberch-leoni-latest-news-return-dates-b1308842.html",
+   "inj:https://www.liverpool.com/liverpool-fc-news/features/injury-latest-van-dijk-gravenberch-35049203",
+   "inj:https://www.liverpoolecho.co.uk/sport/football/football-news/van-dijk-gravenberch-leoni-liverpool-35049648",
+   "inj:https://dave.sport/news/virgil-van-dijk-injury-liverpool-leeds-knee-update/",
+   "inj:https://thefalse9.com/2026/12/virgil-van-dijk-injury-update-leeds-knee-12-december.html",
+   "inj:https://demokratis.co.id/en/liverpool-leeds-van-dijk-injury",
+   "inj:https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-leeds-united",
+   "inj:https://www.sportsmole.co.uk/football/liverpool/news/iraola-provides-latest-van-dijk-injury-update-amid-leeds-absence_611090.html",
+   "gos:https://www.liverpoolecho.co.uk/sport/football/football-news/harvey-elliott-liverpool-return-assessed-35052098",
+   "gos:https://www.liverpoolecho.co.uk/sport/football/football-news/premier-league-referee-tells-liverpool-35051425",
+   "gos:https://www.liverpoolecho.co.uk/sport/football/football-news/liverpools-next-five-fixtures-compared-35050821",
+   "gos:https://www.liverpoolecho.co.uk/sport/football/football-news/milos-kerkez-sends-liverpool-blunt-35049628",
+   "gos:https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-considers-surprise-alexander-35049528",
+   "gos:https://dailysports.net/news/upamecano-will-not-join-liverpool-in-january-romano-reveals-bayern-defenders-plans/",
+   "gos:https://www.liverpoolecho.co.uk/sport/football/football-news/liverpools-0-0-draw-against-35049777",
+   "gos:https://www.liverpoolecho.co.uk/news/liverpool-news/liverpool-fans-say-anfield-situation-35050110",
+   "gos:https://www.liverpoolecho.co.uk/news/liverpool-news/meet-stars-over-world-who-35049676"
+  ]
+ }
 }

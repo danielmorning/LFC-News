@@ -32,6 +32,8 @@ body{font:15px/1.35 Verdana,Tahoma,Geneva,sans-serif;color:#fff;max-width:560px;
 .tabs{display:flex;gap:6px;padding:10px 10px 0;overflow-x:auto;scrollbar-width:none}
 .tabs::-webkit-scrollbar{display:none}
 .tabs .btn{flex:none}
+.alerts{margin:10px 10px 0;padding:8px 10px;background:#18246b;border:2px solid var(--navyline);font-size:13px;color:var(--mute);display:none;align-items:center;gap:10px;justify-content:space-between}
+.alerts.show{display:flex}.alerts b{color:var(--yellow)}
 .status{margin:10px 10px 0;padding:8px 10px;background:#18246b;border:2px solid var(--navyline);font-size:13px;color:var(--mute);display:none}
 .status.show{display:block}
 .status b{color:var(--yellow)}
@@ -84,6 +86,7 @@ tr.cut td{border-bottom:2px solid var(--yellow)}
   <div><h1>Liverpool</h1><p>Manager: Andoni Iraola<br><span id="pos"></span><br><span id="next"></span></p></div>
 </div>
 <div class="status" id="status"></div>
+<div class="alerts" id="alerts"></div>
 <div class="tabs" id="tabs"></div>
 <div class="panel">
   <div class="ph"><span id="ptitle"></span><small id="pstamp"></small></div>
@@ -93,7 +96,26 @@ tr.cut td{border-bottom:2px solid var(--yellow)}
 <div class="foot" id="foot"></div>
 </div>
 
+<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
 <script>
+window.OneSignalDeferred=window.OneSignalDeferred||[];
+OneSignalDeferred.push(function(OneSignal){
+  OneSignal.init({appId:"d23d9ad8-df22-45ee-b718-2422ceb7d8de",serviceWorkerPath:"/LFC-News/OneSignalSDKWorker.js",serviceWorkerParam:{scope:"/LFC-News/"},allowLocalhostAsSecureOrigin:true,notifyButton:{enable:false}}).then(function(){window.OS=OneSignal;alertsBar()}).catch(function(){});
+});
+function alertsBar(){
+  var box=document.getElementById("alerts");if(!box)return;box.textContent="";
+  var ios=/iPad|iPhone|iPod/.test(navigator.userAgent),standalone=window.navigator.standalone===true||(window.matchMedia&&matchMedia("(display-mode: standalone)").matches);
+  var msg=document.createElement("span");box.appendChild(msg);
+  if(ios&&!standalone){msg.innerHTML="<b>Alerts:</b> add this page to your Home Screen (Share, then Add to Home Screen) and open it from there to turn on alerts.";box.className="alerts show";return}
+  if(!window.OS||!("Notification" in window)){return}
+  var perm=window.OS.Notifications.permission,on=false;try{on=perm&&window.OS.User.PushSubscription.optedIn}catch(e){}
+  if(on){msg.innerHTML="<b>Alerts are on.</b> Up to 3 a day: results, injuries, trusted transfer news. Turn off in your phone's notification settings.";box.className="alerts show";return}
+  if(Notification.permission==="denied"){msg.innerHTML="<b>Alerts are blocked</b> for this page. Allow notifications for it in your phone's settings.";box.className="alerts show";return}
+  msg.innerHTML="<b>Alerts:</b> get a notification for results, injuries and trusted transfer news (max 3 a day).";
+  var b=document.createElement("button");b.className="btn";b.textContent="Turn on";
+  b.onclick=function(){window.OS.Notifications.requestPermission().then(function(){try{window.OS.User.PushSubscription.optIn()}catch(e){}setTimeout(alertsBar,800)})};
+  box.appendChild(b);box.className="alerts show";
+}
 var OPEN=null;
 var TABS=[["news","News Inbox"],["gossip","Transfer Gossip"],["inj","Injuries"],["fix","Fixtures"],["res","Results"],["pl","League"],["cl","Champions League"]];
 var TITLES={news:"News Inbox",gossip:"Transfer Gossip",inj:"Injury Room",fix:"Fixtures",res:"Results",pl:"Premier League",cl:"Champions League"};
@@ -214,7 +236,7 @@ async function load(manual){
 
 header();render();
 $("refresh").onclick=function(){load(true)};
-load(false);
+load(false);alertsBar();
 document.addEventListener("visibilitychange",function(){if(!document.hidden&&Date.now()-checkedAt>5*60e3)load(false)});
 setInterval(function(){if(!document.hidden)load(false)},10*60e3);
 </script>

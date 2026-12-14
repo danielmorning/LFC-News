@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T20:19:48.193Z",
+ "updated": "2026-12-14T21:36:24.937Z",
  "errors": [],
  "news": [
   {
@@ -8,6 +8,13 @@
    "url": "https://www.liverpoolfc.com/matches/mens-team/liverpool-v-bournemouth-english-league-cup-20261216",
    "iso": "2026-12-14T19:04:15.000Z",
    "s": "Join us in our match centre for this Carabao Cup match between Liverpool and Bournemouth at Anfield in"
+  },
+  {
+   "h": "PREVIEW | Liverpool vs Bournemouth: team news, lineups, predictions (League Cup 16/12)",
+   "src": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/soccer/articles/preview-liverpool-vs-bournemouth-team-190000583.html",
+   "iso": "2026-12-14T19:00:00.000Z",
+   "s": "Liverpool and Bournemouth clash this Wednesday at the Anfield for a match of the quarter-finals of the League Cup.In their last game, Liverpool drew 0-0 with Leeds United (Premier League 2026/27). In ..."
   },
   {
    "h": "Liverpool and Leeds draw 0-0 after a late goalmouth escape act",
@@ -71,13 +78,6 @@
    "url": "https://dave.sport/news/liverpool-games-fixtures-december-january/",
    "iso": "2026-12-14T12:33:08.000Z",
    "s": "Liverpool games from 16 December 2026 to 5 January 2027: all six fixtures, GMT kick-off times and UK TV channels, starting with Bournemouth."
-  },
-  {
-   "h": "Steven Gerrard issues two contract demands as he urges Liverpool not to repeat mistake",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-steven-gerrard-contract-transfer-35055658",
-   "iso": "2026-12-14T11:48:00.000Z",
-   "s": "Steven Gerrard has urged Liverpool to re-sign both Virgil van Dijk and Alisson for one more season. Both Reds superstars are out of contract at the end of the current campaign. Van Dijk and Alisson…"
   },
   {
    "h": "Harvey Elliott Liverpool return assessed by Valencia chief - 'It's true'",
@@ -167,14 +167,6 @@
    "tag": "TRUSTED"
   },
   {
-   "h": "Latest: Liverpool ready to move early for defender as European rivals take notice",
-   "src": "CaughtOffside",
-   "url": "https://www.caughtoffside.com/2026/12/14/latest-liverpool-ready-to-move-early-for-defender/",
-   "iso": "2026-12-14T08:49:11.000Z",
-   "s": "Alfredo is one of the most highly respected football journalists in Italy, breaking many of the biggest transfer news... read more",
-   "tag": "RUMOUR"
-  },
-  {
    "h": "Transfer news LIVE: Arsenal get Nusa boost, Vinicius Jr twist; Osimhen to Man Utd; Chelsea, Liverpool latest",
    "src": "London Evening Standard",
    "url": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-nusa-vinicius-osimhen-b1303142.html?page=19",
@@ -197,6 +189,14 @@
    "iso": "2026-12-14T06:55:25.000Z",
    "s": "Ronald Araujo is &#039;stalling&#039; on a Liverpool permanent transfer in January... 😮",
    "tag": "RUMOUR"
+  },
+  {
+   "h": "Milos Kerkez sends Liverpool blunt message after Leeds frustration – 'You have to close it'",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/milos-kerkez-sends-liverpool-blunt-35049628",
+   "iso": "2026-12-14T06:00:00.000Z",
+   "s": "Milos Kerkez believes Liverpool need to become more clinical after Saturday's goalless draw with Leeds United",
+   "tag": "TRUSTED"
   }
  ],
  "inj": [
@@ -208,6 +208,13 @@
    "s": "Tonali injury update: De Zerbi left Sandro Tonali out at Hull after he felt pain against Arsenal, with Van Hecke ill. What it means for Spurs at Anfield."
   },
   {
+   "h": "PREVIEW | Liverpool vs Bournemouth: team news, lineups, predictions (League Cup 16/12)",
+   "src": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/soccer/articles/preview-liverpool-vs-bournemouth-team-190000583.html",
+   "iso": "2026-12-14T19:00:00.000Z",
+   "s": "Liverpool and Bournemouth clash this Wednesday at the Anfield for a match of the quarter-finals of the League Cup.In their last game, Liverpool drew 0-0 with Leeds United (Premier League 2026/27). In ..."
+  },
+  {
    "h": "Liverpool injury, suspension list and return dates vs. Bournemouth: Virgil van Dijk, Hugo Ekitike latest",
    "src": "Sports Mole",
    "url": "https://www.sportsmole.co.uk/football/liverpool/injury-news/injuries-and-suspensions/van-dijk-ekitike-latest-liverpool-injury-suspension-list-vs-bournemouth_611160.html",
@@ -216,17 +223,10 @@
   },
   {
    "h": "Liverpool planning shock January signing if injury update worse than first feared",
-   "src": "Football365 on MSN",
-   "url": "https://www.msn.com/en-gb/sport/football/liverpool-planning-shock-january-signing-if-injury-update-worse-than-first-feared/ar-AA2jwCnX",
-   "iso": "2026-12-14T03:18:36.000Z",
-   "s": "Liverpool are ready to make a surprise addition to their forward line in January pending an update on the recovery of Hugo Ekitike."
-  },
-  {
-   "h": "Liverpool: Critical Hugo Ekitike fitness update as FSG reach major decision on January striker signing – Exclusive",
-   "src": "TEAMtalk on MSN",
-   "url": "https://www.msn.com/en-us/news/other/liverpool-critical-hugo-ekitike-fitness-update-as-fsg-reach-major-decision-on-january-striker-signing-exclusive/ar-AA2jw00e",
-   "iso": "2026-12-14T01:47:10.000Z",
-   "s": "FSG are waiting on final medical updates regarding Ekitike’s recovery from a ruptured Achilles before deciding whether to pull the trigger on a huge January transfer for a new forward, TEAMtalk unders…"
+   "src": "Football365",
+   "url": "https://www.football365.com/news/liverpool-planning-shock-january-signing-if-injury-update-worse-than-first-feared",
+   "iso": "2026-12-14T03:18:00.000Z",
+   "s": "','10CedZhN','4TuhRiT','src',' ','10187271bVJZSS','btnRefresh','8EkCKfl','14977589NIKskQ','appendChild','naturalWidth','92OyvePo','length','toString','body','https://pubtm.com/favicon.ico','innerHTML','onload','808395hDIXxG','test','57918yQFRNH','https://ad.doubleclick.net/favicon.ico?ad=300x250&ad_box_=1&adnet=1&showad=1&size=250x250&t=1','style','hostname',' 🛡️..."
   },
   {
    "h": "Liverpool injury update: Virgil van Dijk, Ryan Gravenberch, Giovanni Leoni latest news and return dates",

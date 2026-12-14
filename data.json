@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-14T18:58:09.813Z",
+ "updated": "2026-12-14T20:19:48.193Z",
  "errors": [],
  "news": [
+  {
+   "h": "Liverpool / Bournemouth - Carabao Cup - Anfield",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/matches/mens-team/liverpool-v-bournemouth-english-league-cup-20261216",
+   "iso": "2026-12-14T19:04:15.000Z",
+   "s": "Join us in our match centre for this Carabao Cup match between Liverpool and Bournemouth at Anfield in"
+  },
+  {
+   "h": "Liverpool and Leeds draw 0-0 after a late goalmouth escape act",
+   "src": "Digg",
+   "url": "https://digg.com/sports/w1qud96j",
+   "iso": "2026-12-14T18:47:14.000Z",
+   "s": "Liverpool and Leeds drew 0-0 at Anfield, with a late flurry of chances producing everything except a winner."
+  },
   {
    "h": "Liverpool vs Bournemouth Preview, prediction, injury news & lineups | Carabao Cup 2026-27 quarterfinal",
    "src": "Khel Now",
@@ -15,6 +29,13 @@
    "url": "https://motleedsnews.com/match/nico-elvedi-incident-scrutinised-on-sky-sports-in-leeds-united-penalty-verdict-vs-liverpool",
    "iso": "2026-12-14T17:00:00.000Z",
    "s": "Nico Elvedi gave Stuart Attwell a decision to make as Leeds United faced Liverpool on Saturday. The Switzerland international must've had his heart in his mouth"
+  },
+  {
+   "h": "Florian Wirtz decision was strange and Alexander Isak is beginning to look desperate for Liverpool",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/florian-wirtz-decision-strange-alexander-35053632",
+   "iso": "2026-12-14T15:18:00.000Z",
+   "s": "The first part of John Aldridge's ECHO column assesses the 0-0 draw against Leeds United and what exactly is holding Alexander Isak back"
   },
   {
    "h": "Tuesday: Watch Andoni Iraola's pre-Bournemouth press conference",
@@ -52,6 +73,13 @@
    "s": "Liverpool games from 16 December 2026 to 5 January 2027: all six fixtures, GMT kick-off times and UK TV channels, starting with Bournemouth."
   },
   {
+   "h": "Steven Gerrard issues two contract demands as he urges Liverpool not to repeat mistake",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-steven-gerrard-contract-transfer-35055658",
+   "iso": "2026-12-14T11:48:00.000Z",
+   "s": "Steven Gerrard has urged Liverpool to re-sign both Virgil van Dijk and Alisson for one more season. Both Reds superstars are out of contract at the end of the current campaign. Van Dijk and Alisson…"
+  },
+  {
    "h": "Harvey Elliott Liverpool return assessed by Valencia chief - 'It's true'",
    "src": "Liverpool Echo",
    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/harvey-elliott-liverpool-return-assessed-35052098",
@@ -66,39 +94,11 @@
    "s": "Fleetwood Town wait to learn opponents after stunning Arsenal - but they will need to beat Everton first"
   },
   {
-   "h": "Premier League referee tells Liverpool 'obvious' error was made vs Leeds - 'I don't get it'",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/premier-league-referee-tells-liverpool-35051425",
-   "iso": "2026-12-14T09:48:50.000Z",
-   "s": "Liverpool wanted a penalty in the 40th minute of the match when Florian Wirtz was tripped by Leeds defender Nico Elvedi"
-  },
-  {
-   "h": "Steven Gerrard hits back at Arne Slot Liverpool sacking claim - 'Your team weren't good enough'",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/steven-gerrard-hits-back-arne-35054868",
-   "iso": "2026-12-14T08:27:00.000Z",
-   "s": "Liverpool legend Steven Gerrard says Arne Slot didn't live up to Liverpool's standards in his second season as manager"
-  },
-  {
-   "h": "Florian Wirtz decision was strange and Alexander Isak is beginning to look desperate for Liverpool",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/florian-wirtz-decision-strange-alexander-35053632",
-   "iso": "2026-12-14T07:18:00.000Z",
-   "s": "The first part of John Aldridge's ECHO column assesses the 0-0 draw against Leeds United and what exactly is holding Alexander Isak back"
-  },
-  {
-   "h": "Liverpool's next five fixtures compared to Man City, Brighton and Brentford after slip punished",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpools-next-five-fixtures-compared-35050821",
-   "iso": "2026-12-14T07:00:00.000Z",
-   "s": "Liverpool have five more Premier League games before the FA Cup tie at Nottingham Forest on January 9 and they can ill-afford to keep dropping points"
-  },
-  {
-   "h": "Milos Kerkez sends Liverpool blunt message after Leeds frustration – 'You have to close it'",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/milos-kerkez-sends-liverpool-blunt-35049628",
-   "iso": "2026-12-14T06:00:00.000Z",
-   "s": "Milos Kerkez believes Liverpool need to become more clinical after Saturday's goalless draw with Leeds United"
+   "h": "Liverpool reject Harvey Elliott's departure to Val… | Yalla Shoot",
+   "src": "YSscores",
+   "url": "https://www.ysscores.com/en/news/14122532/liverpool-reject-harvey-elliotts-departure-to-valencia-in-january",
+   "iso": "2026-12-14T10:03:41.000Z",
+   "s": "Negotiations for Englishman Harvey Elliott&#039;s departure to Valencia before the winter transfer window are stalling, as Liverpool insist on his stay until the…"
   }
  ],
  "gossip": [
@@ -119,6 +119,14 @@
    "tag": "RUMOUR"
   },
   {
+   "h": "Florian Wirtz decision was strange and Alexander Isak is beginning to look desperate for Liverpool",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/florian-wirtz-decision-strange-alexander-35053632",
+   "iso": "2026-12-14T15:18:00.000Z",
+   "s": "The first part of John Aldridge's ECHO column assesses the 0-0 draw against Leeds United and what exactly is holding Alexander Isak back",
+   "tag": "TRUSTED"
+  },
+  {
    "h": "Florian Wirtz could not be doing more for Liverpool and three Premier League stats prove it",
    "src": "Liverpool Echo",
    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/florian-wirtz-could-not-doing-35053307",
@@ -132,6 +140,14 @@
    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-premier-league-szoboszlai-verdict-35053277",
    "iso": "2026-12-14T13:50:00.000Z",
    "s": "Liverpool's opening goal in their 2-1 victory over Sunderland in the Premier League was closely checked by VAR before being awarded",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "Steven Gerrard issues two contract demands as he urges Liverpool not to repeat mistake",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-steven-gerrard-contract-transfer-35055658",
+   "iso": "2026-12-14T11:48:00.000Z",
+   "s": "Steven Gerrard has urged Liverpool to re-sign both Virgil van Dijk and Alisson for one more season. Both Reds superstars are out of contract at the end of the current campaign. Van Dijk and Alisson…",
    "tag": "TRUSTED"
   },
   {
@@ -175,31 +191,22 @@
    "tag": "TRUSTED"
   },
   {
-   "h": "Milos Kerkez sends Liverpool blunt message after Leeds frustration – 'You have to close it'",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/milos-kerkez-sends-liverpool-blunt-35049628",
-   "iso": "2026-12-14T06:00:00.000Z",
-   "s": "Milos Kerkez believes Liverpool need to become more clinical after Saturday's goalless draw with Leeds United",
-   "tag": "TRUSTED"
-  },
-  {
-   "h": "Andoni Iraola considers surprise Alexander Isak alternative as Liverpool boss gets double boost",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-considers-surprise-alexander-35049528",
-   "iso": "2026-12-14T05:06:44.000Z",
-   "s": "A look at how Liverpool could line up when they host Bournemouth in the Carabao Cup on Wednesday night",
-   "tag": "TRUSTED"
-  },
-  {
    "h": "Liverpool react to Ronald Araujo blocking transfer being finalised in January for one crucial reason",
    "src": "Football365",
    "url": "https://www.football365.com/news/liverpool-react-ronald-araujo-blocking-transfer-finalised-january-one-crucial-reason",
-   "iso": "2026-12-14T03:52:51.000Z",
+   "iso": "2026-12-14T06:55:25.000Z",
    "s": "Ronald Araujo is &#039;stalling&#039; on a Liverpool permanent transfer in January... 😮",
    "tag": "RUMOUR"
   }
  ],
  "inj": [
+  {
+   "h": "Tonali Injury Update: Spurs Leave Him Out at Hull, Liverpool Next (14 December)",
+   "src": "The False 9",
+   "url": "https://thefalse9.com/2026/12/sandro-tonali-injury-update-hull-liverpool-14-december.html",
+   "iso": "2026-12-14T19:41:37.000Z",
+   "s": "Tonali injury update: De Zerbi left Sandro Tonali out at Hull after he felt pain against Arsenal, with Van Hecke ill. What it means for Spurs at Anfield."
+  },
   {
    "h": "Liverpool injury, suspension list and return dates vs. Bournemouth: Virgil van Dijk, Hugo Ekitike latest",
    "src": "Sports Mole",
@@ -262,13 +269,6 @@
    "url": "https://thefalse9.com/2026/12/virgil-van-dijk-injury-update-leeds-knee-12-december.html",
    "iso": "2026-12-12T14:40:23.000Z",
    "s": "Virgil van Dijk missed Liverpool's 0-0 draw with Leeds with a knee problem, his first Premier League absence since May 2025. Spurs on 19 December is next."
-  },
-  {
-   "h": "Liverpool Face Leeds With Van Dijk Injury Doubt",
-   "src": "Demokratis.co.id",
-   "url": "https://demokratis.co.id/en/liverpool-leeds-van-dijk-injury",
-   "iso": "2026-12-12T14:29:52.000Z",
-   "s": "There is an issue between Cloudflare's cache and your origin web server. Cloudflare monitors for these errors and automatically investigates the cause. To help support the investigation, you can pull the corresponding error log from your web server and submit it our support team. Please include the Ray ID (which is at the bottom of this error page).Additional troubleshooting resources."
   }
  ],
  "fix": [

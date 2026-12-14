@@ -1,7 +1,28 @@
 {
- "updated": "2026-12-14T13:46:01.413Z",
+ "updated": "2026-12-14T15:35:24.587Z",
  "errors": [],
  "news": [
+  {
+   "h": "Tuesday: Watch Andoni Iraola's pre-Bournemouth press conference",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/en/news/watch-andoni-iraola-pre-bournemouth-carabao-cup-press-conference",
+   "iso": "2026-12-14T15:01:25.000Z",
+   "s": "Watch Andoni Iraola preview Liverpool's Carabao Cup quarter-final against AFC Bournemouth live from 1.30pm GMT on Tuesday."
+  },
+  {
+   "h": "Florian Wirtz could not be doing more for Liverpool and three Premier League stats prove it",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/florian-wirtz-could-not-doing-35053307",
+   "iso": "2026-12-14T14:02:00.000Z",
+   "s": "Florian Wirtz is continually delivering impressive performances for Liverpool right now, even if his displays aren't getting the rewards they deserve"
+  },
+  {
+   "h": "Liverpool receive final verdict as Premier League panel vote on Dominik Szoboszlai controversy",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-premier-league-szoboszlai-verdict-35053277",
+   "iso": "2026-12-14T13:50:00.000Z",
+   "s": "Liverpool's opening goal in their 2-1 victory over Sunderland in the Premier League was closely checked by VAR before being awarded"
+  },
   {
    "h": "Liverpool games: essential TV guide to the next 6 fixtures",
    "src": "Dave.Sport",
@@ -13,7 +34,7 @@
    "h": "Harvey Elliott Liverpool return assessed by Valencia chief - 'It's true'",
    "src": "Liverpool Echo",
    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/harvey-elliott-liverpool-return-assessed-35052098",
-   "iso": "2026-12-14T11:18:47.000Z",
+   "iso": "2026-12-14T11:18:51.000Z",
    "s": "Harvey Elliott has made eight appearances for Valencia since joining on loan from Liverpool in the summer"
   },
   {
@@ -24,10 +45,10 @@
    "s": "Fleetwood Town wait to learn opponents after stunning Arsenal - but they will need to beat Everton first"
   },
   {
-   "h": "Premier League ref tells Liverpool told 'obvious' error was made against Leeds",
+   "h": "Premier League referee tells Liverpool 'obvious' error was made vs Leeds - 'I don't get it'",
    "src": "Liverpool Echo",
    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/premier-league-referee-tells-liverpool-35051425",
-   "iso": "2026-12-14T09:46:00.000Z",
+   "iso": "2026-12-14T09:48:50.000Z",
    "s": "Liverpool wanted a penalty in the 40th minute of the match when Florian Wirtz was tripped by Leeds defender Nico Elvedi"
   },
   {
@@ -78,43 +99,30 @@
    "url": "https://m.dongqiudi.com/en/highlights/54483734",
    "iso": "2026-12-13T16:40:54.000Z",
    "s": "Liverpool 0-0 Leeds United (Premier League, 12 Dec 2026). Watch the highlights and goals in the All Football app; key moments, line-ups and match stats here."
-  },
-  {
-   "h": "Liverpool’s Stance on Harvey Elliott’s Future Emerges Amid Valencia Loan Uncertainty",
-   "src": "roundtable.io",
-   "url": "https://roundtable.io/sports/soccer/premier-league/liverpool/players/liverpool-s-stance-on-harvey-elliott-s-future-emerges-amid-valencia-loan-uncertainty",
-   "iso": "2026-12-13T15:11:55.000Z",
-   "s": "Harvey Elliott’s Valencia nightmare has taken another twist, with Liverpool’s stance on a potential January return now revealed."
-  },
-  {
-   "h": "Iraola’s Liverpool Struggle for Cutting Edge in Leeds Stalemate -",
-   "src": "Anfield Index",
-   "url": "https://anfieldindex.com/104226/iraolas-liverpool-struggle-for-cutting-edge-in-leeds-stalemate.html",
-   "iso": "2026-12-13T13:52:13.000Z",
-   "s": "Iraola’s Liverpool Struggle for Cutting Edge in Leeds Stalemate written on December 13, 2026 by Steven Smith. This article is about Featured, Featured Article, Liverpool FC Analysis, Liverpool FC Articles, Liverpool FC Match Reports, Liverpool FC News, Liverpool FC Opinion."
-  },
-  {
-   "h": "Liverpool's four Anfield blanks top the last two seasons combined as Iraola waves off boos",
-   "src": "El Futbolero US",
-   "url": "https://www.elfutbolero.us/premier-league/liverpools-four-anfield-blanks-top-the-last-two-seasons-combined-as-iraola-waves-off-boos-20261213.html",
-   "iso": "2026-12-13T13:00:02.000Z",
-   "s": "ESPN and BBC Sport figures show Liverpool failed to score in one home league game in 2024-25 and two in 2025-26. Saturday's 0-0 with Leeds leaves them with three wins in eight at Anfield."
   }
  ],
  "gossip": [
   {
+   "h": "Liverpool receive final verdict as Premier League panel vote on Dominik Szoboszlai controversy",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-premier-league-szoboszlai-verdict-35053277",
+   "iso": "2026-12-14T13:50:00.000Z",
+   "s": "Liverpool's opening goal in their 2-1 victory over Sunderland in the Premier League was closely checked by VAR before being awarded",
+   "tag": "TRUSTED"
+  },
+  {
    "h": "Harvey Elliott Liverpool return assessed by Valencia chief - 'It's true'",
    "src": "Liverpool Echo",
    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/harvey-elliott-liverpool-return-assessed-35052098",
-   "iso": "2026-12-14T11:18:47.000Z",
+   "iso": "2026-12-14T11:18:51.000Z",
    "s": "Harvey Elliott has made eight appearances for Valencia since joining on loan from Liverpool in the summer",
    "tag": "TRUSTED"
   },
   {
-   "h": "Premier League ref tells Liverpool told 'obvious' error was made against Leeds",
+   "h": "Premier League referee tells Liverpool 'obvious' error was made vs Leeds - 'I don't get it'",
    "src": "Liverpool Echo",
    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/premier-league-referee-tells-liverpool-35051425",
-   "iso": "2026-12-14T09:46:00.000Z",
+   "iso": "2026-12-14T09:48:50.000Z",
    "s": "Liverpool wanted a penalty in the 40th minute of the match when Florian Wirtz was tripped by Leeds defender Nico Elvedi",
    "tag": "TRUSTED"
   },
@@ -151,18 +159,18 @@
    "tag": "TRUSTED"
   },
   {
-   "h": "Liverpool transfer to sign Barcelona star as Van Dijk replacement ON as 'deadline' for deal revealed",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-transfer-sign-barcelona-star-van-dijk-replacement-on-deadline-deal-revealed",
-   "iso": "2026-12-14T02:17:47.000Z",
-   "s": "Liverpool&#039;s transfer for Ronald Araujo is on, with a \"deadline\" set for the deal... 👀",
+   "h": "Transfer news LIVE: Arsenal get Nusa boost, Vinicius Jr twist; Osimhen to Man Utd; Chelsea, Liverpool latest",
+   "src": "London Evening Standard",
+   "url": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-nusa-vinicius-osimhen-b1303142.html?page=19",
+   "iso": "2026-12-14T03:30:00.000Z",
+   "s": "Follow the latest transfer news, rumours and gossip live below! A leaky defence has led to calls from ex-players such as Gary Neville for significant investment, but it appears Man Utd will try to do…",
    "tag": "RUMOUR"
   },
   {
    "h": "Liverpool react to Ronald Araujo blocking transfer being finalised in January for one crucial reason",
    "src": "Football365",
    "url": "https://www.football365.com/news/liverpool-react-ronald-araujo-blocking-transfer-finalised-january-one-crucial-reason",
-   "iso": "2026-12-13T21:43:32.000Z",
+   "iso": "2026-12-14T00:46:08.000Z",
    "s": "Ronald Araujo is &#039;stalling&#039; on a Liverpool permanent transfer in January... 😮",
    "tag": "RUMOUR"
   },
@@ -189,30 +197,22 @@
    "iso": "2026-12-13T18:07:00.000Z",
    "s": "Fans had complained about a \"dangerous bottleneck\" at the previous match",
    "tag": "TRUSTED"
-  },
-  {
-   "h": "Meet the stars from all over the world who are proving Liverpool is more than just football",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/news/liverpool-news/meet-stars-over-world-who-35049676",
-   "iso": "2026-12-13T17:39:00.000Z",
-   "s": "The ECHO met with the stars of the Liverpool Basketball team at an exciting time for the sport as the new side looks to establish itself as part of the city's sporting heritage",
-   "tag": "TRUSTED"
   }
  ],
  "inj": [
-  {
-   "h": "Liverpool injury, suspension list and return dates vs. Bournemouth: Virgil van Dijk, Hugo Ekitike latest",
-   "src": "Sports Mole",
-   "url": "https://www.sportsmole.co.uk/football/liverpool/injury-news/injuries-and-suspensions/van-dijk-ekitike-latest-liverpool-injury-suspension-list-vs-bournemouth_611160.html",
-   "iso": "2026-12-14T03:58:00.000Z",
-   "s": "Sports Mole rounds up all of Liverpool&#039;s latest injury and suspension news ahead of Wednesday&#039;s EFL Cup clash with Bournemouth."
-  },
   {
    "h": "Liverpool planning shock January signing if injury update worse than first feared",
    "src": "Football365 on MSN",
    "url": "https://www.msn.com/en-gb/sport/football/liverpool-planning-shock-january-signing-if-injury-update-worse-than-first-feared/ar-AA2jwCnX",
    "iso": "2026-12-14T03:18:36.000Z",
    "s": "Liverpool are ready to make a surprise addition to their forward line in January pending an update on the recovery of Hugo Ekitike."
+  },
+  {
+   "h": "Liverpool injury, suspension list and return dates vs. Bournemouth: Virgil van Dijk, Hugo Ekitike latest",
+   "src": "Sports Mole",
+   "url": "https://www.sportsmole.co.uk/football/liverpool/injury-news/injuries-and-suspensions/van-dijk-ekitike-latest-liverpool-injury-suspension-list-vs-bournemouth_611160.html",
+   "iso": "2026-12-14T01:30:00.000Z",
+   "s": "Sports Mole rounds up all of Liverpool&#039;s latest injury and suspension news ahead of Wednesday&#039;s EFL Cup clash with Bournemouth."
   },
   {
    "h": "Liverpool injury update: Virgil van Dijk, Ryan Gravenberch, Giovanni Leoni latest news and return dates",

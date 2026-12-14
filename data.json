@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T09:19:45.015Z",
+ "updated": "2026-12-14T09:33:33.283Z",
  "errors": [],
  "news": [
   {
@@ -66,13 +66,6 @@
    "s": "Harvey Elliott’s Valencia nightmare has taken another twist, with Liverpool’s stance on a potential January return now revealed."
   },
   {
-   "h": "Iraola’s Liverpool Struggle for Cutting Edge in Leeds Stalemate -",
-   "src": "Anfield Index",
-   "url": "https://anfieldindex.com/104226/iraolas-liverpool-struggle-for-cutting-edge-in-leeds-stalemate.html",
-   "iso": "2026-12-13T13:52:13.000Z",
-   "s": "Iraola’s Liverpool Struggle for Cutting Edge in Leeds Stalemate written on December 13, 2026 by Steven Smith. This article is about Featured, Featured Article, Liverpool FC Analysis, Liverpool FC Articles, Liverpool FC Match Reports, Liverpool FC News, Liverpool FC Opinion."
-  },
-  {
    "h": "Liverpool and Leeds Draw 0-0 as Liverpool Fail to Convert Chances: how 11 outlets framed it",
    "src": "NewsCord",
    "url": "https://newscord.org/article/liverpool-and-leeds-draw-0-0-as-liverpool-fail-to-convert-chances--Story_20261212_Liverpoolsgoalscorin29e18855_39cfb9ba0ded",
@@ -99,6 +92,13 @@
    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/national-media-make-florian-wirtz-35049215",
    "iso": "2026-12-13T11:38:15.000Z",
    "s": "A look at how the national media reacted to Liverpool's goalless draw with Leeds United at Anfield on Saturday"
+  },
+  {
+   "h": "Highlights Brentford vs Liverpool: Brentford 3-3 Liverpool, goals and key moments | All Football",
+   "src": "懂球帝",
+   "url": "https://m.dongqiudi.com/en/highlights/53226254",
+   "iso": "2026-12-13T11:34:23.000Z",
+   "s": "Brentford 3-3 Liverpool (Premier League, 25 Sep 2021) – goals: Ethan Pinnock 27', Jota 31', Salah 54', Janelt 63', Curtis Jones 67', Yoane Wissa 82'. Watch the highlights and goals in the All Football app; key moments, line-ups and match stats here."
   }
  ],
  "gossip": [
@@ -119,11 +119,11 @@
    "tag": "TRUSTED"
   },
   {
-   "h": "Report: Return of former Liverpool star ruled out",
-   "src": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/soccer/articles/report-return-former-liverpool-star-075000584.html",
+   "h": "Trent Alexander-Arnold, Real Madrid and Liverpool: Why a January Return Looks Off the Table",
+   "src": "EPL Index",
+   "url": "https://eplindex.com/153433/report-return-of-former-liverpool-star-ruled-out.html",
    "iso": "2026-12-13T23:50:00.000Z",
-   "s": "Trent Alexander-Arnold, Real Madrid and Liverpool: Why a January Return Looks Off the TableThere are some stories that gather speed because they sound comforting rather than convincing. The latest tal...",
+   "s": "The latest talk of Trent Alexander-Arnold heading back to Liverpool in January feels like one of them. It speaks to longing, to memory, to the idea that football can rewind itself when a great…",
    "tag": "RUMOUR"
   },
   {
@@ -135,27 +135,11 @@
    "tag": "RUMOUR"
   },
   {
-   "h": "Liverpool transfer to sign Barcelona star as Van Dijk replacement ON as 'deadline' for deal revealed",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-transfer-sign-barcelona-star-van-dijk-replacement-on-deadline-deal-revealed",
-   "iso": "2026-12-13T21:40:13.000Z",
-   "s": "Liverpool&#039;s transfer for Ronald Araujo is on, with a \"deadline\" set for the deal... 👀",
-   "tag": "RUMOUR"
-  },
-  {
    "h": "Upamecano will not join Liverpool in January: Romano reveals Bayern defender's plans",
    "src": "Dailysports",
    "url": "https://dailysports.net/news/upamecano-will-not-join-liverpool-in-january-romano-reveals-bayern-defenders-plans/",
    "iso": "2026-12-13T20:07:57.000Z",
    "s": "PredictionsFootball PredictionsCricket PredictionsMathematical PredictionsOver/Under Predictions1X2 PredictionsBTTS PredictionsCorrect Score PredictionsxG PredictionsAll Math PredictionsFootball StatisticsOver 1.5 Goals StatsOver 2.5 Goals StatsOver 3.5 Goals StatsUnder 1.5 Goals StatsUnder 2.5 Goals StatsUnder 3.5 Goals StatsBTTS Stats",
-   "tag": "TRUSTED"
-  },
-  {
-   "h": "Liverpool's 0-0 draw against Leeds United wasn't as bad as it looked - here's why",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpools-0-0-draw-against-35049777",
-   "iso": "2026-12-13T18:26:00.000Z",
-   "s": "TACTICAL ANALYSIS: Four blanks across 13 home matches makes for grim reading, but this was far from one of Liverpool's worst performances of the season",
    "tag": "TRUSTED"
   },
   {
@@ -165,6 +149,14 @@
    "iso": "2026-12-13T18:07:00.000Z",
    "s": "Fans using Walton Breck Road claiemd Liverpool City Council's ongoing regeneration work created safety concerns. The council is carrying out a &#163;4m scheme on the road including resurfacing the road and…",
    "tag": "TRUSTED"
+  },
+  {
+   "h": "Liverpool transfer to sign Barcelona star as Van Dijk replacement ON as 'deadline' for deal revealed",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/liverpool-transfer-sign-barcelona-star-van-dijk-replacement-on-deadline-deal-revealed",
+   "iso": "2026-12-13T14:19:22.000Z",
+   "s": "Liverpool&#039;s transfer for Ronald Araujo is on, with a \"deadline\" set for the deal... 👀",
+   "tag": "RUMOUR"
   },
   {
    "h": "Van Dijk, Gravenberch, Leoni - Liverpool injury news and return dates before Bournemouth",
@@ -197,6 +189,14 @@
    "iso": "2026-12-13T09:35:13.000Z",
    "s": "Trent Alexander-Arnold has been linked with a sensational return to Liverpool, but Jose Mourinho is keen to keep him at Real Madrid…",
    "tag": "RUMOUR"
+  },
+  {
+   "h": "Daniel Farke 'not dancing on the table' as Leeds boss explains Liverpool difference under Andoni Iraola",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/daniel-farke-makes-liverpool-point-35046218",
+   "iso": "2026-12-13T06:06:23.000Z",
+   "s": "Daniel Farke was speaking after his Leeds United side ground out a goalless draw with Liverpool at Anfield",
+   "tag": "TRUSTED"
   }
  ],
  "inj": [

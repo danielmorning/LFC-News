@@ -329,11 +329,16 @@ export function pickAlert(data, prevState, now = new Date()) {
 async function sendAlert(a) {
   const key = process.env.ONESIGNAL_API_KEY;
   if (!key || process.env.ALERTS_DRY) { console.log("alert (not sent):", a.title, "-", a.body); return !!process.env.ALERTS_DRY; }
-  const body = (seg) => JSON.stringify({ app_id: APP_ID, included_segments: [seg], headings: { en: a.title }, contents: { en: a.body.slice(0, 180) }, url: SITE });
-  for (const seg of ["Total Subscriptions", "Subscribed Users"]) {
-    const r = await fetch("https://api.onesignal.com/notifications?c=push", { method: "POST", headers: { "content-type": "application/json", authorization: `Key ${key}` }, body: body(seg), signal: AbortSignal.timeout(20000) });
+  // Friends choose what they get; the page stores that as tags res / inj / gos ("1" = on).
+  // People with no tag yet (they haven't opened the new page) still receive everything.
+  const tagKey = a.key.slice(0, 3);
+  const filters = [{ field: "tag", key: tagKey, relation: "=", value: "1" }, { operator: "OR" }, { field: "tag", key: tagKey, relation: "not_exists" }];
+  const base = { app_id: APP_ID, headings: { en: a.title }, contents: { en: a.body.slice(0, 180) }, url: SITE };
+  const attempts = [{ ...base, filters }, { ...base, included_segments: ["Total Subscriptions"] }, { ...base, included_segments: ["Subscribed Users"] }];
+  for (const [n, payload] of attempts.entries()) {
+    const r = await fetch("https://api.onesignal.com/notifications?c=push", { method: "POST", headers: { "content-type": "application/json", authorization: `Key ${key}` }, body: JSON.stringify(payload), signal: AbortSignal.timeout(20000) });
     const t = await r.text();
-    if (r.ok && !/"errors"/.test(t)) { console.log("alert sent:", a.title, "-", a.body); return true; }
+    if (r.ok && !/"errors"/.test(t)) { console.log("alert sent" + (n ? " (everyone, preferences not applied)" : "") + ":", a.title, "-", a.body); return true; }
     console.warn("alert failed", r.status, t.slice(0, 200));
   }
   return false;

@@ -33,7 +33,8 @@ body{font:15px/1.35 Verdana,Tahoma,Geneva,sans-serif;color:#fff;max-width:560px;
 .tabs::-webkit-scrollbar{display:none}
 .tabs .btn{flex:none}
 .alerts{margin:10px 10px 0;padding:8px 10px;background:#18246b;border:2px solid var(--navyline);font-size:13px;color:var(--mute);display:none;align-items:center;gap:10px;justify-content:space-between}
-.alerts.show{display:flex}.alerts b{color:var(--yellow)}
+.alerts{flex-wrap:wrap}.alerts.show{display:flex}.prefs{width:100%;display:flex;gap:16px;flex-wrap:wrap;color:#fff;margin-top:2px}.prefs label{display:flex;align-items:center;gap:6px;font-size:14px}.prefs input{width:20px;height:20px;accent-color:#f5d83a}.prefs small{width:100%;color:var(--mute);font-size:12px}
+.row{position:relative}.dot{position:absolute;top:8px;right:8px;width:13px;height:13px;border-radius:50%;background:#f5d83a;border:2px solid #8a7a10;box-sizing:border-box}.alerts b{color:var(--yellow)}
 .status{margin:10px 10px 0;padding:8px 10px;background:#18246b;border:2px solid var(--navyline);font-size:13px;color:var(--mute);display:none}
 .status.show{display:block}
 .status b{color:var(--yellow)}
@@ -102,6 +103,17 @@ window.OneSignalDeferred=window.OneSignalDeferred||[];
 OneSignalDeferred.push(function(OneSignal){
   OneSignal.init({appId:"d23d9ad8-df22-45ee-b718-2422ceb7d8de",serviceWorkerPath:"/LFC-News/OneSignalSDKWorker.js",serviceWorkerParam:{scope:"/LFC-News/"},allowLocalhostAsSecureOrigin:true,notifyButton:{enable:false}}).then(function(){window.OS=OneSignal;alertsBar()}).catch(function(e){window.OSERR=String(e&&e.message||e).slice(0,140);alertsBar()});
 });
+var PK=[["res","Results"],["inj","Injuries"],["gos","Transfers"]];
+function getPrefs(){var d={res:1,inj:1,gos:1};try{var x=JSON.parse(ls("lfc-prefs")||"null");if(x)PK.forEach(function(k){if(x[k[0]]===0)d[k[0]]=0})}catch(e){}return d}
+function pushPrefs(p){try{var t={};PK.forEach(function(k){t[k[0]]=p[k[0]]?"1":"0"});window.OS.User.addTags(t)}catch(e){}}
+function prefsEl(){
+  var p=getPrefs(),w=document.createElement("div");w.className="prefs";
+  PK.forEach(function(k){var l=document.createElement("label"),c=document.createElement("input");c.type="checkbox";c.checked=!!p[k[0]];
+    c.onchange=function(){p[k[0]]=c.checked?1:0;ls("lfc-prefs",JSON.stringify(p));pushPrefs(p)};
+    l.appendChild(c);l.appendChild(document.createTextNode(k[1]));w.appendChild(l)});
+  var sm=document.createElement("small");sm.textContent="Max 3 alerts a day. To stop them all, switch off notifications for this app in your phone's settings.";w.appendChild(sm);
+  pushPrefs(p);return w;
+}
 function alertsBar(){try{alertsBar0()}catch(e){var b=document.getElementById("alerts");if(b){b.textContent="Alerts error: "+String(e&&e.message||e).slice(0,120);b.className="alerts show"}}}
 function alertsBar0(){
   var box=document.getElementById("alerts");if(!box)return;box.textContent="";
@@ -114,7 +126,7 @@ function alertsBar0(){
     else{msg.innerHTML="<b>Alerts:</b> loading...";box.className="alerts show";setTimeout(function(){if(!window.OS&&!window.OSERR){window.OSERR="the alerts service did not load (check your connection and reopen the app)";alertsBar()}},6000)}
     return}
   var perm=window.OS.Notifications.permission,on=false;try{on=perm&&window.OS.User.PushSubscription.optedIn}catch(e){}
-  if(on){msg.innerHTML="<b>Alerts are on.</b> Up to 3 a day: results, injuries, trusted transfer news. Turn off in your phone's notification settings.";box.className="alerts show";return}
+  if(on){msg.innerHTML="<b>Alerts are on.</b> Choose what you get:";box.appendChild(prefsEl());box.className="alerts show";return}
   if(Notification.permission==="denied"){msg.innerHTML="<b>Alerts are blocked</b> for this page. Allow notifications for it in your phone's settings.";box.className="alerts show";return}
   msg.innerHTML="<b>Alerts:</b> get a notification for results, injuries and trusted transfer news (max 3 a day).";
   var b=document.createElement("button");b.className="btn";b.textContent="Turn on";
@@ -193,6 +205,7 @@ function render(){
     w.appendChild(hh);
     w.appendChild(el("div","s",match?hm(it.iso)+" | "+it.comp+(it.home?" | Home":" | Away"):(it.src||"")+" | "+ago(it.iso)));
     t.appendChild(w);r.appendChild(t);
+    if(!match&&!SEEN[k])r.appendChild(el("span","dot"));
     if(!match)r.onclick=function(){
       SEEN[k]=1;ls("lfc-seen",JSON.stringify(SEEN));
       OPEN=(OPEN===k)?null:k;
@@ -217,7 +230,7 @@ function render(){
 function say(a,err){var s=$("status");s.className="status show"+(err?" err":"");s.textContent="";s.appendChild(el("b",null,a[0]));if(a[1])s.appendChild(document.createTextNode(" "+a[1]))}
 function hide(){$("status").className="status"}
 function foot(){
-  $("foot").textContent=(DATA?"Edition built "+dmy(DATA.updated)+" "+hm(DATA.updated)+". ":"")+(checkedAt?"Last checked "+hm(checkedAt)+". ":"")+(DATA&&DATA.errors&&DATA.errors.length?"Some sections could not update on the last build and show older info: "+DATA.errors.map(function(e){return e.split(":")[0]}).join(", ")+". ":"")+"The edition is rebuilt about every 30 minutes from Liverpool FC, Liverpool Echo, Sky Sports and The Athletic headlines, with transfer stories from Romano and Ornstein coverage. Tables and fixtures are from ESPN. Page version 6.";
+  $("foot").textContent=(DATA?"Edition built "+dmy(DATA.updated)+" "+hm(DATA.updated)+". ":"")+(checkedAt?"Last checked "+hm(checkedAt)+". ":"")+(DATA&&DATA.errors&&DATA.errors.length?"Some sections could not update on the last build and show older info: "+DATA.errors.map(function(e){return e.split(":")[0]}).join(", ")+". ":"")+"The edition is rebuilt about every 30 minutes from Liverpool FC, Liverpool Echo, Sky Sports and The Athletic headlines, with transfer stories from Romano and Ornstein coverage. Tables and fixtures are from ESPN. Page version 7.";
 }
 
 async function load(manual){

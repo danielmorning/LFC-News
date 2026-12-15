@@ -1,7 +1,14 @@
 {
- "updated": "2026-12-15T19:17:47.329Z",
+ "updated": "2026-12-15T20:44:45.406Z",
  "errors": [],
  "news": [
+  {
+   "h": "Andoni Iraola provides triple Liverpool injury update ahead of Bournemouth clash",
+   "src": "EPL Index",
+   "url": "https://eplindex.com/153489/andoni-iraola-provides-triple-liverpool-injury-update-ahead-of-bournemouth-clash.html",
+   "iso": "2026-12-15T19:50:36.000Z",
+   "s": "Andoni Iraola provides triple Liverpool injury update ahead of Bournemouth clash by Ahmed Khan on Dec 15, 2026 for EPLindex.com"
+  },
   {
    "h": "BETTING GUIDE: Liverpool vs Bournemouth, Match Preview, Team News and Prediction",
    "src": "Mozzart Sport Kenya",
@@ -13,7 +20,7 @@
    "h": "'I want to win a trophy with Liverpool, it's a dream' - Giorgi Mamardashvili's Carabao Cup preview",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/giorgi-mamardashvili-previews-liverpool-bournemouth-carabao-cup",
-   "iso": "2026-12-15T18:20:16.000Z",
+   "iso": "2026-12-15T18:23:30.000Z",
    "s": "Giorgi Mamardashvili is relishing the chance to feature in Liverpool's Carabao Cup quarter-final against AFC Bournemouth and targeting going all the way in the competition."
   },
   {
@@ -27,8 +34,15 @@
    "h": "Liverpool v Bournemouth: Carabao Cup team news",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/liverpool-v-bournemouth-carabao-cup-team-news",
-   "iso": "2026-12-15T17:03:45.000Z",
+   "iso": "2026-12-15T17:04:20.000Z",
    "s": "Andoni Iraola will seek to balance a desire to win with the need to rotate when Liverpool meet AFC Bournemouth in the quarter-finals of the Carabao Cup."
+  },
+  {
+   "h": "Carabao Cup: Referee and match officials for Liverpool v Bournemouth",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/carabao-cup-referee-and-match-officials-for-liverpool-v-bournemouth",
+   "iso": "2026-12-15T16:47:07.000Z",
+   "s": "Paul Tierney will referee Liverpool's Carabao Cup quarter-final with AFC Bournemouth at Anfield."
   },
   {
    "h": "Liverpool v Bournemouth: Carabao Cup TV channels, how to follow and highlights guide",
@@ -38,25 +52,11 @@
    "s": "Liverpool host AFC Bournemouth in the Carabao Cup on Wednesday night – here is how to follow the quarter-final."
   },
   {
-   "h": "Watch Chelsea vs Liverpool live today: Who is broadcasting the match on TV and via live stream?",
-   "src": "Goal.com",
-   "url": "https://www.goal.com/en-us/news/live-stream-online-tv-where-to-watch-chelsea-v-liverpool/bltbc3b5c5d98e8e2f9",
-   "iso": "2026-12-15T16:17:46.000Z",
-   "s": "Find out where to watch Chelsea vs Liverpool, including kick-off time, live stream and TV channel information, plus team news, form and head-to-head record for the Premier League game at Stamford Bridge."
-  },
-  {
    "h": "Dream goal, most stylish and who plays tennis? Barcola, Ekitike and Jacquet's 'Ask Me Anything'",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/dream-goal-most-stylish-tennis-barcola-ekitike-jacquet-ask-me-anything-video",
    "iso": "2026-12-15T16:17:03.000Z",
    "s": "Watch as Bradley Barcola, Hugo Ekitike and Jeremy Jacquet answer your questions in a special ‘Ask Me Anything’."
-  },
-  {
-   "h": "Carabao Cup: Referee and match officials for Liverpool v Bournemouth",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/carabao-cup-referee-and-match-officials-for-liverpool-v-bournemouth",
-   "iso": "2026-12-15T15:33:45.000Z",
-   "s": "Paul Tierney will referee Liverpool's Carabao Cup quarter-final with AFC Bournemouth at Anfield."
   },
   {
    "h": "Andoni Iraola press conference: Carabao Cup 'opportunity', Bournemouth, Anfield and more",
@@ -73,7 +73,7 @@
    "s": "Federico Chiesa's Liverpool future looks to be all but over after Reds boss Andoni Iraola confirmed he is choosing to prioritize minutes for forward Lewis Koumas over the Italian at the moment"
   },
   {
-   "h": "Liverpool vs Bournemouth Preview: Carabao Cup Team News",
+   "h": "Liverpool vs Bournemouth preview: two stalled sides meet at Anfield with a Carabao Cup semi-final on the line",
    "src": "Dave.Sport",
    "url": "https://dave.sport/news/liverpool-bournemouth-carabao-cup-preview/",
    "iso": "2026-12-15T15:13:26.000Z",
@@ -102,14 +102,6 @@
   }
  ],
  "gossip": [
-  {
-   "h": "Liverpool engage in fresh talks for Kerkez replacement with star free to depart in January",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-fresh-talks-balde-kerkez-replacement-january-barcelona-tsimikas",
-   "iso": "2026-12-15T17:59:38.000Z",
-   "s": "💸Liverpool are reportedly looking to sign a left-back in January...",
-   "tag": "RUMOUR"
-  },
   {
    "h": "Andoni Iraola confirms Liverpool January transfer plans",
    "src": "DaveOCKOP",
@@ -197,9 +189,31 @@
    "iso": "2026-12-15T02:40:00.000Z",
    "s": "Liverpool defender Ronald Araujo has featured in all bar one games for Andoni Iraola's team so far this season",
    "tag": "TRUSTED"
+  },
+  {
+   "h": "Florian Wirtz decision was strange and Alexander Isak is beginning to look desperate for Liverpool",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/florian-wirtz-decision-strange-alexander-35053632",
+   "iso": "2026-12-14T22:31:42.000Z",
+   "s": "The first part of John Aldridge's ECHO column assesses the 0-0 draw against Leeds United and what exactly is holding Alexander Isak back",
+   "tag": "TRUSTED"
   }
  ],
  "inj": [
+  {
+   "h": "Team News: Liverpool vs. Bournemouth injury, suspension list, predicted XIs",
+   "src": "Sports Mole",
+   "url": "https://www.sportsmole.co.uk/football/liverpool/league-cup/team-news/liverpool-vs-bournemouth-injury-suspension-list-predicted-xis_611210.html",
+   "iso": "2026-12-15T20:00:00.000Z",
+   "s": "Sports Mole rounds up all of the latest injury and suspension news ahead of Wednesday&#039;s EFL Cup quarter-final between Liverpool and Bournemouth."
+  },
+  {
+   "h": "Marco Rose issues Alex Scott injury update ahead of Liverpool Carabao Cup tie",
+   "src": "DaveOCKOP",
+   "url": "https://www.daveockop.com/latest-news/marco-rose-issues-alex-scott-injury-update-ahead-of-liverpool-carabao-cup-tie/",
+   "iso": "2026-12-15T19:51:47.000Z",
+   "s": "Alex Scott has missed a significant portion of the campaign through injury and played only a limited role in Bournemouth's 11-match winning run."
+  },
   {
    "h": "Andoni Iraola confirms Liverpool star ruled out until January",
    "src": "Yahoo Sports",
@@ -218,7 +232,7 @@
    "h": "Liverpool v Bournemouth: Carabao Cup team news",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/liverpool-v-bournemouth-carabao-cup-team-news",
-   "iso": "2026-12-15T17:03:45.000Z",
+   "iso": "2026-12-15T17:04:20.000Z",
    "s": "Andoni Iraola will seek to balance a desire to win with the need to rotate when Liverpool meet AFC Bournemouth in the quarter-finals of the Carabao Cup."
   },
   {
@@ -231,9 +245,16 @@
   {
    "h": "Andoni Iraola reveals new Giovanni Leoni return timeline in three-man Liverpool injury update",
    "src": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/articles/andoni-iraola-reveals-giovanni-leoni-152345281.html",
+   "url": "https://uk.sports.yahoo.com/news/andoni-iraola-reveals-giovanni-leoni-152345281.html",
    "iso": "2026-12-15T15:23:45.000Z",
    "s": "Liverpool have been without three players for a considerable amount of time"
+  },
+  {
+   "h": "Liverpool XI vs Bournemouth: Confirmed team news and predicted lineup",
+   "src": "London Evening Standard",
+   "url": "https://www.standard.co.uk/sport/football/liverpool-fc-xi-vs-bournemouth-confirmed-team-news-predicted-lineup-injury-latest-carabao-cup-2026-b1309097.html",
+   "iso": "2026-12-15T15:12:30.000Z",
+   "s": "Reds have Alexis Mac Allister and Bradley Barcola back after suspension"
   },
   {
    "h": "Liverpool injury timeline and return dates for Giovanni Leoni, Conor Bradley and Hugo Ekitike",
@@ -248,27 +269,6 @@
    "url": "https://www.sportsmole.co.uk/football/liverpool/league-cup/news/liverpool-veteran-ruled-out-for-rest-of-year-as-free-transfer-beckons_611249.html",
    "iso": "2026-12-15T14:51:44.000Z",
    "s": "Liverpool midfielder Wataru Endo is ruled out until the new year with a calf injury, while Virgil van Dijk and Ryan Gravenberch will also miss Bournemouth."
-  },
-  {
-   "h": "Andoni Iraola confirms triple Liverpool injury blow ahead of Bournemouth clash",
-   "src": "Read Liverpool",
-   "url": "https://readliverpoolfc.com/injury-news/andoni-iraola-confirms-triple-liverpool-injury-blow-ahead-of-bournemouth-clash/",
-   "iso": "2026-12-15T14:32:41.000Z",
-   "s": "Andoni Iraola has confirmed that Wataru Endo, Ryan Gravenberch and Virgil van Dijk will be unavailable for Liverpool vs Bournemouth tomorrow."
-  },
-  {
-   "h": "LFC injury update: Virgil van Dijk, Ryan Gravenberch and Wataru Endo",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/lfc-injury-update-virgil-van-dijk-ryan-gravenberch-and-wataru-endo",
-   "iso": "2026-12-15T14:11:57.000Z",
-   "s": "Liverpool will continue to be without Virgil van Dijk, Ryan Gravenberch and Wataru Endo for the Carabao Cup quarter-final against AFC Bournemouth."
-  },
-  {
-   "h": "Andoni Iraola confirms double Liverpool injury blow ahead of Bournemouth clash",
-   "src": "Anfield Index",
-   "url": "https://anfieldindex.com/104292/andoni-iraola-confirms-double-liverpool-injury-blow-ahead-of-bournemouth-clash.html",
-   "iso": "2026-12-15T14:05:39.000Z",
-   "s": "Andoni Iraola confirms double Liverpool injury blow ahead of Bournemouth clash written on December 15, 2026 by Kevin Brown. This article is about Featured, Featured Article, Liverpool FC News."
   }
  ],
  "fix": [

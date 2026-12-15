@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T12:03:06.746Z",
+ "updated": "2026-12-15T12:25:02.137Z",
  "errors": [],
  "news": [
   {
@@ -20,7 +20,7 @@
    "h": "Carabao Cup: 13 stats to know before Liverpool v Bournemouth",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/carabao-cup-stats-to-know-before-liverpool-v-bournemouth",
-   "iso": "2026-12-15T09:56:34.000Z",
+   "iso": "2026-12-15T09:40:59.000Z",
    "s": "Here are the best facts and figures to know before Liverpool's Carabao Cup quarter-final with AFC Bournemouth."
   },
   {
@@ -81,10 +81,10 @@
   },
   {
    "h": "Ronald Araujo 'suddenly puts Liverpool move on ice' as FSG set for discount on &#163;47m deal",
-   "src": "Liverpool Echo on MSN",
-   "url": "https://www.msn.com/en-gb/news/other/ronald-araujo-suddenly-puts-liverpool-move-on-ice-as-fsg-set-for-discount-on-47m-deal/ar-AA2jAHRG",
-   "iso": "2026-12-15T02:40:46.000Z",
-   "s": "Liverpool defender Ronald Araujo has featured in all bar one games for Andoni Iraola's team so far this season…"
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/transfer-news/ronald-araujo-liverpool-barcelona-transfer-35056977",
+   "iso": "2026-12-15T02:40:00.000Z",
+   "s": "Liverpool defender Ronald Araujo has featured in all bar one games for Andoni Iraola's team so far this season"
   },
   {
    "h": "What Dominik Szoboszlai 'needs to learn' at Liverpool if he can't play in his best position",
@@ -117,6 +117,22 @@
    "iso": "2026-12-15T06:08:00.000Z",
    "s": "The Reds left-back has come under fire in recent weeks but finding a better left-back available on the market isn't straightforward",
    "tag": "TRUSTED"
+  },
+  {
+   "h": "Ronald Araujo 'suddenly puts Liverpool move on ice' as FSG set for discount on &#163;47m deal",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/transfer-news/ronald-araujo-liverpool-barcelona-transfer-35056977",
+   "iso": "2026-12-15T02:40:00.000Z",
+   "s": "Liverpool defender Ronald Araujo has featured in all bar one games for Andoni Iraola's team so far this season",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "Liverpool: Araujo now ‘has doubts’ about joining permanently as three giants circle",
+   "src": "Football365 on MSN",
+   "url": "https://www.msn.com/en-za/news/other/liverpool-araujo-now-has-doubts-about-joining-permanently-as-three-giants-circle/ar-AA2jA0qb",
+   "iso": "2026-12-15T00:51:01.000Z",
+   "s": "Liverpool loan star Ronald Araujo is having 'doubts' about leaving Barcelona and joining the Reds permanently, according to reports.",
+   "tag": "RUMOUR"
   },
   {
    "h": "Florian Wirtz decision was strange and Alexander Isak is beginning to look desperate for Liverpool",
@@ -181,22 +197,6 @@
    "iso": "2026-12-14T09:48:50.000Z",
    "s": "Liverpool wanted a penalty in the 40th minute of the match when Florian Wirtz was tripped by Leeds defender Nico Elvedi",
    "tag": "TRUSTED"
-  },
-  {
-   "h": "Liverpool's next five fixtures compared to Man City, Brighton and Brentford after slip punished",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpools-next-five-fixtures-compared-35050821",
-   "iso": "2026-12-14T07:00:00.000Z",
-   "s": "Liverpool have five more Premier League games before the FA Cup tie at Nottingham Forest on January 9 and they can ill-afford to keep dropping points",
-   "tag": "TRUSTED"
-  },
-  {
-   "h": "Milos Kerkez sends Liverpool blunt message after Leeds frustration – 'You have to close it'",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/milos-kerkez-sends-liverpool-blunt-35049628",
-   "iso": "2026-12-14T06:00:00.000Z",
-   "s": "Milos Kerkez believes Liverpool need to become more clinical after Saturday's goalless draw with Leeds United",
-   "tag": "TRUSTED"
   }
  ],
  "inj": [
@@ -229,11 +229,18 @@
    "s": "Liverpool and Bournemouth clash this Wednesday at the Anfield for a match of the quarter-finals of the League Cup.In their last game, Liverpool drew 0-0 with Leeds United (Premier League 2026/27). In ..."
   },
   {
-   "h": "Liverpool injury update: Virgil van Dijk, Ryan Gravenberch, Giovanni Leoni latest news and return dates",
+   "h": "Liverpool injury update: Van Dijk, Gravenberch and Leoni latest return dates",
    "src": "London Evening Standard",
    "url": "https://www.standard.co.uk/sport/football/liverpool-fc-injury-update-van-dijk-gravenberch-leoni-latest-news-return-dates-b1308842.html",
    "iso": "2026-12-14T17:31:12.000Z",
    "s": "The Spaniard will be boosted by the returns of Alexis Mac Allister and Bradley Barcola after suspension, though there are doubts over captain Virgil van Dijk 's availability after he sat out the draw…"
+  },
+  {
+   "h": "Liverpool: Critical Hugo Ekitike fitness update as FSG reach major decision on January striker signing - Exclusive",
+   "src": "TEAMtalk",
+   "url": "https://www.teamtalk.com/liverpool/fsg-major-attacker-january-transfer-plan-hugo-ekitike-fitness-update-crucial-exclusive",
+   "iso": "2026-12-14T09:48:10.000Z",
+   "s": "All on Ekitike - but the Reds are ready to spend BIG if he&#039;s not soon fit 🔴🤑 #LFC #Transfers"
   },
   {
    "h": "Liverpool injury, suspension list and return dates vs. Bournemouth: Virgil van Dijk, Hugo Ekitike latest",
@@ -248,13 +255,6 @@
    "url": "https://www.msn.com/en-gb/sport/football/liverpool-planning-shock-january-signing-if-injury-update-worse-than-first-feared/ar-AA2jwCnX",
    "iso": "2026-12-14T03:18:36.000Z",
    "s": "Liverpool are ready to make a surprise addition to their forward line in January pending an update on the recovery of Hugo Ekitike."
-  },
-  {
-   "h": "Liverpool: Critical Hugo Ekitike fitness update as FSG reach major decision on January striker signing – Exclusive",
-   "src": "TEAMtalk on MSN",
-   "url": "https://www.msn.com/en-us/news/other/liverpool-critical-hugo-ekitike-fitness-update-as-fsg-reach-major-decision-on-january-striker-signing-exclusive/ar-AA2jw00e",
-   "iso": "2026-12-14T01:47:10.000Z",
-   "s": "FSG are waiting on final medical updates regarding Ekitike’s recovery from a ruptured Achilles before deciding whether to pull the trigger on a huge January transfer for a new forward, TEAMtalk unders…"
   },
   {
    "h": "Liverpool injury update: Van Dijk, Gravenberch latest return dates",

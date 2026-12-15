@@ -1,7 +1,14 @@
 {
- "updated": "2026-12-14T23:14:41.358Z",
+ "updated": "2026-12-15T00:41:25.940Z",
  "errors": [],
  "news": [
+  {
+   "h": "Liverpool / Bournemouth - Carabao Cup - Anfield",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/matches/mens-team/liverpool-v-bournemouth-english-league-cup-20261216",
+   "iso": "2026-12-14T22:05:09.000Z",
+   "s": "Join us in our match centre for this Carabao Cup match between Liverpool and Bournemouth at Anfield in"
+  },
   {
    "h": "PREVIEW | Liverpool vs Bournemouth: team news, lineups, predictions (League Cup 16/12)",
    "src": "Yahoo Sports",
@@ -92,13 +99,6 @@
    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/steven-gerrard-hits-back-arne-35054868",
    "iso": "2026-12-14T10:21:00.000Z",
    "s": "Liverpool legend Steven Gerrard says Arne Slot didn't live up to Liverpool's standards in his second season as manager"
-  },
-  {
-   "h": "Liverpool reject Harvey Elliott's departure to Val… | Yalla Shoot",
-   "src": "YSscores",
-   "url": "https://www.ysscores.com/en/news/14122532/liverpool-reject-harvey-elliotts-departure-to-valencia-in-january",
-   "iso": "2026-12-14T10:03:41.000Z",
-   "s": "Negotiations for Englishman Harvey Elliott&#039;s departure to Valencia before the winter transfer window are stalling, as Liverpool insist on his stay until the…"
   }
  ],
  "gossip": [
@@ -229,13 +229,6 @@
    "s": "Liverpool are ready to make a surprise addition to their forward line in January pending an update on the recovery of Hugo Ekitike."
   },
   {
-   "h": "Liverpool: Critical Hugo Ekitike fitness update as FSG reach major decision on January striker signing – Exclusive",
-   "src": "TEAMtalk on MSN",
-   "url": "https://www.msn.com/en-us/news/other/liverpool-critical-hugo-ekitike-fitness-update-as-fsg-reach-major-decision-on-january-striker-signing-exclusive/ar-AA2jw00e",
-   "iso": "2026-12-14T01:47:10.000Z",
-   "s": "FSG are waiting on final medical updates regarding Ekitike’s recovery from a ruptured Achilles before deciding whether to pull the trigger on a huge January transfer for a new forward, TEAMtalk unders…"
-  },
-  {
    "h": "Liverpool injury update: Virgil van Dijk, Ryan Gravenberch, Giovanni Leoni latest news and return dates",
    "src": "London Evening Standard",
    "url": "https://www.standard.co.uk/sport/football/liverpool-fc-injury-update-van-dijk-gravenberch-leoni-latest-news-return-dates-b1308842.html",
@@ -269,6 +262,13 @@
    "url": "https://dave.sport/news/virgil-van-dijk-injury-liverpool-leeds-knee-update/",
    "iso": "2026-12-12T15:44:04.000Z",
    "s": "Virgil van Dijk injury update: Liverpool&#039;s captain misses the Leeds match after knee discomfort, with no confirmed return date for the defender."
+  },
+  {
+   "h": "Van Dijk Injury Update: Out of Leeds, First League Miss Since 2025 (12 December)",
+   "src": "The False 9",
+   "url": "https://thefalse9.com/2026/12/virgil-van-dijk-injury-update-leeds-knee-12-december.html",
+   "iso": "2026-12-12T14:40:23.000Z",
+   "s": "Van Dijk injury update: Liverpool&#039;s captain misses Leeds with a knee problem, his first Premier League absence since May 2025. Spurs on 19 December is next."
   }
  ],
  "fix": [
@@ -1005,7 +1005,7 @@
   }
  ],
  "alerts": {
-  "day": "2026-12-14",
+  "day": "2026-12-15",
   "count": 0,
   "sent": [
    "res:2026-12-12T15:00:00.000ZLiverpool 0-0 Leeds United",

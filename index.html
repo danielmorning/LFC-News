@@ -34,7 +34,23 @@ body{font:15px/1.35 Verdana,Tahoma,Geneva,sans-serif;color:#fff;max-width:560px;
 .tabs .btn{flex:none}
 .alerts{margin:10px 10px 0;padding:8px 10px;background:#18246b;border:2px solid var(--navyline);font-size:13px;color:var(--mute);display:none;align-items:center;gap:10px;justify-content:space-between}
 .alerts{flex-wrap:wrap}.alerts.show{display:flex}.prefs{width:100%;display:flex;gap:16px;flex-wrap:wrap;color:#fff;margin-top:2px}.prefs label{display:flex;align-items:center;gap:6px;font-size:14px}.prefs input{width:20px;height:20px;accent-color:#f5d83a}.prefs small{width:100%;color:var(--mute);font-size:12px}
-.row{position:relative}.dot{position:absolute;top:8px;right:8px;width:13px;height:13px;border-radius:50%;background:#f5d83a;border:2px solid #8a7a10;box-sizing:border-box}.alerts b{color:var(--yellow)}
+.row{position:relative}
+.pen{padding:10px 10px 14px}
+.pen svg{width:100%;height:auto;display:block;border:2px solid var(--navyline);background:#0b3d1a;touch-action:manipulation}
+.pen .hud{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;font-weight:bold}
+.pen .hud b{color:var(--yellow);font-size:18px}
+.pen .bar{height:8px;background:#0e1650;border:1px solid var(--navyline);margin:0 0 8px}
+.pen .bar i{display:block;height:100%;background:#d8452f;width:0;transition:width .4s}
+.pen .say{margin:8px 0 0;padding:8px 10px;background:#18246b;border:2px solid var(--navyline);min-height:42px;line-height:1.4}
+.pen .say b{color:var(--yellow)}
+.pen .acts{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
+.pen small{display:block;margin-top:8px;color:var(--mute);font-size:12px}
+.tg{fill:rgba(245,216,58,.16);stroke:#f5d83a;stroke-width:2;stroke-dasharray:5 4;cursor:pointer}
+.tg:active{fill:rgba(245,216,58,.5)}
+.pen.lock .tg{opacity:.15;pointer-events:none}
+@keyframes pulse{0%,100%{stroke-opacity:1}50%{stroke-opacity:.35}}
+.pen:not(.lock) .tg{animation:pulse 1.6s infinite}
+.dot{position:absolute;top:8px;right:8px;width:13px;height:13px;border-radius:50%;background:#f5d83a;border:2px solid #8a7a10;box-sizing:border-box}.alerts b{color:var(--yellow)}
 .status{margin:10px 10px 0;padding:8px 10px;background:#18246b;border:2px solid var(--navyline);font-size:13px;color:var(--mute);display:none}
 .status.show{display:block}
 .status b{color:var(--yellow)}
@@ -134,8 +150,8 @@ function alertsBar0(){
   box.appendChild(b);box.className="alerts show";
 }
 var OPEN=null;
-var TABS=[["news","News Inbox"],["gossip","Transfer Gossip"],["inj","Injuries"],["fix","Fixtures"],["res","Results"],["pl","League"],["cl","Champions League"]];
-var TITLES={news:"News Inbox",gossip:"Transfer Gossip",inj:"Injury Room",fix:"Fixtures",res:"Results",pl:"Premier League",cl:"Champions League"};
+var TABS=[["news","News Inbox"],["gossip","Transfer Gossip"],["inj","Injuries"],["fix","Fixtures"],["res","Results"],["pl","League"],["cl","Champions League"],["pen","Penalties"]];
+var TITLES={news:"News Inbox",gossip:"Transfer Gossip",inj:"Injury Room",fix:"Fixtures",res:"Results",pl:"Premier League",cl:"Champions League",pen:"Penalty Shoot-out"};
 var DATA=null,cur="news",sel=0,busy=false,checkedAt=0,SEEN={};
 var $=function(i){return document.getElementById(i)};
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
@@ -176,11 +192,124 @@ function table(cols,rows,cut,fmt){
 }
 var sg=function(n){return n>0?"+"+n:String(n)};
 
+
+// ---------------- Penalty shoot-out ----------------
+var PEN={zg:[0,0,0,0,0,0],streak:0,best:0,over:false,busy:false,msg:"Pick a target and take the penalty."};
+try{PEN.best=Number(ls("lfc-pen-best"))||0}catch(e){}
+var PZ=[{n:"top left",x:93,y:56,g:.72,m:.55},{n:"top centre",x:180,y:56,g:.68,m:.35},{n:"top right",x:267,y:56,g:.72,m:.55},
+        {n:"bottom left",x:93,y:106,g:.80,m:.15},{n:"bottom centre",x:180,y:106,g:.62,m:.10},{n:"bottom right",x:267,y:106,g:.80,m:.15}];
+var DIVE=[[-78,-34,-58,1],[0,-34,0,1.06],[78,-34,58,1],[-82,10,-82,1],[0,8,0,.92],[82,10,82,1]];
+function penChance(i){return Math.max(.33,.80-.05*PEN.zg[i]-.05*PEN.streak)}
+function penOutcome(i){
+  if(Math.random()<penChance(i))return"goal";
+  if(Math.random()>=PZ[i].m)return"save";
+  var col=i%3,row=i<3?0:1;
+  if(col==1)return row==0?"over":"wide";
+  if(row==0)return Math.random()<.6?"over":(Math.random()<.5?"post":"wide");
+  return Math.random()<.5?"post":"wide";
+}
+function ease(t){return 1-Math.pow(1-t,2)}
+function anim(ms,fn){return new Promise(function(res){var s=performance.now();(function f(n){var t=Math.min(1,(n-s)/ms);fn(t);t<1?requestAnimationFrame(f):res()})(s)})}
+function wait(ms){return new Promise(function(r){setTimeout(r,ms)})}
+function lerp(a,b,t){return a+(b-a)*t}
+var SVGS='<svg viewBox="0 0 360 330" id="penSvg" overflow="hidden">'
++'<defs><pattern id="net" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M0 0H10M0 0V10" stroke="#fff" stroke-opacity=".35" stroke-width=".8" fill="none"/></pattern>'
++'<linearGradient id="grass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14672a"/><stop offset="1" stop-color="#0b3d1a"/></linearGradient></defs>'
++'<rect width="360" height="330" fill="url(#grass)"/>'
++'<rect width="360" height="26" fill="#101a55"/><g fill="#f5d83a" fill-opacity=".5">'+(function(){var s="";for(var i=0;i<36;i++)s+='<circle cx="'+(6+i*10)+'" cy="'+(7+(i%3)*6)+'" r="1.6"/>';return s})()+'</g>'
++'<rect x="50" y="30" width="260" height="100" fill="url(#net)"/>'
++'<path d="M50 130V30H310V130" fill="none" stroke="#fff" stroke-width="5"/>'
++'<path d="M20 130H340M30 130V310M330 130V310M30 310H330" stroke="#fff" stroke-opacity=".75" stroke-width="2" fill="none"/>'
++'<ellipse cx="180" cy="252" rx="4" ry="2" fill="#fff"/>'
++'<g id="gk" transform="translate(180,112)"><line x1="-5" y1="4" x2="-8" y2="22" stroke="#222" stroke-width="5"/><line x1="5" y1="4" x2="8" y2="22" stroke="#222" stroke-width="5"/>'
++'<rect x="-9" y="-30" width="18" height="34" rx="3" fill="#e8c200"/><circle cx="0" cy="-37" r="6.5" fill="#e0b48c"/>'
++'<line x1="-9" y1="-24" x2="-24" y2="-12" stroke="#e8c200" stroke-width="5"/><line x1="9" y1="-24" x2="24" y2="-12" stroke="#e8c200" stroke-width="5"/>'
++'<circle cx="-25" cy="-11" r="4.5" fill="#fff"/><circle cx="25" cy="-11" r="4.5" fill="#fff"/></g>'
++'<ellipse id="bsh" cx="180" cy="256" rx="7" ry="2.5" fill="#000" fill-opacity=".35"/>'
++'<g id="pl" transform="translate(120,300)"><line x1="-5" y1="4" x2="-6" y2="26" stroke="#e0b48c" stroke-width="5"/><g id="kl"><line x1="5" y1="4" x2="6" y2="26" stroke="#e0b48c" stroke-width="5"/></g>'
++'<rect x="-10" y="-34" width="20" height="30" rx="3" fill="#c8102e"/><text x="0" y="-14" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle" font-family="Verdana">9</text>'
++'<rect x="-10" y="-6" width="20" height="10" fill="#fff"/><circle cx="0" cy="-42" r="7" fill="#2b1b10"/></g>'
++'<circle id="ball" cx="180" cy="250" r="7" fill="#fff" stroke="#222" stroke-width="1.4"/>'
++(function(){var s="";PZ.forEach(function(z,i){s+='<circle class="tg" data-i="'+i+'" cx="'+z.x+'" cy="'+z.y+'" r="24"/>'});return s})()
++'</svg>';
+function penHud(){
+  var a=document.getElementById("penStreak");if(!a)return;
+  a.textContent=PEN.streak;document.getElementById("penBest").textContent=PEN.best;
+  var cs=document.querySelectorAll(".tg");
+  for(var q=0;q<cs.length;q++){var c=Math.round(penChance(Number(cs[q].getAttribute("data-i")))*100),col=c>=60?["#2ecc4a","rgba(46,204,74,.28)"]:c>=35?["#ffb020","rgba(255,176,32,.28)"]:["#ff4d3d","rgba(255,77,61,.30)"];cs[q].style.stroke=col[0];cs[q].style.fill=col[1]}
+  var op=document.getElementById("penOpp");if(op)op.textContent=penOpp();
+  document.getElementById("penBar").style.width=Math.min(100,PEN.streak*9)+"%";
+  document.getElementById("penSay").innerHTML=PEN.msg;
+  document.getElementById("penActs").style.display=PEN.over?"flex":"none";
+  document.getElementById("penBox").className="pen"+((PEN.busy||PEN.over)?" lock":"");
+}
+function penOpp(){
+  var nx=DATA&&(DATA.fix||[]).filter(function(f){return Date.parse(f.iso)>=Date.now()-2*3600e3})[0];
+  if(!nx)return "Liverpool's next opponent";
+  var parts=nx.h.split(/ v /i),o=parts.filter(function(x){return !/liverpool/i.test(x)})[0]||parts[1]||"";
+  return "Liverpool v "+o.trim()+" ("+dmy(nx.iso).slice(0,5)+" "+hm(nx.iso)+")";
+}
+function penSetGk(dx,dy,a,s){var g=document.getElementById("gk");if(g)g.setAttribute("transform","translate("+(180+dx)+","+(112+dy)+") rotate("+a+") scale("+s+")")}
+function penPlace(id,x,y,r){var e=document.getElementById(id);if(!e)return;e.setAttribute("cx",x);e.setAttribute("cy",y);e.setAttribute("r",r);e.setAttribute("opacity",1);var s=document.getElementById("bsh");if(s&&id=="ball"){s.setAttribute("cx",x);s.setAttribute("cy",Math.max(y,0)+6)}}
+function penReset(){penPlace("ball",180,250,7);penSetGk(0,0,0,1);var p=document.getElementById("pl");if(p)p.setAttribute("transform","translate(120,300)");var kl=document.getElementById("kl");if(kl)kl.removeAttribute("transform");var s=document.getElementById("bsh");if(s){s.setAttribute("cx",180);s.setAttribute("cy",256);s.setAttribute("opacity",.35)}}
+async function penShoot(i){
+  if(PEN.busy||PEN.over)return;
+  PEN.busy=true;PEN.msg="The keeper is ready...";penHud();
+  var z=PZ[i],o=penOutcome(i),col=i%3,side=col==0?-1:col==2?1:(Math.random()<.5?-1:1);
+  var kz=i;if(o!="save")kz=(i+1+Math.floor(Math.random()*5))%6;
+  var d=DIVE[kz];
+  // run-up
+  await anim(550,function(t){var p=document.getElementById("pl");if(p)p.setAttribute("transform","translate("+lerp(120,160,ease(t))+","+lerp(300,284,ease(t))+")");var l=document.getElementById("kl");if(l&&t>.7)l.setAttribute("transform","rotate("+(-60*Math.sin((t-.7)/.3*Math.PI/2))+" 5 4)")});
+  // ball destination
+  var bx=z.x,by=z.y+3,bs=4.6,fade=false;
+  if(o=="save"){bx=z.x+(col==0?-4:col==2?4:0);by=z.y}
+  if(o=="over"){bx=z.x+(Math.random()*20-10);by=6;bs=3.4;fade=true}
+  if(o=="wide"){bx=side<0?24:336;by=z.y-4}
+  if(o=="post"){bx=side<0?50:310;by=z.y}
+  var gkP=anim(480,function(t){var e=ease(t);penSetGk(d[0]*e,d[1]*e,d[2]*e,lerp(1,d[3],e))});
+  var ballP=anim(620,function(t){var e=ease(t);penPlace("ball",lerp(180,bx,e),lerp(250,by,e)-Math.sin(e*Math.PI)*10,lerp(7,bs,e));if(fade&&t>.75){var b=document.getElementById("ball");if(b)b.setAttribute("opacity",1-(t-.75)*4)}});
+  await Promise.all([wait(110).then(function(){return gkP}),ballP]);
+  if(o=="save"){await anim(280,function(t){penPlace("ball",bx+(col==0?-12:col==2?12:0)*t,by+26*t*t,bs)})}
+  if(o=="post"){await anim(260,function(t){penPlace("ball",bx+side*30*t,by+10*t,bs)})}
+  // result
+  var name=z.n.charAt(0).toUpperCase()+z.n.slice(1);
+  if(o=="goal"){PEN.zg[i]++;PEN.streak++;if(PEN.streak>PEN.best){PEN.best=PEN.streak;ls("lfc-pen-best",String(PEN.best))}
+    PEN.msg="<b>GOAL!</b> "+name+". "+PEN.streak+" in a row.";}
+  else{PEN.over=true;if(PEN.streak>PEN.best){PEN.best=PEN.streak;ls("lfc-pen-best",String(PEN.best))}
+    var why={save:"<b>SAVED!</b> The keeper guessed right.",over:"<b>OVER THE BAR!</b> Skied it into the stands.",wide:"<b>WIDE!</b> Dragged it past the post.",post:"<b>OFF THE POST!</b> So unlucky."}[o];
+    PEN.msg=why+" You scored <b>"+PEN.streak+"</b> in a row."+(PEN.streak&&PEN.streak>=PEN.best?" New best!":"")}
+  PEN.busy=false;penHud();
+  if(o=="goal"){await wait(1000);if(!PEN.over){penReset();PEN.msg="Next penalty. It gets harder. Pick a target.";penHud()}}
+}
+function penAgain(){PEN.zg=[0,0,0,0,0,0];PEN.streak=0;PEN.over=false;PEN.busy=false;PEN.msg="Pick a target and take the penalty.";penReset();penHud()}
+function penShare(){
+  var t="I scored "+PEN.streak+" penalties in a row on the LFC News inbox. Can you beat it? "+location.href.split("?")[0];
+  if(navigator.share){navigator.share({text:t}).catch(function(){})}else{window.open("https://wa.me/?text="+encodeURIComponent(t),"_blank")}
+}
+function renderPen(list){
+  var box=el("div","pen");box.id="penBox";
+  var hud=el("div","hud");hud.innerHTML='<span>In a row: <b id="penStreak">0</b></span><span>Best: <b id="penBest">0</b></span>';
+  var op=el("div",null,"");op.id="penOpp";op.style.cssText="font-size:13px;color:var(--mute);margin-bottom:6px";box.appendChild(op);
+  box.appendChild(hud);
+  var lab=el("div",null,"Pressure");lab.style.cssText="font-size:12px;color:var(--mute);margin-bottom:3px";box.appendChild(lab);
+  var bar=el("div","bar");bar.innerHTML='<i id="penBar"></i>';box.appendChild(bar);
+  var sc=el("div");sc.innerHTML=SVGS;box.appendChild(sc);
+  box.appendChild(Object.assign(el("div","say"),{id:"penSay"}));
+  var acts=el("div","acts");acts.id="penActs";
+  var a=el("button","btn","Play again");a.onclick=penAgain;var b=el("button","btn","Share my score");b.onclick=penShare;
+  acts.appendChild(a);acts.appendChild(b);box.appendChild(acts);
+  box.appendChild(el("small",null,"Tap a target to shoot. Green targets are your best chance, amber are risky and red are the hardest. Every goal makes that target and all the others harder, so keep moving your shots around. Your first miss or save ends the run."));
+  list.appendChild(box);
+  box.querySelectorAll(".tg").forEach(function(c){c.addEventListener("click",function(){penShoot(Number(c.getAttribute("data-i")))})});
+  penHud();
+}
+
 function render(){
   var tabs=$("tabs");tabs.textContent="";
   TABS.forEach(function(t){var b=el("button","btn"+(t[0]==cur?" on":""),t[1]);b.onclick=function(){cur=t[0];OPEN=null;render()};tabs.appendChild(b)});
   $("ptitle").textContent=TITLES[cur];
   var list=$("list"),d=$("detail");list.textContent="";d.textContent="";
+  if(cur=="pen"){d.style.display="none";$("pstamp").textContent="Mini game";renderPen(list);return}
   if(!DATA){d.style.display="";d.appendChild(el("p",null,"Loading..."));return}
   if(cur=="pl"||cur=="cl"){
     d.style.display="none";var rows=DATA[cur]||[];
@@ -230,7 +359,7 @@ function render(){
 function say(a,err){var s=$("status");s.className="status show"+(err?" err":"");s.textContent="";s.appendChild(el("b",null,a[0]));if(a[1])s.appendChild(document.createTextNode(" "+a[1]))}
 function hide(){$("status").className="status"}
 function foot(){
-  $("foot").textContent=(DATA?"Edition built "+dmy(DATA.updated)+" "+hm(DATA.updated)+". ":"")+(checkedAt?"Last checked "+hm(checkedAt)+". ":"")+(DATA&&DATA.errors&&DATA.errors.length?"Some sections could not update on the last build and show older info: "+DATA.errors.map(function(e){return e.split(":")[0]}).join(", ")+". ":"")+"The edition is rebuilt about every 30 minutes from Liverpool FC, Liverpool Echo, Sky Sports and The Athletic headlines, with transfer stories from Romano and Ornstein coverage. Tables and fixtures are from ESPN. Page version 7.";
+  $("foot").textContent=(DATA?"Edition built "+dmy(DATA.updated)+" "+hm(DATA.updated)+". ":"")+(checkedAt?"Last checked "+hm(checkedAt)+". ":"")+(DATA&&DATA.errors&&DATA.errors.length?"Some sections could not update on the last build and show older info: "+DATA.errors.map(function(e){return e.split(":")[0]}).join(", ")+". ":"")+"The edition is rebuilt about every 30 minutes from Liverpool FC, Liverpool Echo, Sky Sports and The Athletic headlines, with transfer stories from Romano and Ornstein coverage. Tables and fixtures are from ESPN. Page version 10.";
 }
 
 async function load(manual){
@@ -242,7 +371,7 @@ async function load(manual){
     var d=await r.json();
     var changed=!DATA||d.updated!==DATA.updated;
     DATA=d;ls("lfc-data",JSON.stringify(d));checkedAt=Date.now();
-    header();render();foot();
+    header();if(cur!="pen")render();else penHud();foot();
     if(manual){say([changed?"New edition loaded.":"Already up to date.","Built "+ago(d.updated)+"."]);setTimeout(hide,4000)}else hide();
   }catch(e){
     if(!DATA){try{DATA=JSON.parse(ls("lfc-data")||"null")}catch(x){}}

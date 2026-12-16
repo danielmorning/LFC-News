@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-16T22:29:11.343Z",
+ "updated": "2026-12-16T23:03:46.262Z",
  "errors": [],
  "news": [
+  {
+   "h": "Iraola masterstroke pays off as Liverpool take tantalising step forward",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/match-reports/andoni-iraola-masterstroke-pays-liverpool-35066632",
+   "iso": "2026-12-16T22:56:04.000Z",
+   "s": "Liverpool verdict from Anfield as Andoni Iraola's men beat Bournemouth 4-2 to secure a semi-final place in the Carabao Cup"
+  },
+  {
+   "h": "'The young players were amazing' - Alexis Mac Allister's reaction after Carabao Cup win",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/alexis-mac-allister-reaction-liverpool-bournemouth-carabao-cup",
+   "iso": "2026-12-16T22:52:55.000Z",
+   "s": "Alexis Mac Allister praised his young teammates for their positive influence as Liverpool beat AFC Bournemouth to move into the semi-finals of the Carabao Cup."
+  },
   {
    "h": "Liverpool 4-2 Bournemouth | Carabao Cup highlights",
    "src": "Sky Sports",
@@ -10,10 +24,10 @@
    "s": "Highlights of the Carabao Cup quarter-final between Liverpool and Bournemouth at Anfield."
   },
   {
-   "h": "Match report: Reds move into Carabao Cup semis with win over Bournemouth",
+   "h": "Match report: Liverpool move into Carabao Cup semis with win over Bournemouth",
    "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/en/news/match-report-reds-move-into-carabao-cup-semis-with-win-over-bournemouth",
-   "iso": "2026-12-16T22:06:39.000Z",
+   "url": "https://www.liverpoolfc.com/news/match-report-reds-move-into-carabao-cup-semis-with-win-over-bournemouth",
+   "iso": "2026-12-16T22:06:17.000Z",
    "s": "Liverpool booked a place in the Carabao Cup semi-finals with a convincing 4-2 win over AFC Bournemouth at Anfield on Wednesday night."
   },
   {
@@ -24,18 +38,11 @@
    "s": "Player ratings from Anfield as Liverpool secure a Carabao Cup semi-final place with a 4-2 win over Bournemouth"
   },
   {
-   "h": "Carabao Cup: James McConnell opens scoring with his first goal for Liverpool in their match against Bournemouth",
+   "h": "Carabao Cup: Trey Nyoni scores his first Anfield goal to make it FOUR against Bournemouth",
    "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/video/13624603/look-at-what-it-means-youngster-mcconnell-opens-scoring-for-liverpool-with-his-first-goal",
-   "iso": "2026-12-16T21:53:21.000Z",
-   "s": "James McConnell opens the scoring for Liverpool in their Carabao Cup quarter-final against Bournemouth with his first goal."
-  },
-  {
-   "h": "Carabao Cup: Amine Adli taps home to reduce Bournemouth deficit against Liverpool",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/video/13624632/amine-adli-taps-home-to-reduce-bournemouth-deficit-against-liverpool",
-   "iso": "2026-12-16T21:49:36.000Z",
-   "s": "Amine Adli taps home from close range to give Bournemouth a glimmer of hope in their Carabao Cup tie against Liverpool."
+   "url": "https://www.skysports.com/football/video/13624618/carabao-cup-trey-nyoni-scores-his-first-anfield-goal-to-make-it-four-against-bournemouth",
+   "iso": "2026-12-16T21:35:27.000Z",
+   "s": "Trey Nyoni makes it four for Liverpool in their Carabao Cup quarter-final match against Bournemouth."
   },
   {
    "h": "Match report: Liverpool win at Burnley and advance to Subway Players Cup quarter-finals",
@@ -92,16 +99,41 @@
    "url": "https://readliverpoolfc.com/news/liverpool-vs-bournemouth-carabao-cup-team-news/",
    "iso": "2026-12-16T19:54:08.000Z",
    "s": "Liverpool name seven changes for tonight's Carabao Cup tie with Bournemouth. Read full lineup and injury updates."
-  },
-  {
-   "h": "Vote: Liverpool's Carlsberg Player of the Match against Bournemouth",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/vote-liverpool-player-of-the-match-bournemouth-carabao-cup",
-   "iso": "2026-12-16T19:49:59.000Z",
-   "s": "Cast your vote for Liverpool's Carlsberg Player of the Match against AFC Bournemouth this evening."
   }
  ],
  "gossip": [
+  {
+   "h": "Liverpool player ratings as 9/10 Victor Munoz sensational in Bournemouth Carabao Cup win",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-player-ratings-bournemouth-breaking-35066511",
+   "iso": "2026-12-16T22:06:00.000Z",
+   "s": "Player ratings from Anfield as Liverpool secure a Carabao Cup semi-final place with a 4-2 win over Bournemouth",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "Carabao Cup: Trey Nyoni scores his first Anfield goal to make it FOUR against Bournemouth",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/video/13624618/carabao-cup-trey-nyoni-scores-his-first-anfield-goal-to-make-it-four-against-bournemouth",
+   "iso": "2026-12-16T21:35:27.000Z",
+   "s": "Trey Nyoni makes it four for Liverpool in their Carabao Cup quarter-final match against Bournemouth.",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "Carabao Cup: It's another from Munoz as Liverpool extend their lead over Bournemouth",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/video/13624615/carabao-cup-its-another-from-munoz-as-liverpool-extend-their-lead-over-bournemouth",
+   "iso": "2026-12-16T21:27:23.000Z",
+   "s": "Victor Munoz scores his second of the match as Liverpool go 3-0 up against Bournemouth in their Carabao Cup quarter-final.",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "Why Liverpool were denied penalty as reason for controversial handball decision explained",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-bournemouth-penalty-carabao-cup-35066754",
+   "iso": "2026-12-16T20:42:00.000Z",
+   "s": "Liverpool felt aggrieved not to be awarded a spot kick against Bournemouth",
+   "tag": "TRUSTED"
+  },
   {
    "h": "Alexis Mac Allister’s father provides big update on Liverpool midfielder’s future",
    "src": "Read Liverpool",
@@ -164,38 +196,6 @@
    "url": "https://www.msn.com/en-gb/news/other/sky-sports-latest-on-lamine-camara-to-liverpool-suggests-january-move-is-a-firm-possibility/ar-AA2jHSbj",
    "iso": "2026-12-16T09:20:33.000Z",
    "s": "A report from a reliable source has indicated that Liverpool could be prepared to move for Lamine Camara in the January transfer window. The Reds had also shown an interest in the midfielder last…",
-   "tag": "RUMOUR"
-  },
-  {
-   "h": "Liverpool to ‘accelerate’ for &#163;59m first January signing but sale must happen first",
-   "src": "TEAMtalk",
-   "url": "https://www.teamtalk.com/liverpool/transfer-news-lamine-camara-monaco-reds-accelerate-deal-sale-first",
-   "iso": "2026-12-16T08:45:00.000Z",
-   "s": "Camara almost joined Chelsea for €55million (then &#163;47m) in the summer, only for Monaco to pull out of the deal late on deadline day. The transfer collapse left Camara frustrated as he was eager to…",
-   "tag": "RUMOUR"
-  },
-  {
-   "h": "Transfer rumors, news: Liverpool to rival Man United for Barcelona's Alejandro Balde",
-   "src": "ESPN",
-   "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde",
-   "iso": "2026-12-16T08:43:48.000Z",
-   "s": "Summary 10:00 AM PT ESPN+ RSO -350 !Image 1 Reus FC Reddis Reus FCR REUS !Image 2 Real Sociedad Real Sociedad RSO 2026-27 Spanish Copa del Rey",
-   "tag": "RUMOUR"
-  },
-  {
-   "h": "Liverpool reach decision on selling Ryan Gravenberch to Chelsea",
-   "src": "TEAMtalk",
-   "url": "https://www.teamtalk.com/liverpool/ryan-gravenberch-liverpool-chelsea-january-transfer-decision-reached",
-   "iso": "2026-12-16T08:12:13.000Z",
-   "s": "🔴 MAJOR Ryan Gravenberch from Liverpool to Chelsea update drops 🔵 #LFC #CFC",
-   "tag": "RUMOUR"
-  },
-  {
-   "h": "Iraola approves &#163;100m Liverpool transfer for Premier League ‘class act’ – ‘I’m sure they will’",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-iraola-approves-scott-transfer-bournemouth",
-   "iso": "2026-12-16T03:26:00.000Z",
-   "s": "Liverpool boss Andoni Iraola has selected Bournemouth midfielder Alex Scott as his preferred midfield signing, according to reports. The Reds are looking to bring in a new midfielder in 2027 in order…",
    "tag": "RUMOUR"
   }
  ],

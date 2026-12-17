@@ -1,7 +1,14 @@
 {
- "updated": "2026-12-17T12:40:57.430Z",
+ "updated": "2026-12-17T13:51:50.898Z",
  "errors": [],
  "news": [
+  {
+   "h": "Friday: Watch Andoni Iraola's pre-Tottenham press conference live",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/watch-andoni-iraola-pre-tottenham-press-conference",
+   "iso": "2026-12-17T13:04:11.000Z",
+   "s": "Watch Andoni Iraola’s pre-Tottenham Hotspur press conference live from 1.30pm GMT on Friday."
+  },
   {
    "h": "Virgil van Dijk says 'Liverpool is a second home' as he gives back to the city",
    "src": "Liverpool Echo",
@@ -45,6 +52,13 @@
    "s": "Trey Nyoni reflects on the 4-2 win over Bournemouth at Anfield as Liverpool secure a semi-final place in the Carabao Cup"
   },
   {
+   "h": "Were Liverpool too quick moving Andy Robertson on with Milos Kerkez still struggling to convince at Anfield?",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/news/13624521/were-liverpool-too-quick-moving-andy-robertson-on-with-milos-kerkez-still-struggling-to-convince-at-anfield",
+   "iso": "2026-12-17T05:28:00.000Z",
+   "s": "Andy Robertson is back at Anfield for just the second time since leaving Liverpool last summer when Tottenham Hotspur visit the Reds on SNF; watch Liverpool vs Spurs on Sky Sports Premier League & Main Event from 5pm on Saturday; kick-off 5.30pm"
+  },
+  {
    "h": "Andoni Iraola solves Liverpool problem as written-off pair send reminder",
    "src": "Liverpool Echo",
    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-revelation-solves-andoni-iraola-35066530",
@@ -59,10 +73,17 @@
    "s": "League Cup Liverpool FC Manchester City FC EFL Cup Everton FC Crystal Palace FC Share Article Share Add us as a Favourite Comments Comments Most Read Most Commented Liverpool player ratings vs Bournemouth with three 5/10s but Victor Munoz shines in win Man Utd draw up five-man January shortlist and can sign one target for just £19m Glazers make final decision on selling Man Utd after talks with Saudi buyers Man..."
   },
   {
+   "h": "Team news: Confirmed Liverpool line-up v AFC Bournemouth",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-afc-bournemouth",
+   "iso": "2026-12-17T04:48:04.000Z",
+   "s": "Andoni Iraola makes seven changes for the Carabao Cup quarter-final tie with AFC Bournemouth tonight."
+  },
+  {
    "h": "Liverpool boss Andoni Iraola sparks fan frenzy with transfer excitement building over huge deal",
    "src": "Liverpool Echo",
    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-iraola-january-transfer-news-35068959",
-   "iso": "2026-12-17T04:20:00.000Z",
+   "iso": "2026-12-17T04:26:00.000Z",
    "s": "Liverpool are expected to dip into the transfer market in January, with some fans struggling to contain their excitement over one potential move"
   },
   {
@@ -78,27 +99,6 @@
    "url": "https://www.liverpoolfc.com/news/liverpool-4-2-bournemouth-watch-andoni-iraolas-post-match-press-conference",
    "iso": "2026-12-16T23:53:15.000Z",
    "s": "Watch Andoni Iraola's press conference after Liverpool defeated AFC Bournemouth 4-2 at Anfield in the Carabao Cup."
-  },
-  {
-   "h": "'The young players were amazing' - Alexis Mac Allister's reaction after Carabao Cup win",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/alexis-mac-allister-reaction-liverpool-bournemouth-carabao-cup",
-   "iso": "2026-12-16T23:52:18.000Z",
-   "s": "Alexis Mac Allister praised his young teammates for their positive influence as Liverpool beat AFC Bournemouth to move into the semi-finals of the Carabao Cup."
-  },
-  {
-   "h": "Who was Liverpool's Carlsberg Player of the Match against Bournemouth?",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/who-was-liverpool-player-of-the-match-against-bournemouth",
-   "iso": "2026-12-16T23:38:14.000Z",
-   "s": "Victor Munoz was voted Carlsberg Player of the Match in the 4-2 Carabao Cup victory over AFC Bournemouth."
-  },
-  {
-   "h": "Andoni Iraola explains wildcard Liverpool move and rejects accusation",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-explains-wildcard-liverpool-35066651",
-   "iso": "2026-12-16T23:30:59.000Z",
-   "s": "Andoni Iraola reflects on the performance of Victor Munoz as he scores twice in Liverpool's 4-2 win over Bournemouth in the Carabao Cup quarter-final"
   }
  ],
  "gossip": [
@@ -119,19 +119,27 @@
    "tag": "TRUSTED"
   },
   {
-   "h": "Liverpool transfer news: Reds interested in Monaco midfielder Lamine Camara ahead of January window",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/13624483/liverpool-transfer-news-club-interested-in-monaco-midfielder-lamine-camara-ahead-of-january-window",
-   "iso": "2026-12-17T09:03:32.000Z",
-   "s": "Liverpool considering making January move for Monaco midfielder Lamine Camara; given the finances involved, the Reds are likely to have to sell a player before pursuing the 22-year-old; the French club are believed to be open to selling if the price is right",
-   "tag": "TRUSTED"
-  },
-  {
    "h": "Trey Nyoni sends Liverpool message as team-mate blown away after wonder-goal",
    "src": "Liverpool Echo",
    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/trey-nyoni-sends-liverpool-message-35066952",
    "iso": "2026-12-17T06:00:00.000Z",
    "s": "Trey Nyoni reflects on the 4-2 win over Bournemouth at Anfield as Liverpool secure a semi-final place in the Carabao Cup",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "Virgil van Dijk ‘wants new Liverpool contract as first choice’",
+   "src": "This Is Anfield",
+   "url": "https://www.thisisanfield.com/2026/12/virgil-van-dijk-new-liverpool-contract/",
+   "iso": "2026-12-17T05:28:00.000Z",
+   "s": "!Image 7: LIVERPOOL, ENGLAND - Wednesday, December 16, 2026: Liverpool's substitute Virgil van Dijk on the bench before the Football League Cup Quarter-Final match between Liverpool FC and AFC Bournemouth at Anfield. (Photo by David Rawcliffe/Propaganda)",
+   "tag": "RUMOUR"
+  },
+  {
+   "h": "Were Liverpool too quick moving Andy Robertson on with Milos Kerkez still struggling to convince at Anfield?",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/news/13624521/were-liverpool-too-quick-moving-andy-robertson-on-with-milos-kerkez-still-struggling-to-convince-at-anfield",
+   "iso": "2026-12-17T05:28:00.000Z",
+   "s": "Andy Robertson is back at Anfield for just the second time since leaving Liverpool last summer when Tottenham Hotspur visit the Reds on SNF; watch Liverpool vs Spurs on Sky Sports Premier League & Main Event from 5pm on Saturday; kick-off 5.30pm",
    "tag": "TRUSTED"
   },
   {
@@ -146,7 +154,7 @@
    "h": "Liverpool boss Andoni Iraola sparks fan frenzy with transfer excitement building over huge deal",
    "src": "Liverpool Echo",
    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-iraola-january-transfer-news-35068959",
-   "iso": "2026-12-17T04:20:00.000Z",
+   "iso": "2026-12-17T04:26:00.000Z",
    "s": "Liverpool are expected to dip into the transfer market in January, with some fans struggling to contain their excitement over one potential move",
    "tag": "TRUSTED"
   },
@@ -159,14 +167,6 @@
    "tag": "TRUSTED"
   },
   {
-   "h": "Transfer news LIVE: Arsenal in &#163;67m bid; Man Utd have Vinicius plan; Chelsea agree deal; Liverpool latest",
-   "src": "London Evening Standard",
-   "url": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-baena-vinicius-kone-b1303142.html?page=25",
-   "iso": "2026-12-17T01:19:00.000Z",
-   "s": "Arsenal, Manchester United, Chelsea, Liverpool and Tottenham are preparing for a busy January transfer window as they look to strengthen their squads. Arsenal are reportedly favourites to sign Antonio…",
-   "tag": "RUMOUR"
-  },
-  {
    "h": "Andoni Iraola admits Trey Nyoni is making it 'difficult' as Liverpool boss reveals best position",
    "src": "Liverpool Echo",
    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-admits-trey-nyoni-35066959",
@@ -177,7 +177,7 @@
   {
    "h": "Fabrizio Romano says Virgil van Dijk won't leave in January amid Barcelona links",
    "src": "Lente Desportiva on MSN",
-   "url": "https://www.msn.com/en-sg/news/other/fabrizio-romano-says-virgil-van-dijk-wont-leave-in-january-amid-barcelona-links/ar-AA2jKjM3",
+   "url": "https://www.msn.com/en-gb/sport/football/fabrizio-romano-says-virgil-van-dijk-won-t-leave-in-january-amid-barcelona-links/ar-AA2jKeot",
    "iso": "2026-12-16T23:45:00.000Z",
    "s": "Fabrizio Romano has flatly dismissed a winter transfer for Virgil van Dijk, but from 1 January the Liverpool captain is free to sign a pre-contract with Barcelona or any other foreign club, six months…",
    "tag": "TRUSTED"
@@ -257,18 +257,18 @@
    "s": "Check Liverpool vs Bournemouth match details, team news, lineups, previous meetings and Carabao Cup results."
   },
   {
-   "h": "Liverpool XI vs Bournemouth: Starting lineup, confirmed team news, injury latest for Carabao Cup today",
-   "src": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/articles/liverpool-xi-vs-bournemouth-confirmed-143758117.html",
-   "iso": "2026-12-16T12:01:00.000Z",
-   "s": "Alexander Isak is expected to be rested for Liverpool's Carabao Cup quarter-final against Bournemouth, while Virgil van Dijk is still out injured. Isak has started six of Liverpoo…"
-  },
-  {
    "h": "‘Back really soon’ – Liverpool star issues injury update which’ll have Kopites rejoicing",
    "src": "Empire of the Kop",
    "url": "https://www.empireofthekop.com/2026/12/16/liverpool-star-issues-injury-update-whichll-have-fans-rejoicing/",
    "iso": "2026-12-16T08:48:00.000Z",
    "s": "Liverpool striker Hugo Ekitike has provided a positive update on his recovery from a long-term Achilles injury. The Frenchman has been sidelined for the past eight months after suffering the devast…"
+  },
+  {
+   "h": "Liverpool to be without SIX players for Bournemouth Carabao Cup tie as new injury blow revealed",
+   "src": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/articles/liverpool-without-six-players-bournemouth-084457136.html",
+   "iso": "2026-12-16T08:44:57.000Z",
+   "s": "Wataru Endo’s recent absence has been explained by the Liverpool boss"
   }
  ],
  "fix": [

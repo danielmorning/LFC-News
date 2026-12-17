@@ -1,14 +1,7 @@
 {
- "updated": "2026-12-17T02:40:26.674Z",
+ "updated": "2026-12-17T03:34:36.226Z",
  "errors": [],
  "news": [
-  {
-   "h": "Liverpool 4-2 Bournemouth: Watch Andoni Iraola's post-match press conference",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/liverpool-4-2-bournemouth-watch-andoni-iraolas-post-match-press-conference",
-   "iso": "2026-12-16T23:53:15.000Z",
-   "s": "Watch Andoni Iraola's press conference after Liverpool defeated AFC Bournemouth 4-2 at Anfield in the Carabao Cup."
-  },
   {
    "h": "'The young players were amazing' - Alexis Mac Allister's reaction after Carabao Cup win",
    "src": "Liverpool FC",
@@ -34,7 +27,7 @@
    "h": "Andoni Iraola press conference: Liverpool 4-2 Bournemouth, Munoz, Nyoni and more",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-bournemouth-carabao-cup",
-   "iso": "2026-12-16T23:27:19.000Z",
+   "iso": "2026-12-16T23:28:01.000Z",
    "s": "Andoni Iraola drew plenty of positives from Liverpool's 4-2 victory over AFC Bournemouth on Wednesday night to secure a place in the Carabao Cup semi-finals."
   },
   {
@@ -80,6 +73,13 @@
    "s": "Andoni Iraola makes seven changes for the Carabao Cup quarter-final tie with AFC Bournemouth tonight."
   },
   {
+   "h": "Why Liverpool were denied penalty as reason for controversial handball decision explained",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-bournemouth-penalty-carabao-cup-35066754",
+   "iso": "2026-12-16T21:50:00.000Z",
+   "s": "Liverpool felt aggrieved not to be awarded a spot kick against Bournemouth"
+  },
+  {
    "h": "Carabao Cup: Trey Nyoni scores his first Anfield goal to make it FOUR against Bournemouth",
    "src": "Sky Sports",
    "url": "https://www.skysports.com/football/video/13624618/carabao-cup-trey-nyoni-scores-his-first-anfield-goal-to-make-it-four-against-bournemouth",
@@ -108,14 +108,6 @@
    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-admits-trey-nyoni-35066959",
    "iso": "2026-12-17T01:00:00.000Z",
    "s": "Andoni Iraola was speaking to the media after Liverpool's 4-2 home win over Bournemouth in the Carabao Cup quarter-finals",
-   "tag": "TRUSTED"
-  },
-  {
-   "h": "Andoni Iraola explains wildcard Liverpool move and rejects accusation",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-explains-wildcard-liverpool-35066651",
-   "iso": "2026-12-16T23:30:59.000Z",
-   "s": "Andoni Iraola reflects on the performance of Victor Munoz as he scores twice in Liverpool's 4-2 win over Bournemouth in the Carabao Cup quarter-final",
    "tag": "TRUSTED"
   },
   {
@@ -183,11 +175,11 @@
    "tag": "TRUSTED"
   },
   {
-   "h": "Liverpool transfer news: Reds interested in Monaco midfielder Lamine Camara ahead of January window",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/13624483/liverpool-transfer-news-club-interested-in-monaco-midfielder-lamine-camara-ahead-of-january-window",
-   "iso": "2026-12-16T15:57:57.000Z",
-   "s": "Liverpool considering making January move for Monaco midfielder Lamine Camara; given the finances involved, the Reds are likely to have to sell a player before pursuing the 22-year-old; the French club are believed to be open to selling if the price is right",
+   "h": "Andoni Iraola explains wildcard Liverpool move and rejects accusation",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-explains-wildcard-liverpool-35066651",
+   "iso": "2026-12-16T15:31:00.000Z",
+   "s": "Andoni Iraola reflects on the performance of Victor Munoz as he scores twice in Liverpool's 4-2 win over Bournemouth in the Carabao Cup quarter-final",
    "tag": "TRUSTED"
   },
   {
@@ -197,6 +189,14 @@
    "iso": "2026-12-16T12:28:00.000Z",
    "s": "Our Liverpool writers select their line-ups for the Carabao Cup quarter-final tie against Bournemouth at Anfield on Wednesday",
    "tag": "TRUSTED"
+  },
+  {
+   "h": "Liverpool get Alejandro Balde update after ‘talks held’ as shock new transfer target emerges",
+   "src": "London Evening Standard",
+   "url": "https://www.standard.co.uk/sport/football/liverpool-fc-transfer-news-balde-willock-camara-b1309221.html",
+   "iso": "2026-12-16T11:42:08.000Z",
+   "s": "Manchester United have also been heavily linked with Barcelona left-back",
+   "tag": "RUMOUR"
   }
  ],
  "inj": [
@@ -250,6 +250,13 @@
    "s": "Alexander Isak is expected to be rested for Liverpool's Carabao Cup quarter-final against Bournemouth, while Virgil van Dijk is still out injured. Isak has started six of Liverpoo…"
   },
   {
+   "h": "Liverpool XI vs Bournemouth: Predicted lineup, confirmed team news, injury latest for Carabao Cup today",
+   "src": "NewsBreak: Local News & Alerts",
+   "url": "https://www.newsbreak.com/the-standard-2033851/5073179584587-liverpool-xi-vs-bournemouth-predicted-lineup-confirmed-team-news-injury-latest-for-carabao-cup-today",
+   "iso": "2026-12-16T10:11:24.000Z",
+   "s": "Reds have Alexis Mac Allister and Bradley Barcola back after suspension"
+  },
+  {
    "h": "‘Back really soon’ – Liverpool star issues injury update which’ll have Kopites rejoicing",
    "src": "Empire of the Kop",
    "url": "https://www.empireofthekop.com/2026/12/16/liverpool-star-issues-injury-update-whichll-have-fans-rejoicing/",
@@ -262,13 +269,6 @@
    "url": "https://sports.yahoo.com/articles/liverpool-without-six-players-bournemouth-084457136.html",
    "iso": "2026-12-16T08:44:57.000Z",
    "s": "Wataru Endo’s recent absence has been explained by the Liverpool boss"
-  },
-  {
-   "h": "'They're here because of me!' - Cheeky Liverpool star Hugo Ekitike delivers huge injury boost and reveals secret welcome for French pals",
-   "src": "Yahoo",
-   "url": "https://uk.sports.yahoo.com/news/theyre-because-cheeky-liverpool-star-082620980.html",
-   "iso": "2026-12-16T08:26:20.000Z",
-   "s": "Liverpool forward Hugo Ekitike has shared an encouraging update on his recovery from a long-term Achilles injury, insisting he improves every day. Sitting down with summer arrivals Bradley Barcola and Jeremy Jacquet, the Frenchman also revealed how he helped the pair settle into life on Merseyside."
   }
  ],
  "fix": [

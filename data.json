@@ -1,7 +1,14 @@
 {
- "updated": "2026-12-17T13:51:50.898Z",
+ "updated": "2026-12-17T14:42:18.109Z",
  "errors": [],
  "news": [
+  {
+   "h": "Liverpool v Tottenham: Match officials for Premier League clash",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/liverpool-v-tottenham-match-officials-for-premier-league-clash",
+   "iso": "2026-12-17T13:34:46.000Z",
+   "s": "The match officials have been announced for Liverpool’s Premier League clash with Tottenham Hotspur on Saturday."
+  },
   {
    "h": "Friday: Watch Andoni Iraola's pre-Tottenham press conference live",
    "src": "Liverpool FC",
@@ -52,10 +59,17 @@
    "s": "Trey Nyoni reflects on the 4-2 win over Bournemouth at Anfield as Liverpool secure a semi-final place in the Carabao Cup"
   },
   {
+   "h": "Saturday Premier League tips, Super 6 predictions, best bets and Liverpool vs Tottenham preview",
+   "src": "Sporting Life",
+   "url": "https://www.sportinglife.com/football/news/saturday-premier-league-tips-super-6-predictions-best-bets-and-liverpool-vs-tottenham-preview/236069",
+   "iso": "2026-12-17T05:50:00.000Z",
+   "s": "Fast Results Scores Racecards NEW Free Bets Log In Join Sporting Life Horse Racing Football Tips Greyhounds Sports Free Bets new Fast Results Scores Racecards NEW Free Bets Log In Join Teams/Players Cancel teams players Scores & Fixtures Scores & Fixtures Football Tips Tips This Week's Acca This Week's Acca League Tables League Tables Vidiprinter Vidiprinter Super6 Tips Super6 Tips Saturday Premier League tips..."
+  },
+  {
    "h": "Were Liverpool too quick moving Andy Robertson on with Milos Kerkez still struggling to convince at Anfield?",
    "src": "Sky Sports",
    "url": "https://www.skysports.com/football/news/13624521/were-liverpool-too-quick-moving-andy-robertson-on-with-milos-kerkez-still-struggling-to-convince-at-anfield",
-   "iso": "2026-12-17T05:28:00.000Z",
+   "iso": "2026-12-17T05:39:00.000Z",
    "s": "Andy Robertson is back at Anfield for just the second time since leaving Liverpool last summer when Tottenham Hotspur visit the Reds on SNF; watch Liverpool vs Spurs on Sky Sports Premier League & Main Event from 5pm on Saturday; kick-off 5.30pm"
   },
   {
@@ -85,23 +99,17 @@
    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-iraola-january-transfer-news-35068959",
    "iso": "2026-12-17T04:26:00.000Z",
    "s": "Liverpool are expected to dip into the transfer market in January, with some fans struggling to contain their excitement over one potential move"
-  },
-  {
-   "h": "Liverpool – Bournemouth final (4-2): score · stats · lineups | EFL Cup",
-   "src": "懂球帝",
-   "url": "https://m.dongqiudi.com/en/match/54639050",
-   "iso": "2026-12-17T04:12:03.000Z",
-   "s": "Liverpool 4-2 Bournemouth – EFL Cup 2026/27, Quarter-finals, 16 Dec 2026. Goals: James McConnell, Víctor Muñoz, Trey Nyoni, Bafodé Diakité. Match report with goal times, line-ups, stats and head-to-head."
-  },
-  {
-   "h": "Liverpool 4-2 Bournemouth: Watch Andoni Iraola's post-match press conference",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/liverpool-4-2-bournemouth-watch-andoni-iraolas-post-match-press-conference",
-   "iso": "2026-12-16T23:53:15.000Z",
-   "s": "Watch Andoni Iraola's press conference after Liverpool defeated AFC Bournemouth 4-2 at Anfield in the Carabao Cup."
   }
  ],
  "gossip": [
+  {
+   "h": "Virgil van Dijk says 'Liverpool is a second home' as he gives back to the city",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/news/liverpool-news/virgil-van-dijk-says-liverpool-35067969",
+   "iso": "2026-12-17T12:07:00.000Z",
+   "s": "The Liverpool captain has been spreading Christmas cheer in the city as he continues to recover from injury",
+   "tag": "TRUSTED"
+  },
   {
    "h": "Romano outlines van Dijk's stance on a move to Bar… | Yalla Shoot",
    "src": "YSscores",
@@ -127,18 +135,10 @@
    "tag": "TRUSTED"
   },
   {
-   "h": "Virgil van Dijk ‘wants new Liverpool contract as first choice’",
-   "src": "This Is Anfield",
-   "url": "https://www.thisisanfield.com/2026/12/virgil-van-dijk-new-liverpool-contract/",
-   "iso": "2026-12-17T05:28:00.000Z",
-   "s": "!Image 7: LIVERPOOL, ENGLAND - Wednesday, December 16, 2026: Liverpool's substitute Virgil van Dijk on the bench before the Football League Cup Quarter-Final match between Liverpool FC and AFC Bournemouth at Anfield. (Photo by David Rawcliffe/Propaganda)",
-   "tag": "RUMOUR"
-  },
-  {
    "h": "Were Liverpool too quick moving Andy Robertson on with Milos Kerkez still struggling to convince at Anfield?",
    "src": "Sky Sports",
    "url": "https://www.skysports.com/football/news/13624521/were-liverpool-too-quick-moving-andy-robertson-on-with-milos-kerkez-still-struggling-to-convince-at-anfield",
-   "iso": "2026-12-17T05:28:00.000Z",
+   "iso": "2026-12-17T05:39:00.000Z",
    "s": "Andy Robertson is back at Anfield for just the second time since leaving Liverpool last summer when Tottenham Hotspur visit the Reds on SNF; watch Liverpool vs Spurs on Sky Sports Premier League & Main Event from 5pm on Saturday; kick-off 5.30pm",
    "tag": "TRUSTED"
   },
@@ -212,7 +212,7 @@
    "src": "London Evening Standard",
    "url": "https://www.standard.co.uk/sport/football/tottenham-xi-vs-liverpool-fc-confirmed-team-news-predicted-lineup-injury-latest-2026-premier-league-b1309355.html",
    "iso": "2026-12-17T09:31:18.000Z",
-   "s": "Your weekly briefing on Tottenham, featuring team news and expert analysis from Sam Tabuteau"
+   "s": "The Standard's journalism is supported by our readers. If you click links to other sites on this page, we will earn commission."
   },
   {
    "h": "Liverpool News Today: Munoz Double, Nyoni Strike and Van Dijk Doubt (17 December)",
@@ -257,18 +257,18 @@
    "s": "Check Liverpool vs Bournemouth match details, team news, lineups, previous meetings and Carabao Cup results."
   },
   {
+   "h": "Liverpool XI vs Bournemouth: Predicted lineup, confirmed team news, injury latest for Carabao Cup today",
+   "src": "NewsBreak: Local News & Alerts",
+   "url": "https://www.newsbreak.com/the-standard-2033851/5073179584587-liverpool-xi-vs-bournemouth-predicted-lineup-confirmed-team-news-injury-latest-for-carabao-cup-today",
+   "iso": "2026-12-16T10:11:24.000Z",
+   "s": "Reds have Alexis Mac Allister and Bradley Barcola back after suspension"
+  },
+  {
    "h": "‘Back really soon’ – Liverpool star issues injury update which’ll have Kopites rejoicing",
    "src": "Empire of the Kop",
    "url": "https://www.empireofthekop.com/2026/12/16/liverpool-star-issues-injury-update-whichll-have-fans-rejoicing/",
    "iso": "2026-12-16T08:48:00.000Z",
    "s": "Liverpool striker Hugo Ekitike has provided a positive update on his recovery from a long-term Achilles injury. The Frenchman has been sidelined for the past eight months after suffering the devast…"
-  },
-  {
-   "h": "Liverpool to be without SIX players for Bournemouth Carabao Cup tie as new injury blow revealed",
-   "src": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/articles/liverpool-without-six-players-bournemouth-084457136.html",
-   "iso": "2026-12-16T08:44:57.000Z",
-   "s": "Wataru Endo’s recent absence has been explained by the Liverpool boss"
   }
  ],
  "fix": [

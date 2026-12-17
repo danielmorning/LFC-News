@@ -1,13 +1,20 @@
 {
- "updated": "2026-12-17T19:59:56.590Z",
+ "updated": "2026-12-17T20:39:24.936Z",
  "errors": [],
  "news": [
   {
-   "h": "Liverpool v Tottenham: Preview, expected line-ups, stats and where to watch",
-   "src": "101 Great Goals",
-   "url": "https://www.101greatgoals.com/match-previews/premier-league-matches/liverpool-v-tottenham-preview-expected-line-ups-stats-and-where-to-watch/",
-   "iso": "2026-12-17T18:13:37.000Z",
-   "s": "Liverpool have the chance to, at least temporarily, move within five points of Premier League leaders Arsenal when they face Tottenham at Anfield."
+   "h": "Jeremie Frimpong discusses his second Liverpool season and 'amazing' Andoni Iraola",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/jeremie-frimpong-second-season-at-liverpool-and-amazing-andoni-iraola",
+   "iso": "2026-12-17T20:19:44.000Z",
+   "s": "Representing Liverpool continues to be an immense privilege for Jeremie Frimpong as he closes in on a half-century of appearances."
+  },
+  {
+   "h": "Liverpool News: Exciting midfielder update",
+   "src": "Live4Liverpool.com",
+   "url": "https://live4liverpool.com/liverpool-will-consider-making-a-move-for-lamine-camara/",
+   "iso": "2026-12-17T20:02:07.000Z",
+   "s": "Lamine Camara has long been mentioned as a transfer target for Liverpool, and now an exciting new update has emerged from Sky Sports’ Lyall Thomas."
   },
   {
    "h": "Emirates FA Cup Round 3 - Nottingham Forest v Liverpool",
@@ -22,13 +29,6 @@
    "url": "https://www.covers.com/soccer/liverpool-vs-tottenham-prediction-picks-19-2026",
    "iso": "2026-12-17T17:43:00.000Z",
    "s": "Liverpool vs Tottenham predictions for Saturday, Dec. 19: our expert's top pick, Over/Under best bet and parlay for the Premier League clash at Anfield."
-  },
-  {
-   "h": "Inside Anfield | Liverpool 4-2 Bournemouth - unseen footage from Carabao Cup clash",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/inside-anfield-liverpool-4-2-bournemouth-unseen-footage-carabao-cup",
-   "iso": "2026-12-17T17:24:33.000Z",
-   "s": "Take in a new view of Liverpool's victory over AFC Bournemouth in the Carabao Cup with the latest 'Inside Anfield'."
   },
   {
    "h": "Liverpool vs. Tottenham: Preview, team news, lineup & prediction",
@@ -69,7 +69,7 @@
    "h": "Preview: Liverpool vs Tottenham Hotspur - prediction, team news, lineups",
    "src": "Sports Mole",
    "url": "https://www.sportsmole.co.uk/football/liverpool/preview/liverpool-vs-spurs-prediction-team-news-lineups_611388.html",
-   "iso": "2026-12-17T16:29:10.000Z",
+   "iso": "2026-12-17T16:29:00.000Z",
    "s": "Sports Mole previews Saturday&#039;s Premier League clash between Liverpool and Tottenham Hotspur, including predictions, team news and possible lineups."
   },
   {
@@ -102,6 +102,14 @@
   }
  ],
  "gossip": [
+  {
+   "h": "“100%” – Journalist reveals the truth behind Liverpool’s reported interest in La Liga star",
+   "src": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/soccer/articles/100-journalist-reveals-truth-behind-195000589.html",
+   "iso": "2026-12-17T19:50:00.000Z",
+   "s": "Liverpool Transfer News: David Lynch Discusses Alejandro Balde Links Amid FC Barcelona Exit TalkLiverpool have been linked with a January move for FC Barcelona left-back Alejandro Balde, with reports ...",
+   "tag": "RUMOUR"
+  },
   {
    "h": "Tottenham’s double injury boost, Van Dijk & Mac Allister contract update – Latest LFC News",
    "src": "This Is Anfield",
@@ -175,27 +183,19 @@
    "tag": "TRUSTED"
   },
   {
+   "h": "Barcelona dealt winter blow as Fabrizio Romano deems Virgil van Dijk Liverpool exit 'impossible' in January",
+   "src": "Tribuna.com",
+   "url": "https://tribuna.com/en/news/2026-12-17-barcelona-dealt-winter-blow-as-fabrizio-romano-deems-virgil-van-dijk-liverpool-exit-impos/",
+   "iso": "2026-12-17T08:14:57.000Z",
+   "s": "This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.",
+   "tag": "TRUSTED"
+  },
+  {
    "h": "Trey Nyoni sends Liverpool message as team-mate blown away after wonder-goal",
    "src": "Liverpool Echo",
    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/trey-nyoni-sends-liverpool-message-35066952",
    "iso": "2026-12-17T06:00:00.000Z",
    "s": "Trey Nyoni reflects on the 4-2 win over Bournemouth at Anfield as Liverpool secure a semi-final place in the Carabao Cup",
-   "tag": "TRUSTED"
-  },
-  {
-   "h": "Were Liverpool too quick moving Andy Robertson on with Milos Kerkez still struggling to convince at Anfield?",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/13624521/were-liverpool-too-quick-moving-andy-robertson-on-with-milos-kerkez-still-struggling-to-convince-at-anfield",
-   "iso": "2026-12-17T05:39:00.000Z",
-   "s": "Andy Robertson is back at Anfield for just the second time since leaving Liverpool last summer when Tottenham Hotspur visit the Reds on SNF; watch Liverpool vs Spurs on Sky Sports Premier League & Main Event from 5pm on Saturday; kick-off 5.30pm",
-   "tag": "TRUSTED"
-  },
-  {
-   "h": "Andoni Iraola solves Liverpool problem as written-off pair send reminder",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-revelation-solves-andoni-iraola-35066530",
-   "iso": "2026-12-17T05:01:53.000Z",
-   "s": "Morgan King with the talking points from Liverpool's League Cup quarter-final at home to Bournemouth on Wednesday night",
    "tag": "TRUSTED"
   }
  ],

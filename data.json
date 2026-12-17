@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-17T21:31:58.677Z",
+ "updated": "2026-12-17T22:29:17.188Z",
  "errors": [],
  "news": [
+  {
+   "h": "Carabao Cup semi-final draw: Everton play Man City, Liverpool draw Crystal Palace in last four",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/news/13624995/carabao-cup-semi-final-draw-everton-play-man-city-liverpool-draw-crystal-palace-in-last-four",
+   "iso": "2026-12-17T22:28:42.000Z",
+   "s": "Everton draw Manchester City, while Liverpool draw Crystal Palace in Carabao Cup last four draw; semi-finals are played over two legs and will be held on January 11 and February 1"
+  },
+  {
+   "h": "Liverpool to play Crystal Palace in Carabao Cup semi-finals",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/liverpool-to-play-crystal-palace-in-carabao-cup-semi-finals",
+   "iso": "2026-12-17T22:26:34.000Z",
+   "s": "Liverpool will take on Crystal Palace in the semi-finals of the Carabao Cup."
+  },
   {
    "h": "Jeremie Frimpong discusses his second Liverpool season and 'amazing' Andoni Iraola",
    "src": "Liverpool FC",
@@ -85,20 +99,6 @@
    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-could-new-liverpool-35070916",
    "iso": "2026-12-17T16:28:00.000Z",
    "s": "Jeremie Frimpong and Ronald Araujo can provide a horses-for-courses approach to the right-back role at Liverpool, writes Paul Gorst"
-  },
-  {
-   "h": "Liverpool vs Tottenham Prediction: Premier League Preview",
-   "src": "Opta Analyst",
-   "url": "https://theanalyst.com/articles/liverpool-vs-tottenham-hotspur-prediction-premier-league-preview-12-26",
-   "iso": "2026-12-17T15:38:35.000Z",
-   "s": "West Bromwich Albion v Sheffield United, Championship!Image 6CHA ChampionshipKick-off 03:00 PM Match Centre !Image 7WBA West Bromwich Albion v !Image 8SHU Sheffield United Win probability: West Bromwich Albion 50.9%, draw 25.3%, Sheffield United 23.8%. 50.9%25.3%23.8%"
-  },
-  {
-   "h": "Liverpool hit by suspensions as pair walk Premier League disciplinary tightrope",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-hit-suspensions-pair-walk-35070063",
-   "iso": "2026-12-17T15:00:00.000Z",
-   "s": "Two Liverpool players will miss the Carabao Cup semi-final first leg while one of them, along with a team-mate, has to be careful in the Premier League"
   }
  ],
  "gossip": [
@@ -191,15 +191,36 @@
    "tag": "TRUSTED"
   },
   {
-   "h": "Liverpool transfer news: Reds interested in Monaco midfielder Lamine Camara ahead of January window",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/13624483/liverpool-transfer-news-club-interested-in-monaco-midfielder-lamine-camara-ahead-of-january-window",
-   "iso": "2026-12-17T09:03:32.000Z",
-   "s": "Liverpool considering making January move for Monaco midfielder Lamine Camara; given the finances involved, the Reds are likely to have to sell a player before pursuing the 22-year-old; the French club are believed to be open to selling if the price is right",
+   "h": "Trey Nyoni sends Liverpool message as team-mate blown away after wonder-goal",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/trey-nyoni-sends-liverpool-message-35066952",
+   "iso": "2026-12-17T06:00:00.000Z",
+   "s": "Trey Nyoni reflects on the 4-2 win over Bournemouth at Anfield as Liverpool secure a semi-final place in the Carabao Cup",
    "tag": "TRUSTED"
   }
  ],
  "inj": [
+  {
+   "h": "Liverpool star set to finally return from injury after ten months out",
+   "src": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/soccer/articles/liverpool-star-set-finally-return-155000738.html",
+   "iso": "2026-12-17T15:50:00.000Z",
+   "s": "Liverpool Injury Update: Giovanni Leoni Leads Return Queue as Vitezslav Jaros Nears Decision TimeLiverpool’s 4-2 win over Bournemouth put them into the Carabao Cup semi-finals and kept the feelgood ..."
+  },
+  {
+   "h": "Liverpool hit by suspensions as pair walk Premier League disciplinary tightrope",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-hit-suspensions-pair-walk-35070063",
+   "iso": "2026-12-17T15:00:00.000Z",
+   "s": "Two Liverpool players will miss the Carabao Cup semi-final first leg while one of them, along with a team-mate, has to be careful in the Premier League"
+  },
+  {
+   "h": "Hugo Ekitike Targeting January Return as Liverpool Handed Encouraging Injury Update",
+   "src": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/soccer/articles/hugo-ekitike-targeting-january-return-214608223.html",
+   "iso": "2026-12-17T13:47:00.000Z",
+   "s": "Liverpool striker Hugo Ekitike has provided a positive update on his recovery from a long-term Achilles injury.The Frenchman has been sidelined for the past eight months after suffering the…"
+  },
   {
    "h": "How to watch Liverpool vs Tottenham: Kick-off time, TV channel, team news, predictions",
    "src": "Spurs Web",
@@ -220,13 +241,6 @@
    "url": "https://www.standard.co.uk/sport/football/tottenham-xi-vs-liverpool-fc-confirmed-team-news-predicted-lineup-injury-latest-2026-premier-league-b1309355.html",
    "iso": "2026-12-17T10:49:39.000Z",
    "s": "The Standard's journalism is supported by our readers. If you click links to other sites on this page, we will earn commission."
-  },
-  {
-   "h": "Liverpool star set to finally return from injury after ten months out",
-   "src": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/soccer/articles/liverpool-star-set-finally-return-155000738.html",
-   "iso": "2026-12-17T07:50:00.000Z",
-   "s": "Liverpool Injury Update: Giovanni Leoni Leads Return Queue as Vitezslav Jaros Nears Decision TimeLiverpool’s 4-2 win over Bournemouth put them into the Carabao Cup semi-finals and kept the feelgood ..."
   },
   {
    "h": "Liverpool News Today: Munoz Double, Nyoni Strike and Van Dijk Doubt (17 December)",
@@ -255,20 +269,6 @@
    "url": "https://readliverpoolfc.com/news/liverpool-vs-bournemouth-carabao-cup-team-news/",
    "iso": "2026-12-16T19:54:08.000Z",
    "s": "Liverpool name seven changes for tonight's Carabao Cup tie with Bournemouth. Read full lineup and injury updates."
-  },
-  {
-   "h": "Tottenham injury, suspension list and return dates vs. Liverpool: Sandro Tonali, Savio, Xavi Simons latest",
-   "src": "Sports Mole",
-   "url": "https://www.sportsmole.co.uk/football/spurs/top-four-race/injuries-and-suspensions/tonali-simons-savio-updates-spurs-injury-suspension-list-vs-liverpool_611299.html",
-   "iso": "2026-12-16T14:51:00.000Z",
-   "s": "Tottenham Hotspur will again be missing a number of first-team players for Saturday&#039;s Premier League clash with Liverpool, but Sandro Tonali could return. Sports Mole rounds up Spurs&#039; injury and suspension news."
-  },
-  {
-   "h": "Liverpool vs Bournemouth – 16 December 2026: Lineups, Team News, H2H, Stats and Results",
-   "src": "SportPesa Blog",
-   "url": "https://blog.ke.sportpesa.com/2026/12/16/liverpool-vs-bournemouth/",
-   "iso": "2026-12-16T12:23:13.000Z",
-   "s": "Check Liverpool vs Bournemouth match details, team news, lineups, previous meetings and Carabao Cup results."
   }
  ],
  "fix": [

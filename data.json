@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T10:37:59.737Z",
+ "updated": "2026-12-17T11:31:27.897Z",
  "errors": [],
  "news": [
   {
@@ -8,6 +8,13 @@
    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/national-media-hail-liverpools-unlikely-35067670",
    "iso": "2026-12-17T10:23:00.000Z",
    "s": "A look at how the national media reacted to Liverpool's 4-2 win over Bournemouth in the Carabao Cup quarter-finals"
+  },
+  {
+   "h": "'The Reaction' podcast: Analysis as Liverpool beat Bournemouth to reach Carabao Cup semi-finals",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/the-reaction-podcast-liverpool-4-2-afc-bournemouth-carabao-cup",
+   "iso": "2026-12-17T10:01:18.000Z",
+   "s": "Hear reaction, analysis and interviews following Liverpool’s 4-2 Carabao Cup victory over AFC Bournemouth in our official post-match podcast."
   },
   {
    "h": "Liverpool transfer news: Reds interested in Monaco midfielder Lamine Camara ahead of January window",
@@ -92,16 +99,17 @@
    "url": "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-bournemouth-carabao-cup",
    "iso": "2026-12-16T23:28:01.000Z",
    "s": "Andoni Iraola drew plenty of positives from Liverpool's 4-2 victory over AFC Bournemouth on Wednesday night to secure a place in the Carabao Cup semi-finals."
-  },
-  {
-   "h": "Liverpool 4-2 Bournemouth: who could Liverpool face in the Carabao Cup semi-final, and who is banned?",
-   "src": "Nacionale",
-   "url": "https://www.nacionale.com/en/articles/liverpool-bournemouth-carabao-cup-semi-final-opponent-draw-araujo-mcconnell-suspended",
-   "iso": "2026-12-16T23:24:06.000Z",
-   "s": "This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot."
   }
  ],
  "gossip": [
+  {
+   "h": "National media hail Liverpool's 'unlikely lads' and spot 'amazed' Florian Wirtz reaction in Bournemouth win",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/national-media-hail-liverpools-unlikely-35067670",
+   "iso": "2026-12-17T10:23:00.000Z",
+   "s": "A look at how the national media reacted to Liverpool's 4-2 win over Bournemouth in the Carabao Cup quarter-finals",
+   "tag": "TRUSTED"
+  },
   {
    "h": "Liverpool transfer news: Reds interested in Monaco midfielder Lamine Camara ahead of January window",
    "src": "Sky Sports",
@@ -151,6 +159,14 @@
    "tag": "TRUSTED"
   },
   {
+   "h": "Barcelona will enter race for veteran defender if Liverpool refuse to renew his contract",
+   "src": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/soccer/articles/barcelona-enter-race-veteran-defender-084000682.html",
+   "iso": "2026-12-17T00:40:00.000Z",
+   "s": "Virgil van Dijk has emerged as a potential opportunity for Barcelona in the last few weeks, although the Liverpool captain is not expected to leave during the January transfer window, with transfer jo...",
+   "tag": "RUMOUR"
+  },
+  {
    "h": "Fabrizio Romano says Virgil van Dijk won't leave in January amid Barcelona links",
    "src": "Lente Desportiva on MSN",
    "url": "https://www.msn.com/en-gb/sport/football/fabrizio-romano-says-virgil-van-dijk-won-t-leave-in-january-amid-barcelona-links/ar-AA2jKeot",
@@ -180,22 +196,6 @@
    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-player-ratings-bournemouth-breaking-35066511",
    "iso": "2026-12-16T22:10:59.000Z",
    "s": "Player ratings from Anfield as Liverpool secure a Carabao Cup semi-final place with a 4-2 win over Bournemouth",
-   "tag": "TRUSTED"
-  },
-  {
-   "h": "Why Liverpool were denied penalty as reason for controversial handball decision explained",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-bournemouth-penalty-carabao-cup-35066754",
-   "iso": "2026-12-16T21:50:00.000Z",
-   "s": "Liverpool felt aggrieved not to be awarded a spot kick against Bournemouth",
-   "tag": "TRUSTED"
-  },
-  {
-   "h": "Carabao Cup: James McConnell opens scoring with his first goal for Liverpool in their match against Bournemouth",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/video/13624603/look-at-what-it-means-youngster-mcconnell-opens-scoring-for-liverpool-with-his-first-goal",
-   "iso": "2026-12-16T20:54:40.000Z",
-   "s": "James McConnell opens the scoring for Liverpool in their Carabao Cup quarter-final against Bournemouth with his first goal.",
    "tag": "TRUSTED"
   }
  ],

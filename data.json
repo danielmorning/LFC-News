@@ -1,7 +1,14 @@
 {
- "updated": "2026-12-17T19:17:00.026Z",
+ "updated": "2026-12-17T19:59:56.590Z",
  "errors": [],
  "news": [
+  {
+   "h": "Liverpool v Tottenham: Preview, expected line-ups, stats and where to watch",
+   "src": "101 Great Goals",
+   "url": "https://www.101greatgoals.com/match-previews/premier-league-matches/liverpool-v-tottenham-preview-expected-line-ups-stats-and-where-to-watch/",
+   "iso": "2026-12-17T18:13:37.000Z",
+   "s": "Liverpool have the chance to, at least temporarily, move within five points of Premier League leaders Arsenal when they face Tottenham at Anfield."
+  },
   {
    "h": "Emirates FA Cup Round 3 - Nottingham Forest v Liverpool",
    "src": "Liverpool FC",
@@ -45,6 +52,13 @@
    "s": "Watch Andoni Iraola’s pre-Tottenham Hotspur press conference live from 1.30pm GMT on Friday."
   },
   {
+   "h": "Liverpool v Tottenham: Match officials for Premier League clash",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/liverpool-v-tottenham-match-officials-for-premier-league-clash",
+   "iso": "2026-12-17T16:51:54.000Z",
+   "s": "The match officials have been announced for Liverpool’s Premier League clash with Tottenham Hotspur on Saturday."
+  },
+  {
    "h": "PREVIEW | Liverpool vs Tottenham: team news, lineups, predictions (Premier League 19/12)",
    "src": "Yahoo Sports",
    "url": "https://sports.yahoo.com/soccer/articles/preview-liverpool-vs-tottenham-team-163500575.html",
@@ -80,28 +94,22 @@
    "s": "Two Liverpool players will miss the Carabao Cup semi-final first leg while one of them, along with a team-mate, has to be careful in the Premier League"
   },
   {
-   "h": "Liverpool v Tottenham: Match officials for Premier League clash",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/liverpool-v-tottenham-match-officials-for-premier-league-clash",
-   "iso": "2026-12-17T14:11:52.000Z",
-   "s": "The match officials have been announced for Liverpool’s Premier League clash with Tottenham Hotspur on Saturday."
-  },
-  {
    "h": "Virgil van Dijk says 'Liverpool is a second home' as he gives back to the city",
    "src": "Liverpool Echo",
    "url": "https://www.liverpoolecho.co.uk/news/liverpool-news/virgil-van-dijk-says-liverpool-35067969",
    "iso": "2026-12-17T12:07:00.000Z",
    "s": "The Liverpool captain has been spreading Christmas cheer in the city as he continues to recover from injury"
-  },
-  {
-   "h": "Liverpool vs Tottenham Preview: Team News & Prediction",
-   "src": "The Stats Zone",
-   "url": "https://www.thestatszone.com/liverpool-vs-tottenham-preview-team-news-prediction-251474",
-   "iso": "2026-12-17T11:51:00.000Z",
-   "s": "Liverpool vs Tottenham 2026-27 English Premier League match preview: free tips & prediction…"
   }
  ],
  "gossip": [
+  {
+   "h": "Tottenham’s double injury boost, Van Dijk & Mac Allister contract update – Latest LFC News",
+   "src": "This Is Anfield",
+   "url": "https://www.thisisanfield.com/2026/12/ottenham-injury-boost-van-dijk-mac-allister-lfc-news/",
+   "iso": "2026-12-17T17:45:24.000Z",
+   "s": "Tottenham were boosted by the return of two players ahead of the trip to Liverpool, while Thursday’s news also brought the latest on Virgil van Dijk and Alexis Mac Allister’s contracts.",
+   "tag": "RUMOUR"
+  },
   {
    "h": "Andoni Iraola could have new Liverpool rotation policy - and Anfield weapon to unleash",
    "src": "Liverpool Echo",
@@ -147,7 +155,7 @@
    "src": "Liverpool Echo",
    "url": "https://www.liverpoolecho.co.uk/sport/football/transfer-news/liverpool-january-transfer-window-united-35072098",
    "iso": "2026-12-17T11:01:00.000Z",
-   "s": "Liverpool are looking to bank some more cash after reaching the Carabao Cup semi-finals on Wednesday night thanks to a convincing win over Bournemouth",
+   "s": "Liverpool are looking to bank some more cash after reaching the Carabao Cup semi-finals on Wednesday night thanks to a convincing win over Bournemouth…",
    "tag": "TRUSTED"
   },
   {
@@ -189,14 +197,6 @@
    "iso": "2026-12-17T05:01:53.000Z",
    "s": "Morgan King with the talking points from Liverpool's League Cup quarter-final at home to Bournemouth on Wednesday night",
    "tag": "TRUSTED"
-  },
-  {
-   "h": "Liverpool boss Andoni Iraola sparks fan frenzy with transfer excitement building over huge deal",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-iraola-january-transfer-news-35068959",
-   "iso": "2026-12-17T04:26:00.000Z",
-   "s": "Liverpool are expected to dip into the transfer market in January, with some fans struggling to contain their excitement over one potential move",
-   "tag": "TRUSTED"
   }
  ],
  "inj": [
@@ -206,6 +206,13 @@
    "url": "https://sports.yahoo.com/soccer/articles/liverpool-star-set-finally-return-155000738.html",
    "iso": "2026-12-17T15:50:00.000Z",
    "s": "Liverpool Injury Update: Giovanni Leoni Leads Return Queue as Vitezslav Jaros Nears Decision TimeLiverpool’s 4-2 win over Bournemouth put them into the Carabao Cup semi-finals and kept the feelgood ..."
+  },
+  {
+   "h": "Liverpool hit by suspensions as pair walk Premier League disciplinary tightrope",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-hit-suspensions-pair-walk-35070063",
+   "iso": "2026-12-17T15:00:00.000Z",
+   "s": "Two Liverpool players will miss the Carabao Cup semi-final first leg while one of them, along with a team-mate, has to be careful in the Premier League"
   },
   {
    "h": "How to watch Liverpool vs Tottenham: Kick-off time, TV channel, team news, predictions",
@@ -227,13 +234,6 @@
    "url": "https://www.standard.co.uk/sport/football/tottenham-xi-vs-liverpool-fc-confirmed-team-news-predicted-lineup-injury-latest-2026-premier-league-b1309355.html",
    "iso": "2026-12-17T10:49:39.000Z",
    "s": "The Standard's journalism is supported by our readers. If you click links to other sites on this page, we will earn commission."
-  },
-  {
-   "h": "Liverpool hit by suspensions as pair walk Premier League disciplinary tightrope",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-hit-suspensions-pair-walk-35070063",
-   "iso": "2026-12-17T07:00:00.000Z",
-   "s": "Two Liverpool players will miss the Carabao Cup semi-final first leg while one of them, along with a team-mate, has to be careful in the Premier League"
   },
   {
    "h": "'Should be the next one': Andoni Iraola provides positive Conor Bradley injury update",

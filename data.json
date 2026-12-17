@@ -1,19 +1,12 @@
 {
- "updated": "2026-12-17T22:29:17.188Z",
+ "updated": "2026-12-17T23:02:17.947Z",
  "errors": [],
  "news": [
-  {
-   "h": "Carabao Cup semi-final draw: Everton play Man City, Liverpool draw Crystal Palace in last four",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/13624995/carabao-cup-semi-final-draw-everton-play-man-city-liverpool-draw-crystal-palace-in-last-four",
-   "iso": "2026-12-17T22:28:42.000Z",
-   "s": "Everton draw Manchester City, while Liverpool draw Crystal Palace in Carabao Cup last four draw; semi-finals are played over two legs and will be held on January 11 and February 1"
-  },
   {
    "h": "Liverpool to play Crystal Palace in Carabao Cup semi-finals",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/liverpool-to-play-crystal-palace-in-carabao-cup-semi-finals",
-   "iso": "2026-12-17T22:26:34.000Z",
+   "iso": "2026-12-17T22:29:14.000Z",
    "s": "Liverpool will take on Crystal Palace in the semi-finals of the Carabao Cup."
   },
   {
@@ -50,6 +43,13 @@
    "url": "https://www.liverpoolfc.com/news/inside-anfield-liverpool-4-2-bournemouth-unseen-footage-carabao-cup",
    "iso": "2026-12-17T17:24:33.000Z",
    "s": "Take in a new view of Liverpool's victory over AFC Bournemouth in the Carabao Cup with the latest 'Inside Anfield'."
+  },
+  {
+   "h": "Liverpool vs. Tottenham: Preview, team news, lineup & prediction",
+   "src": "To The Lane And Back",
+   "url": "https://tothelaneandback.com/2026/12/17/liverpool-vs-tottenham-preview-team-news-lineup-prediction/",
+   "iso": "2026-12-17T17:19:43.000Z",
+   "s": "Here is the preview, team news, lineup and prediction for the upcoming EPL clash - Liverpool vs. Tottenham."
   },
   {
    "h": "'Is it really Florian?!' – Frimpong, Kerkez and Wirtz make surprise calls to LFC fans",
@@ -102,14 +102,6 @@
   }
  ],
  "gossip": [
-  {
-   "h": "Liverpool to seal £58m top priority signing in January on two conditions with 'green light' given",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-seal-58m-top-priority-signing-january-two-conditions-green-light",
-   "iso": "2026-12-17T21:16:22.000Z",
-   "s": "Liverpool will sign Lamine Camara in January on two conditions... 😮",
-   "tag": "RUMOUR"
-  },
   {
    "h": "“100%” – Journalist reveals the truth behind Liverpool’s reported interest in La Liga star",
    "src": "Yahoo Sports",
@@ -191,6 +183,14 @@
    "tag": "TRUSTED"
   },
   {
+   "h": "Liverpool transfer news: Reds interested in Monaco midfielder Lamine Camara ahead of January window",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/news/13624483/liverpool-transfer-news-club-interested-in-monaco-midfielder-lamine-camara-ahead-of-january-window",
+   "iso": "2026-12-17T09:03:32.000Z",
+   "s": "Liverpool considering making January move for Monaco midfielder Lamine Camara; given the finances involved, the Reds are likely to have to sell a player before pursuing the 22-year-old; the French club are believed to be open to selling if the price is right",
+   "tag": "TRUSTED"
+  },
+  {
    "h": "Trey Nyoni sends Liverpool message as team-mate blown away after wonder-goal",
    "src": "Liverpool Echo",
    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/trey-nyoni-sends-liverpool-message-35066952",
@@ -264,11 +264,11 @@
    "s": "Liverpool will be without Ryan Gravenberch for Saturday&#039;s Premier League clash with Tottenham, while Virgil van Dijk is a major doubt. Sports Mole rounds up the Reds&#039; injury and suspension news."
   },
   {
-   "h": "Liverpool vs Bournemouth Team News: Seven Changes for Carabao Cup Quarter-Final",
-   "src": "Read Liverpool",
-   "url": "https://readliverpoolfc.com/news/liverpool-vs-bournemouth-carabao-cup-team-news/",
-   "iso": "2026-12-16T19:54:08.000Z",
-   "s": "Liverpool name seven changes for tonight's Carabao Cup tie with Bournemouth. Read full lineup and injury updates."
+   "h": "Liverpool injury list: when will Gravenberch, Van Dijk and Ekitike be back?",
+   "src": "Nacionale",
+   "url": "https://www.nacionale.com/en/articles/liverpool-injury-list-when-are-gravenberch-van-dijk-ekitike-back",
+   "iso": "2026-12-16T20:29:00.000Z",
+   "s": "This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot."
   }
  ],
  "fix": [

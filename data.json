@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-17T09:42:25.305Z",
+ "updated": "2026-12-17T10:37:59.737Z",
  "errors": [],
  "news": [
+  {
+   "h": "National media hail Liverpool's 'unlikely lads' and spot 'amazed' Florian Wirtz reaction in Bournemouth win",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/national-media-hail-liverpools-unlikely-35067670",
+   "iso": "2026-12-17T10:23:00.000Z",
+   "s": "A look at how the national media reacted to Liverpool's 4-2 win over Bournemouth in the Carabao Cup quarter-finals"
+  },
+  {
+   "h": "Liverpool transfer news: Reds interested in Monaco midfielder Lamine Camara ahead of January window",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/news/13624483/liverpool-transfer-news-club-interested-in-monaco-midfielder-lamine-camara-ahead-of-january-window",
+   "iso": "2026-12-17T09:03:32.000Z",
+   "s": "Liverpool considering making January move for Monaco midfielder Lamine Camara; given the finances involved, the Reds are likely to have to sell a player before pursuing the 22-year-old; the French club are believed to be open to selling if the price is right"
+  },
   {
    "h": "Liverpool vs Tottenham Hotspur Premier League preview: Reds eye Premier League reset against error-prone Spurs",
    "src": "شبكة تواصل الإخبارية",
@@ -85,45 +99,71 @@
    "url": "https://www.nacionale.com/en/articles/liverpool-bournemouth-carabao-cup-semi-final-opponent-draw-araujo-mcconnell-suspended",
    "iso": "2026-12-16T23:24:06.000Z",
    "s": "This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot."
+  }
+ ],
+ "gossip": [
+  {
+   "h": "Liverpool transfer news: Reds interested in Monaco midfielder Lamine Camara ahead of January window",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/news/13624483/liverpool-transfer-news-club-interested-in-monaco-midfielder-lamine-camara-ahead-of-january-window",
+   "iso": "2026-12-17T09:03:32.000Z",
+   "s": "Liverpool considering making January move for Monaco midfielder Lamine Camara; given the finances involved, the Reds are likely to have to sell a player before pursuing the 22-year-old; the French club are believed to be open to selling if the price is right",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "Trey Nyoni sends Liverpool message as team-mate blown away after wonder-goal",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/trey-nyoni-sends-liverpool-message-35066952",
+   "iso": "2026-12-17T06:00:00.000Z",
+   "s": "Trey Nyoni reflects on the 4-2 win over Bournemouth at Anfield as Liverpool secure a semi-final place in the Carabao Cup",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "Andoni Iraola solves Liverpool problem as written-off pair send reminder",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-revelation-solves-andoni-iraola-35066530",
+   "iso": "2026-12-17T05:01:53.000Z",
+   "s": "Morgan King with the talking points from Liverpool's League Cup quarter-final at home to Bournemouth on Wednesday night",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "Liverpool: Romano reveals Van Dijk’s ‘first choice’ option as Barcelona decide on January deal",
+   "src": "Football365 on MSN",
+   "url": "https://www.msn.com/en-za/sports/football/liverpool-romano-reveals-van-dijk-s-first-choice-option-as-barcelona-decide-on-january-deal/ar-AA2jLamj",
+   "iso": "2026-12-17T01:40:59.000Z",
+   "s": "Liverpool defender Virgil van Dijk has decided his \"first choice\" option as he looks to the future, according to Fabrizio Romano, amid Barcelona links.",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "Transfer news LIVE: Arsenal in &#163;67m bid; Man Utd have Vinicius plan; Chelsea agree deal; Liverpool latest",
+   "src": "London Evening Standard",
+   "url": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-baena-vinicius-kone-b1303142.html?page=25",
+   "iso": "2026-12-17T01:19:00.000Z",
+   "s": "Arsenal, Manchester United, Chelsea, Liverpool and Tottenham are preparing for a busy January transfer window as they look to strengthen their squads. Arsenal are reportedly favourites to sign Antonio…",
+   "tag": "RUMOUR"
+  },
+  {
+   "h": "Andoni Iraola admits Trey Nyoni is making it 'difficult' as Liverpool boss reveals best position",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-admits-trey-nyoni-35066959",
+   "iso": "2026-12-17T01:04:16.000Z",
+   "s": "Andoni Iraola was speaking to the media after Liverpool's 4-2 home win over Bournemouth in the Carabao Cup quarter-finals",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "Fabrizio Romano says Virgil van Dijk won't leave in January amid Barcelona links",
+   "src": "Lente Desportiva on MSN",
+   "url": "https://www.msn.com/en-gb/sport/football/fabrizio-romano-says-virgil-van-dijk-won-t-leave-in-january-amid-barcelona-links/ar-AA2jKeot",
+   "iso": "2026-12-16T23:45:00.000Z",
+   "s": "Fabrizio Romano has flatly dismissed a winter transfer for Virgil van Dijk, but from 1 January the Liverpool captain is free to sign a pre-contract with Barcelona or any other foreign club, six months…",
+   "tag": "TRUSTED"
   },
   {
    "h": "Andoni Iraola masterstroke pays off as Liverpool take tantalising step toward where he wants to be",
    "src": "Liverpool Echo",
    "url": "https://www.liverpoolecho.co.uk/sport/football/match-reports/andoni-iraola-masterstroke-pays-liverpool-35066632",
    "iso": "2026-12-16T22:56:37.000Z",
-   "s": "Liverpool verdict from Anfield as Andoni Iraola's men beat Bournemouth 4-2 to secure a semi-final place in the Carabao Cup"
-  },
-  {
-   "h": "Liverpool 4-2 Bournemouth | Carabao Cup highlights",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/video/13624640/liverpool-4-2-bournemouth-carabao-cup-highlights",
-   "iso": "2026-12-16T22:27:15.000Z",
-   "s": "Highlights of the Carabao Cup quarter-final between Liverpool and Bournemouth at Anfield."
-  }
- ],
- "gossip": [
-  {
-   "h": "Barcelona will enter race for veteran defender if Liverpool refuse to renew his contract",
-   "src": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/soccer/articles/barcelona-enter-race-veteran-defender-084000682.html",
-   "iso": "2026-12-17T00:40:00.000Z",
-   "s": "Virgil van Dijk has emerged as a potential opportunity for Barcelona in the last few weeks, although the Liverpool captain is not expected to leave during the January transfer window, with transfer jo...",
-   "tag": "RUMOUR"
-  },
-  {
-   "h": "Transfer news LIVE: Arsenal in &#163;67m bid; Man Utd have Vinicius plan; Chelsea agree deal; Liverpool latest",
-   "src": "London Evening Standard",
-   "url": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-baena-vinicius-kone-b1303142.html?page=25",
-   "iso": "2026-12-17T00:01:00.000Z",
-   "s": "Arsenal, Manchester United, Chelsea, Liverpool and Tottenham are preparing for a busy January transfer window as they look to strengthen their squads. Arsenal are reportedly favourites to sign Antonio…",
-   "tag": "RUMOUR"
-  },
-  {
-   "h": "Fabrizio Romano says Virgil van Dijk won't leave in January amid Barcelona links",
-   "src": "Lente Desportiva on MSN",
-   "url": "https://www.msn.com/en-sg/news/other/fabrizio-romano-says-virgil-van-dijk-wont-leave-in-january-amid-barcelona-links/ar-AA2jKjM3",
-   "iso": "2026-12-16T23:45:00.000Z",
-   "s": "Fabrizio Romano has flatly dismissed a winter transfer for Virgil van Dijk, but from 1 January the Liverpool captain is free to sign a pre-contract with Barcelona or any other foreign club, six months…",
+   "s": "Liverpool verdict from Anfield as Andoni Iraola's men beat Bournemouth 4-2 to secure a semi-final place in the Carabao Cup",
    "tag": "TRUSTED"
   },
   {
@@ -135,68 +175,28 @@
    "tag": "TRUSTED"
   },
   {
+   "h": "Liverpool player ratings as 9/10 Victor Munoz sensational in Bournemouth Carabao Cup win",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-player-ratings-bournemouth-breaking-35066511",
+   "iso": "2026-12-16T22:10:59.000Z",
+   "s": "Player ratings from Anfield as Liverpool secure a Carabao Cup semi-final place with a 4-2 win over Bournemouth",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "Why Liverpool were denied penalty as reason for controversial handball decision explained",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-bournemouth-penalty-carabao-cup-35066754",
+   "iso": "2026-12-16T21:50:00.000Z",
+   "s": "Liverpool felt aggrieved not to be awarded a spot kick against Bournemouth",
+   "tag": "TRUSTED"
+  },
+  {
    "h": "Carabao Cup: James McConnell opens scoring with his first goal for Liverpool in their match against Bournemouth",
    "src": "Sky Sports",
    "url": "https://www.skysports.com/football/video/13624603/look-at-what-it-means-youngster-mcconnell-opens-scoring-for-liverpool-with-his-first-goal",
    "iso": "2026-12-16T20:54:40.000Z",
    "s": "James McConnell opens the scoring for Liverpool in their Carabao Cup quarter-final against Bournemouth with his first goal.",
    "tag": "TRUSTED"
-  },
-  {
-   "h": "Alexis Mac Allister’s father provides big update on Liverpool midfielder’s future",
-   "src": "Read Liverpool",
-   "url": "https://readliverpoolfc.com/transfers/alexis-mac-allisters-father-provides-big-update-on-liverpool-midfielders-future/",
-   "iso": "2026-12-16T19:21:24.000Z",
-   "s": "Alexis Mac Allister's father says Liverpool have offered his son a new deal, but the two parties aren't close to reaching an agreement.",
-   "tag": "RUMOUR"
-  },
-  {
-   "h": "Liverpool transfer news: Reds interested in Monaco midfielder Lamine Camara ahead of January window",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/13624483/liverpool-transfer-news-club-interested-in-monaco-midfielder-lamine-camara-ahead-of-january-window",
-   "iso": "2026-12-16T15:57:57.000Z",
-   "s": "Liverpool considering making January move for Monaco midfielder Lamine Camara; given the finances involved, the Reds are likely to have to sell a player before pursuing the 22-year-old; the French club are believed to be open to selling if the price is right",
-   "tag": "TRUSTED"
-  },
-  {
-   "h": "Iraola Targets Alex Scott for Liverpool Midfield Overhaul",
-   "src": "cwibc.co.id",
-   "url": "https://cwibc.co.id/en/iraola-targets-alex-scott-liverpool",
-   "iso": "2026-12-16T15:03:00.000Z",
-   "s": "There is an issue between Cloudflare's cache and your origin web server. Cloudflare monitors for these errors and automatically investigates the cause. To help support the investigation, you can pull the corresponding error log from your web server and submit it our support team. Please include the Ray ID (which is at the bottom of this error page).Additional troubleshooting resources.",
-   "tag": "RUMOUR"
-  },
-  {
-   "h": "Iraola approves £100m Liverpool transfer for Premier League ‘class act’ – ‘I’m sure they will’",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-iraola-approves-scott-transfer-bournemouth",
-   "iso": "2026-12-16T11:28:37.000Z",
-   "s": "💪\"If Liverpool think they can get him, I’m sure they will.\"",
-   "tag": "RUMOUR"
-  },
-  {
-   "h": "Sky Sports latest on Lamine Camara to Liverpool suggests January move is a firm possibility",
-   "src": "Empire of the Kop on MSN",
-   "url": "https://www.msn.com/en-gb/sport/football/sky-sports-latest-on-lamine-camara-to-liverpool-suggests-january-move-is-a-firm-possibility/ar-AA2jHSbj",
-   "iso": "2026-12-16T09:20:33.000Z",
-   "s": "A report from a reliable source has indicated that Liverpool could be prepared to move for Lamine Camara in the January transfer window. The Reds had also shown an interest in the midfielder last…",
-   "tag": "RUMOUR"
-  },
-  {
-   "h": "Liverpool to ‘accelerate’ for &#163;59m first January signing but sale must happen first",
-   "src": "TEAMtalk",
-   "url": "https://www.teamtalk.com/liverpool/transfer-news-lamine-camara-monaco-reds-accelerate-deal-sale-first",
-   "iso": "2026-12-16T08:45:00.000Z",
-   "s": "Camara almost joined Chelsea for €55million (then &#163;47m) in the summer, only for Monaco to pull out of the deal late on deadline day. The transfer collapse left Camara frustrated as he was eager to…",
-   "tag": "RUMOUR"
-  },
-  {
-   "h": "Iraola approves &#163;100m Liverpool transfer for Premier League class act – I'm sure they will",
-   "src": "Football365 on MSN",
-   "url": "https://www.msn.com/en-gb/news/other/iraola-approves-100m-liverpool-transfer-for-premier-league-class-act-im-sure-they-will/ar-AA2jGxrP",
-   "iso": "2026-12-16T03:26:21.000Z",
-   "s": "Liverpool boss Andoni Iraola has selected Bournemouth midfielder Alex Scott as his preferred midfield signing, according to reports.",
-   "tag": "RUMOUR"
   }
  ],
  "inj": [

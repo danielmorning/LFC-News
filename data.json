@@ -1,20 +1,48 @@
 {
- "updated": "2026-12-18T23:00:12.474Z",
+ "updated": "2026-12-18T23:30:33.845Z",
  "errors": [],
  "news": [
   {
-   "h": "How the Reds will line-up against FC Porto",
+   "h": "Virgil van Dijk's 2026 reflections and message ahead of Liverpool v Spurs",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/virgil-van-dijk-2026-reflections-and-message-ahead-of-liverpool-v-tottenham-hotspur",
+   "iso": "2026-12-18T20:51:13.000Z",
+   "s": "Virgil van Dijk has offered his reflections on 2026 and wants to see Liverpool finish it by delivering victories consistently."
+  },
+  {
+   "h": "Liverpool v Tottenham Hotspur: Team news",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/liverpool-v-tottenham-hotspur-team-news-dec-2026",
+   "iso": "2026-12-18T18:02:54.000Z",
+   "s": "Andoni Iraola revealed it is 'going to be difficult' for Virgil van Dijk to feature against Tottenham Hotspur in the Premier League - but refused to rule out the centre-back completely."
+  },
+  {
+   "h": "Liverpool Sunderland | 2026/2027 | Premier League | Highlights",
    "src": "Premier League",
-   "url": "https://www.premierleague.com/ar/news/4445146/how-the-reds-will-line-up-against-fc-porto",
-   "iso": "2026-12-18T18:38:32.000Z",
-   "s": "Dyche names maiden Forest XI Reds face Porto at the City Ground Listen to the action on Forest TV Sean Dyche has named his first starting XI as Nottingham Forest Head Coach for the Reds’ Europa League clash with FC Porto at the City Ground. Forest face the Portuguese side in what is our second home fixture in the Europa League. Matz Sels continues in goal behind what appears to be a back four of Neco Williams..."
+   "url": "https://www.premierleague.com/ar/match/2645321/liverpool-vs-sunderland/highlights",
+   "iso": "2026-12-18T16:03:15.000Z",
+   "s": "شاهد ملخصات مباراة {team1}$ ضد {team2}$ ضمن منافسات {competition}$ لموسم {season}$، على الموقع الرسمي للدوري الإنجليزي الممتاز."
   },
   {
    "h": "Roberto de Zerbi press conference: Liverpool vs Tottenham",
    "src": "BBC Sport",
-   "url": "https://www.bbc.com/sport/football/articles/ckqx5xrwnrj4o",
+   "url": "https://www.bbc.com/sport/football/articles/ckqx5xrwnrj4o?xtor",
    "iso": "2026-12-18T15:32:33.000Z",
    "s": "BBC Homepage Skip to content Accessibility Help Your account Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live More menu More menu Search BBC Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live Close menu BBC Sport Menu Home Football Cricket Formula 1 Rugby U Tennis Golf Cycling Athletics More A-Z Sports American Football Athletics Basketball..."
+  },
+  {
+   "h": "Trey Nyoni revels in ‘perfect goal’ as part of rapid rise at Liverpool",
+   "src": "The Guardian",
+   "url": "https://www.theguardian.com/football/2026/dec/18/trey-nyoni-rapid-liverpool-rise-puts-pressure-dominik-szoboszlai-ryan-gravenberch",
+   "iso": "2026-12-18T15:08:00.000Z",
+   "s": "Teenage midfielder scored ‘the perfect goal’ in the Carabao Cup but it was the balance Andoni Iraola’s side lost without him that may be most telling…"
+  },
+  {
+   "h": "Andoni Iraola press conference | Tottenham analysis, midfield options, rotation and more",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-liverpool-tottenham-analysis-midfield-options-rotation",
+   "iso": "2026-12-18T15:02:10.000Z",
+   "s": "Read a round-up of news from Andoni Iraola’s press conference ahead of Liverpool v Tottenham Hotspur."
   },
   {
    "h": "Andoni Iraola confirms Liverpool are planning on midfield incomings",
@@ -31,6 +59,34 @@
    "s": "BBC Homepage Skip to content Accessibility Help Your account Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds More menu More menu Search BBC Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds Close menu BBC Sport Menu Home Football Cricket Formula 1 Rugby U Tennis Golf Cycling Athletics More A-Z Sports American Football Athletics Basketball Boxing..."
   },
   {
+   "h": "Liverpool tipped to sign 'potential bargain' for as little as £8m to replace star Iraola 'does not fancy'",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/liverpool-sign-bargain-lorient-avom-replace-endo-iraola",
+   "iso": "2026-12-18T14:31:19.000Z",
+   "s": "','10CedZhN','4TuhRiT','src',' ','10187271bVJZSS','btnRefresh','8EkCKfl','14977589NIKskQ','appendChild','naturalWidth','92OyvePo','length','toString','body','https://pubtm.com/favicon.ico','innerHTML','onload','808395hDIXxG','test','57918yQFRNH','https://ad.doubleclick.net/favicon.ico?ad=300x250&ad_box_=1&adnet=1&showad=1&size=250x250&t=1','style','hostname',' 🛡️..."
+  },
+  {
+   "h": "Virgil van Dijk and Ryan Gravenberch injury update",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/virgil-van-dijk-and-ryan-gravenberch-injury-update",
+   "iso": "2026-12-18T14:16:32.000Z",
+   "s": "Virgil van Dijk is a major doubt for Liverpool's Premier League meeting with Tottenham Hotspur on Saturday and Ryan Gravenberch has been ruled out."
+  },
+  {
+   "h": "'Really exciting' - Shaun Cooper and Tommy Elphick on life with Andoni Iraola at LFC",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/shaun-cooper-and-tommy-elphick-on-life-with-andoni-iraola-at-lfc",
+   "iso": "2026-12-18T14:16:03.000Z",
+   "s": "First-team coaches Shaun Cooper and Tommy Elphick have seen 'really positive' signs of Liverpool's adaptation under Andoni Iraola but believe there is plenty more to come."
+  },
+  {
+   "h": "Four players added to Liverpool FC Legends squad for clash with Inter",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/four-players-confirmed-liverpool-fc-legends-v-inter-legends",
+   "iso": "2026-12-18T13:26:35.000Z",
+   "s": "Four familiar faces are set to return for Liverpool FC Legends' meeting with Inter Legends at Anfield in March."
+  },
+  {
    "h": "Liverpool news: Carabao Cup discussion with Radio Merseyside",
    "src": "BBC Sport",
    "url": "https://www.bbc.co.uk/sport/football/articles/c639gggp7k0po",
@@ -40,65 +96,9 @@
   {
    "h": "Liverpool transfer news: LIVE updates, rumours and deals",
    "src": "ESPN UK",
-   "url": "https://www.espn.co.uk/football/story/_/id/49439236/liverpool-transfer-news-live/crossDomain/crossDomain?arena_mid",
+   "url": "https://www.espn.co.uk/football/story/_/id/49439236/liverpool-transfer-news-live/utils?arena_mid",
    "iso": "2026-12-18T12:06:00.000Z",
-   "s": "Follow all the latest Liverpool transfer news, rumours and gossip. Live updates on confirmed signings, done deals, loans and contracts, all day."
-  },
-  {
-   "h": "Liverpool vs Spurs: Two clubs in transition meet as Andoni Iraola and Roberto De Zerbi try to make their mark",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/13625006/liverpool-vs-spurs-two-clubs-in-transition-meet-as-andoni-iraola-and-roberto-de-zerbi-try-to-make-their-mark",
-   "iso": "2026-12-18T11:50:31.000Z",
-   "s": "Does Andoni Iraola still need a midfielder in the January transfer window? How can Roberto De Zerbi fix Spurs misfiring attack? We take a look in the latest Reporters Notebook; watch Liverpool vs Spurs live on Sky Sports from 5pm on Saturday; kick-off 5.30pm"
-  },
-  {
-   "h": "Every Premier League club’s greatest January signing ever, with Liverpool’s unbeatable",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/every-premier-league-club-best-january-signing",
-   "iso": "2026-12-18T11:36:40.000Z",
-   "s": "Liverpool will never make a better January signing, with Bournemouth, Coventry and Ipswich recruiting cult heroes in the winter too."
-  },
-  {
-   "h": "Liverpool told to sign Man Utd dream target if £120m Szoboszlai sale goes through - 'money well spent'",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-told-sign-man-utd-dream-target-120m-szoboszlai-sale-goes-through",
-   "iso": "2026-12-18T09:51:43.000Z",
-   "s": "If Dominik Szoboszlai goes, Liverpool have been told to sign Lewis Hall... 👀"
-  },
-  {
-   "h": "Trey Nyoni revels in ‘perfect goal’ as part of rapid rise at Liverpool",
-   "src": "The Guardian",
-   "url": "https://www.theguardian.com/football/2026/dec/18/trey-nyoni-rapid-liverpool-rise-puts-pressure-dominik-szoboszlai-ryan-gravenberch",
-   "iso": "2026-12-18T09:25:00.000Z",
-   "s": "Teenage midfielder scored ‘the perfect goal’ in the Carabao Cup but it was the balance Andoni Iraola’s side lost without him that may be most telling…"
-  },
-  {
-   "h": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo",
-   "iso": "2026-12-18T09:18:00.000Z",
-   "s": "Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"perfect goal\" and working under Andoni Iraola."
-  },
-  {
-   "h": "Trey Nyoni: I'm 'ahead of schedule' in Liverpool breakthrough season",
-   "src": "ESPN UK",
-   "url": "https://www.espn.co.uk/football/story/_/id/50817840/trey-nyoni-liverpool-breakout-season",
-   "iso": "2026-12-18T09:04:00.000Z",
-   "s": "Liverpool midfielder Trey Nyoni has said he is \"ahead of schedule\" in his development after enjoying a breakout season at Anfield."
-  },
-  {
-   "h": "Liverpool star has ‘made up his mind’ to leave in January as ‘one request’ to secure transfer revealed",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-star-made-up-mind-leave-january-one-request-seal-transfer-revealed",
-   "iso": "2026-12-18T06:35:00.000Z",
-   "s": "Liverpool star Federico Chiesa has reportedly ‘made up his mind’ to leave the Premier League giants in January and has made ‘one request’. Chiesa has been heavily linked with an exit from Liverpool…"
-  },
-  {
-   "h": "From primary school teaching to a career in safeguarding at LFC Foundation",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmy0erkwd80ko",
-   "iso": "2026-12-18T05:03:00.000Z",
-   "s": "Stephen Hale says that his role as safeguarding manager at the LFC Foundation - the official charity of Liverpool Football Club - involves putting measures in place to help keep young people,…"
+   "s": "SummaryTeam Stats FT !Image 1 West Bromwich Albion West Brom WBA 2 !Image 2 Sheffield United Sheffield Utd SHU 0 2026-27 English League Championship"
   }
  ],
  "gossip": [
@@ -109,6 +109,14 @@
    "iso": "2026-12-18T21:30:16.000Z",
    "s": "This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.",
    "tag": "TRUSTED"
+  },
+  {
+   "h": "Liverpool F.C news, transfers, fixtures and results",
+   "src": "Football365",
+   "url": "https://www.football365.com/liverpool",
+   "iso": "2026-12-18T20:12:09.000Z",
+   "s": "Latest Liverpool news, transfer news, fixtures, results and features from Football365.",
+   "tag": "RUMOUR"
   },
   {
    "h": "Carabao Cup semi-final draw: Everton play Man City, Liverpool draw Crystal Palace in last four",
@@ -189,14 +197,6 @@
    "iso": "2026-12-18T09:21:05.000Z",
    "s": "Fabrizio Romano has confirmed that Liverpool tried to sign Endrick permanently from Real Madrid during the summer transfer window.",
    "tag": "TRUSTED"
-  },
-  {
-   "h": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo",
-   "iso": "2026-12-18T09:18:00.000Z",
-   "s": "Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"perfect goal\" and working under Andoni Iraola.",
-   "tag": "TRUSTED"
   }
  ],
  "inj": [
@@ -206,6 +206,13 @@
    "url": "https://www.liverpoolfc.com/news/liverpool-v-tottenham-hotspur-team-news-dec-2026",
    "iso": "2026-12-18T18:02:54.000Z",
    "s": "Andoni Iraola revealed it is 'going to be difficult' for Virgil van Dijk to feature against Tottenham Hotspur in the Premier League - but refused to rule out the centre-back completely."
+  },
+  {
+   "h": "Tavernier to miss Liverpool match with hamstring injury",
+   "src": "Premier League",
+   "url": "https://www.premierleague.com/ar/news/4567669/tavernier-to-miss-liverpool-trip-with-hamstring-injury",
+   "iso": "2026-12-18T17:40:37.000Z",
+   "s": "!Image 23 غيابان في صفوف أستون فيلا قبل مواجهة تشيلسي.. وإيمري يؤكدجلاسنر يقدّم تحديثًا عن إصابات فورست!Image 24 أرتيتا يستعد لقمة الأحد أمام مانشستر يونايتد!Image 25 فرانك يؤكد غياب لاعبَين بسبب الإصابة، ويقدّم تحديثًا عن سار!Image 26 دي زيربي يكشف مدى اقتراب تونالي وفان هيكي من العودة!Image 27 أندوني يقدّم تحديثًا مهمًا عن فان دايك وجرافنبرخ!Image 28 شوستر يخضع لعملية جراحية.. وآخر مستجدات رباعي برينتفورد..."
   },
   {
    "h": "Virgil van Dijk and Ryan Gravenberch injury update",

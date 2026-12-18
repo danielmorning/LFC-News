@@ -7,10 +7,24 @@ const OUT = new URL("../data.json", import.meta.url);
 const UA = "Mozilla/5.0 (compatible; LFCInbox/1.0)";
 
 const HOSTS = {
-  "liverpoolfc.com": "Liverpool FC", "liverpoolecho.co.uk": "Liverpool Echo",
-  "skysports.com": "Sky Sports", "theathletic.com": "The Athletic", "nytimes.com": "The Athletic",
+  "liverpoolfc.com": "Liverpool FC", "bbc.co.uk": "BBC Sport", "bbc.com": "BBC Sport", "skysports.com": "Sky Sports",
+  "theathletic.com": "The Athletic", "nytimes.com": "The Athletic", "theguardian.com": "The Guardian",
+  "premierleague.com": "Premier League", "espn.co.uk": "ESPN UK", "football365.com": "Football365",
 };
-const TRUSTED_SOURCE = /liverpool fc|liverpool echo|sky sports|the athletic|ornstein|romano/i;
+const ALLOWED_NAME = /^(liverpool fc|bbc( sport)?|sky sports|the athletic|the guardian|guardian|premier league|espn( uk)?|football365)$/i;
+const BLOCKED = /sportpesa|betting|betway|bet365|oddschecker|casino|kenya|nairobi|pulse\.|\.ke\b/i;
+// Strictly "trusted" for transfer alerts (Football365 is allowed in the feed but is gossip-heavy, so it is not).
+const TRUSTED_SOURCE = /^(liverpool fc|bbc sport|sky sports|the athletic|the guardian|premier league|espn uk)$/i;
+const NAMED = /romano|ornstein/i;
+const hostOf = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return ""; } };
+// Is this story from a publisher on the list? (Romano/Ornstein stories pass only on the gossip tab, and never from blocked sites.)
+export function isAllowed(it, { named = false } = {}) {
+  if (BLOCKED.test(hostOf(it.url) + " " + (it.src || ""))) return false;
+  const h = hostOf(it.url);
+  if (Object.keys(HOSTS).some((k) => h === k || h.endsWith("." + k))) return true;
+  if (/google\.|bing\./.test(h) && ALLOWED_NAME.test((it.src || "").trim())) return true; // link could not be resolved; judge by name
+  return named && NAMED.test(it.h + " " + (it.s || ""));
+}
 const INJURY_WORDS = /injur|fitness|ruled out|team news|suspen|back in training|return(s|ed)? to training|doubt|sidelin|knock|illness|setback|comeback|race against time/i;
 // Anything about the women's team or the WSL is excluded.
 const WOMEN = /\bwomen'?s?\b|\bwsl\b|\blfc women\b|women'?s super league|\/women\b|\/lfc-women/i;
@@ -86,7 +100,7 @@ const google = async (q, days) =>
 const bing = async (q) =>
   parseBing(await (await get(`https://www.bing.com/news/search?q=${encodeURIComponent(q)}&format=RSS&mkt=en-GB`)).text());
 
-async function collect(queries, { days, limit, filter }) {
+async function collect(queries, { days, limit, filter, allow }) {
   const settled = await Promise.allSettled(queries.flatMap((q) => [bing(q), google(q, days)]));
   const ok = settled.filter((s) => s.status === "fulfilled");
   if (!ok.length) throw new Error("all feeds failed");
@@ -98,10 +112,13 @@ async function collect(queries, { days, limit, filter }) {
     const old = byKey.get(key);
     if (!old || (!old.s && it.s)) byKey.set(key, old ? { ...old, ...it } : it); // keep the copy with a preview
   }
-  const cand = [...byKey.values()].sort((a, b) => b.iso.localeCompare(a.iso)).slice(0, limit * 2);
+  const cand = [...byKey.values()].sort((a, b) => b.iso.localeCompare(a.iso)).slice(0, limit * 3);
   if (!cand.length) throw new Error("no items");
   await resolveAll(cand);
-  return (await addPreviews(cand)).slice(0, limit);
+  const kept = allow ? cand.filter(allow) : cand;
+  console.log(`sources kept: ${kept.length}/${cand.length}`);
+  if (!kept.length) throw new Error("no items from allowed sources");
+  return (await addPreviews(kept)).slice(0, limit);
 }
 
 // ---- Google News links are redirects; turn them back into the publisher's real article URL.
@@ -211,23 +228,24 @@ export const isLFC = (i) => {
   return /\bliverpool\b|\breds\b/i.test(i.h) && BALL_H.test(i.h); // bare city name: the headline itself must be football
 };
 const LFC = { test: (t) => CLUB.test(t) && BALL.test(t) };
+const SITES = ["liverpoolfc.com", "bbc.co.uk/sport", "skysports.com", "theathletic.com", "theguardian.com", "premierleague.com", "espn.co.uk", "football365.com"];
 const SECTIONS = {
   news: () =>
     collect(
-      ["Liverpool FC site:liverpoolfc.com", "Liverpool FC site:liverpoolecho.co.uk", "Liverpool FC site:skysports.com", "Liverpool FC site:theathletic.com", "Liverpool FC news Liverpool Echo", "Liverpool FC Sky Sports", "Liverpool FC Anfield Slot press conference", "Liverpool Premier League match preview"],
-      { days: 3, limit: 14, filter: isLFC }
+      [...SITES.map((d) => `Liverpool FC site:${d}`), "Liverpool FC news BBC Sport", "Liverpool FC Sky Sports"],
+      { days: 3, limit: 14, filter: isLFC, allow: (i) => isAllowed(i) }
     ),
   gossip: async () => {
     const items = await collect(
-      ["Liverpool transfer Fabrizio Romano", "Liverpool transfer David Ornstein", "Liverpool transfer news site:skysports.com", "Liverpool transfer site:liverpoolecho.co.uk", "Liverpool transfer site:theathletic.com"],
-      { days: 7, limit: 12, filter: isLFC }
+      ["Liverpool transfer Fabrizio Romano", "Liverpool transfer David Ornstein", ...["skysports.com", "theathletic.com", "bbc.co.uk/sport", "theguardian.com", "football365.com", "espn.co.uk"].map((d) => `Liverpool transfer site:${d}`)],
+      { days: 7, limit: 12, filter: isLFC, allow: (i) => isAllowed(i, { named: true }) }
     );
-    return items.map((i) => ({ ...i, tag: TRUSTED_SOURCE.test(i.src) || /romano|ornstein/i.test(i.h) ? "TRUSTED" : "RUMOUR" }));
+    return items.map((i) => ({ ...i, tag: TRUSTED_SOURCE.test(i.src) || NAMED.test(i.h) ? "TRUSTED" : "RUMOUR" }));
   },
   inj: () =>
     collect(
-      ["Liverpool injury update team news", "Liverpool injury site:liverpoolfc.com", "Liverpool injury site:liverpoolecho.co.uk"],
-      { days: 4, limit: 10, filter: (i) => INJURY_WORDS.test(i.h + " " + (i.s || "")) && isLFC(i) }
+      ["Liverpool injury update team news", ...["liverpoolfc.com", "skysports.com", "bbc.co.uk/sport", "premierleague.com", "football365.com"].map((d) => `Liverpool injury site:${d}`)],
+      { days: 4, limit: 10, filter: (i) => INJURY_WORDS.test(i.h + " " + (i.s || "")) && isLFC(i), allow: (i) => isAllowed(i) }
     ),
   pl: () => espnTable("eng.1", 20),
   cl: () => espnTable("uefa.champions", 8),

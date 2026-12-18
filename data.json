@@ -1,7 +1,14 @@
 {
- "updated": "2026-12-18T16:30:40.003Z",
+ "updated": "2026-12-18T17:12:01.256Z",
  "errors": [],
  "news": [
+  {
+   "h": "Nyoni’s rapid Liverpool rise puts pressure on Szoboszlai and Gravenberch",
+   "src": "The Guardian",
+   "url": "https://www.theguardian.com/football/2026/dec/18/trey-nyoni-rapid-liverpool-rise-puts-pressure-dominik-szoboszlai-ryan-gravenberch",
+   "iso": "2026-12-18T17:04:00.000Z",
+   "s": "!Image 3: Trey Nyoni wheels away after waltzing through Bournemouth’s defence for Liverpool’s fourth goal on Wednesday"
+  },
   {
    "h": "Roberto de Zerbi press conference: Liverpool vs Tottenham",
    "src": "BBC Sport",
@@ -52,6 +59,13 @@
    "s": "It is \"mission accomplished\" for Andoni Iraola's Liverpool, who saw off Bournemouth to reach the semi-finals of the Carabao Cup on Wednesday."
   },
   {
+   "h": "Liverpool transfer news: LIVE updates, rumours and deals",
+   "src": "ESPN UK",
+   "url": "https://www.espn.co.uk/football/story/_/id/49439236/liverpool-transfer-news-live/crossDomain/crossDomain?arena_mid",
+   "iso": "2026-12-18T12:06:00.000Z",
+   "s": "SummaryTeam Stats FT !Image 1 Paris Saint-Germain PSG PSG 1 !Image 2 Juventus Juventus JUV 0 2026-27 UEFA Women's Champions League"
+  },
+  {
    "h": "Man Utd enter race for £33.5m striker sensation wanted by Liverpool",
    "src": "Football365",
    "url": "https://www.football365.com/news/man-utd-transfer-news-gustavo-varela-striker-sensation-liverpool-target",
@@ -85,20 +99,6 @@
    "url": "https://www.football365.com/news/liverpool-sign-bargain-lorient-avom-replace-endo-iraola",
    "iso": "2026-12-18T06:30:00.000Z",
    "s": "And now journalist David Lynch has suggsted that Liverpool could look to sign Avom, who has been linked to the Reds in the French press, in a cut-price deal from Lorient in January. It is understood…"
-  },
-  {
-   "h": "From primary school teaching to a career in safeguarding at LFC Foundation",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmy0erkwd80ko",
-   "iso": "2026-12-18T05:03:00.000Z",
-   "s": "Stephen Hale says that his role as safeguarding manager at the LFC Foundation - the official charity of Liverpool Football Club - involves putting measures in place to help keep young people,…"
-  },
-  {
-   "h": "Premier League predictions & Jones Knows' best bets: Liverpool vs Tottenham, Arsenal vs Manchester United and more!",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/13624095/premier-league-predictions-and-jones-knows-best-bets-liverpool-vs-tottenham-arsenal-vs-manchester-united-and-more",
-   "iso": "2026-12-18T04:12:00.000Z",
-   "s": "Watch Liverpool vs Tottenham, Brighton vs Ipswich, Nottingham Forest vs Everton, Sunderland vs Crystal Palace, Arsenal vs Manchester United and Chelsea vs Aston Villa live on Sky Sports and follow EVERY game on Sky Sports digital platforms; Play Super 6 to win £250,000!"
   }
  ],
  "gossip": [
@@ -127,14 +127,6 @@
    "tag": "TRUSTED"
   },
   {
-   "h": "Carabao Cup semi-final draw: Everton play Man City, Liverpool draw Crystal Palace in last four",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/13624995/carabao-cup-semi-final-draw-everton-play-man-city-liverpool-draw-crystal-palace-in-last-four",
-   "iso": "2026-12-18T08:23:03.000Z",
-   "s": "Everton vs Manchester City and Liverpool vs Crystal Palace in Carabao Cup semi-finals; ties are played over two legs and will be held on January 11 and February 1; all the Carabao Cup semi-final matches will be shown live on Sky Sports",
-   "tag": "TRUSTED"
-  },
-  {
    "h": "Liverpool star has ‘made up his mind’ to leave in January as ‘one request’ to secure transfer revealed",
    "src": "Football365",
    "url": "https://www.football365.com/news/liverpool-star-made-up-mind-leave-january-one-request-seal-transfer-revealed",
@@ -151,6 +143,14 @@
    "tag": "TRUSTED"
   },
   {
+   "h": "Every Premier League club’s greatest January signing ever, with Liverpool’s unbeatable",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/every-premier-league-club-best-january-signing",
+   "iso": "2026-12-18T05:31:01.000Z",
+   "s": "Liverpool will never make a better January signing, with Bournemouth, Coventry and Ipswich recruiting cult heroes in the winter too.",
+   "tag": "RUMOUR"
+  },
+  {
    "h": "Liverpool vs Spurs: Two clubs in transition meet as Andoni Iraola and Roberto De Zerbi try to make their mark",
    "src": "Sky Sports",
    "url": "https://www.skysports.com/football/news/13625006/liverpool-vs-spurs-two-clubs-in-transition-meet-as-andoni-iraola-and-roberto-de-zerbi-try-to-make-their-mark",
@@ -159,11 +159,11 @@
    "tag": "TRUSTED"
   },
   {
-   "h": "Every Premier League club’s greatest January signing ever, with Liverpool’s unbeatable",
+   "h": "Trey Nyoni: Redknapp draws parallel with Chelsea hero as Iraola confirms Liverpool teen's 'best position'",
    "src": "Football365",
-   "url": "https://www.football365.com/news/every-premier-league-club-best-january-signing",
-   "iso": "2026-12-18T02:30:21.000Z",
-   "s": "Liverpool will never make a better January signing, with Bournemouth, Coventry and Ipswich recruiting cult heroes in the winter too.",
+   "url": "https://www.football365.com/news/trey-nyoni-redknapp-parallel-chelsea-hero-iraola-liverpool-best-position",
+   "iso": "2026-12-18T03:49:03.000Z",
+   "s": "Jamie Redknapp drooled over Trey Nyoni&#039;s performance for Liverpool against Bournemouth on Wednesday night and drew a parallel with a Chelsea legend.",
    "tag": "RUMOUR"
   },
   {
@@ -175,27 +175,27 @@
    "tag": "RUMOUR"
   },
   {
-   "h": "Liverpool F.C news, transfers, fixtures and results",
-   "src": "Football365",
-   "url": "https://www.football365.com/liverpool",
-   "iso": "2026-12-18T00:56:45.000Z",
-   "s": "Latest Liverpool news, transfer news, fixtures, results and features from Football365.",
-   "tag": "RUMOUR"
-  },
-  {
-   "h": "Trey Nyoni: Redknapp draws parallel with Chelsea hero as Iraola confirms Liverpool teen's 'best position'",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/trey-nyoni-redknapp-parallel-chelsea-hero-iraola-liverpool-best-position",
-   "iso": "2026-12-18T00:45:27.000Z",
-   "s": "Jamie Redknapp drooled over Trey Nyoni&#039;s performance for Liverpool against Bournemouth on Wednesday night and drew a parallel with a Chelsea legend.",
-   "tag": "RUMOUR"
-  },
-  {
    "h": "Were Liverpool too quick moving Andy Robertson on with Milos Kerkez still struggling to convince at Anfield?",
    "src": "Sky Sports",
    "url": "https://www.skysports.com/football/news/13624521/were-liverpool-too-quick-moving-andy-robertson-on-with-milos-kerkez-still-struggling-to-convince-at-anfield",
    "iso": "2026-12-17T23:40:00.000Z",
    "s": "Andy Robertson is back at Anfield for just the second time since leaving Liverpool last summer when Tottenham Hotspur visit the Reds on SNF; watch Liverpool vs Spurs on Sky Sports Premier League & Main Event from 5pm on Saturday; kick-off 5.30pm",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "Man Utd relegation ensured by Liverpool, Man City and Real Madrid in 15 January transfer hijacks",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/feature-man-utd-relegation-ensured-15-january-transfer-hijacks",
+   "iso": "2026-12-17T22:55:00.000Z",
+   "s": "Man Utd simply must not be allowed to sign any new players in January and we&#039;ve come up with hijackers for their 15 transfer targets to ensure their relegation.",
+   "tag": "RUMOUR"
+  },
+  {
+   "h": "Carabao Cup semifinal draw: Liverpool to face Palace, holders Man City get Everton",
+   "src": "ESPN UK",
+   "url": "https://www.espn.co.uk/football/story/_/id/50812205/carabao-cup-semifinal-draw-2026-2027-liverpool-man-city-everton",
+   "iso": "2026-12-17T22:32:00.000Z",
+   "s": "SummaryTeam Stats FT !Image 1 Paris Saint-Germain PSG PSG 1 !Image 2 Juventus Juventus JUV 0 2026-27 UEFA Women's Champions League",
    "tag": "TRUSTED"
   }
  ],
@@ -215,11 +215,11 @@
    "s": "BBC Homepage Skip to content Accessibility Help Your account Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds More menu More menu Search BBC Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds Close menu BBC Sport Menu Home Football Cricket Formula 1 Rugby U Tennis Golf Cycling Athletics More A-Z Sports American Football Athletics Basketball Boxing..."
   },
   {
-   "h": "Injury news: Jeremie Frimpong and Florian Wirtz latest ahead of Liverpool v West Ham",
+   "h": "LFC injury updates: Alisson Becker, Jeremie Frimpong and Alexander Isak",
    "src": "Premier League",
-   "url": "https://www.premierleague.com/ar/news/4602012/injury-news-jeremie-frimpong-and-florian-wirtz-latest-ahead-of-liverpool-v-west-ham",
-   "iso": "2026-12-18T04:37:32.000Z",
-   "s": "Jeremie Frimpong is fit for Liverpool’s meeting with West Ham United but Florian Wirtz has been ruled out of Saturday’s game at Anfield."
+   "url": "https://www.premierleague.com/ar/news/4455599/lfc-injury-updates-alisson-becker-jeremie-frimpong-and-alexander-isak",
+   "iso": "2026-12-18T04:29:38.000Z",
+   "s": "Arne Slot confirmed Alisson Becker, Jeremie Frimpong and Alexander Isak remain unavailable for Liverpool's clash with Real Madrid."
   },
   {
    "h": "Man Utd enter race for &#163;33.5m striker sensation wanted by Liverpool",

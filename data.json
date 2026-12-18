@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-18T09:40:56.694Z",
+ "updated": "2026-12-18T10:37:57.713Z",
  "errors": [],
  "news": [
+  {
+   "h": "'Really exciting' - Shaun Cooper and Tommy Elphick on life with Andoni Iraola at LFC",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/shaun-cooper-and-tommy-elphick-on-life-with-andoni-iraola-at-lfc",
+   "iso": "2026-12-18T10:33:19.000Z",
+   "s": "First-team coaches Shaun Cooper and Tommy Elphick have seen 'really positive' signs of Liverpool's adaptation under Andoni Iraola but believe there is plenty more to come."
+  },
+  {
+   "h": "Four players added to Liverpool FC Legends squad for clash with Inter",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/four-players-confirmed-liverpool-fc-legends-v-inter-legends",
+   "iso": "2026-12-18T10:01:08.000Z",
+   "s": "Four familiar faces are set to return for Liverpool FC Legends' meeting with Inter Legends at Anfield on March 27, 2027."
+  },
   {
    "h": "Video: Liverpool's 10 best Premier League wins over Tottenham Hotspur at Anfield",
    "src": "Liverpool FC",
@@ -22,6 +36,13 @@
    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-new-liverpool-luxury-35068149",
    "iso": "2026-12-18T07:16:00.000Z",
    "s": "A look at how Liverpool could line-up when they host Tottenham Hotspur in the Premier League this weekend"
+  },
+  {
+   "h": "Premier League predictions & Jones Knows' best bets: Liverpool vs Tottenham, Arsenal vs Manchester United and more!",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/news/13624095/premier-league-predictions-and-jones-knows-best-bets-liverpool-vs-tottenham-arsenal-vs-manchester-united-and-more",
+   "iso": "2026-12-18T01:37:00.000Z",
+   "s": "Watch Liverpool vs Tottenham, Brighton vs Ipswich, Nottingham Forest vs Everton, Sunderland vs Crystal Palace, Arsenal vs Manchester United and Chelsea vs Aston Villa live on Sky Sports and follow EVERY game on Sky Sports digital platforms; Play Super 6 to win £250,000!"
   },
   {
    "h": "Wirtz, Kerkez & Frimpong Call Unsuspecting Fans!",
@@ -52,13 +73,6 @@
    "s": "Liverpool host Tottenham Hotspur at Anfield in the Premier League on Saturday night"
   },
   {
-   "h": "Premier League predictions & Jones Knows' best bets: Liverpool vs Tottenham, Arsenal vs Manchester United and more!",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/13624095/premier-league-predictions-and-jones-knows-best-bets-liverpool-vs-tottenham-arsenal-vs-manchester-united-and-more",
-   "iso": "2026-12-17T22:31:00.000Z",
-   "s": "Watch Liverpool vs Tottenham, Brighton vs Ipswich, Nottingham Forest vs Everton, Sunderland vs Crystal Palace, Arsenal vs Manchester United and Chelsea vs Aston Villa live on Sky Sports and follow EVERY game on Sky Sports digital platforms; Play Super 6 to win £250,000!"
-  },
-  {
    "h": "Liverpool to play Crystal Palace in Carabao Cup semi-finals",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/liverpool-to-play-crystal-palace-in-carabao-cup-semi-finals",
@@ -85,20 +99,6 @@
    "url": "https://www.liverpoolfc.com/news/watch-andoni-iraola-pre-tottenham-press-conference",
    "iso": "2026-12-17T21:56:34.000Z",
    "s": "Watch Andoni Iraola’s pre-Tottenham Hotspur press conference live from 1.30pm GMT on Friday."
-  },
-  {
-   "h": "Liverpool News: Exciting midfielder update",
-   "src": "Live4Liverpool.com",
-   "url": "https://live4liverpool.com/liverpool-will-consider-making-a-move-for-lamine-camara/",
-   "iso": "2026-12-17T20:02:07.000Z",
-   "s": "Lamine Camara has long been mentioned as a transfer target for Liverpool, and now an exciting new update has emerged from Sky Sports’ Lyall Thomas."
-  },
-  {
-   "h": "Liverpool set for second cash boost after FIFA payment as £47m transfer 'annoys' Man Utd",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/transfer-news/liverpool-january-transfer-window-united-35072098",
-   "iso": "2026-12-17T19:01:00.000Z",
-   "s": "Liverpool are looking to bank some more cash after reaching the Carabao Cup semi-finals on Wednesday night thanks to a convincing win over Bournemouth…"
   }
  ],
  "gossip": [
@@ -125,6 +125,14 @@
    "iso": "2026-12-18T07:00:00.000Z",
    "s": "Liverpool host Tottenham Hotspur at Anfield in the Premier League on Saturday night",
    "tag": "TRUSTED"
+  },
+  {
+   "h": "Transfer news LIVE: Arsenal agree Nusa deal, Chelsea rival bid; Man Utd &#163;45m talks; Liverpool latest",
+   "src": "London Evening Standard",
+   "url": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-nusa-alvarez-froholdt-b1303142.html?page=29",
+   "iso": "2026-12-18T02:00:00.000Z",
+   "s": "Arsenal, Manchester United, Chelsea, Liverpool and Tottenham are preparing for a busy January transfer window as they look to strengthen their squads. Arsenal are have reportedly…",
+   "tag": "RUMOUR"
   },
   {
    "h": "Chelsea transfer news: Liverpool join race for £100m star",
@@ -189,14 +197,6 @@
    "iso": "2026-12-17T13:14:59.000Z",
    "s": "Andy Robertson is back at Anfield for just the second time since leaving Liverpool last summer when Tottenham Hotspur visit the Reds on SNF; watch Liverpool vs Spurs on Sky Sports Premier League & Main Event from 5pm on Saturday; kick-off 5.30pm",
    "tag": "TRUSTED"
-  },
-  {
-   "h": "Virgil van Dijk says 'Liverpool is a second home' as he gives back to the city",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/news/liverpool-news/virgil-van-dijk-says-liverpool-35067969",
-   "iso": "2026-12-17T12:07:00.000Z",
-   "s": "The Liverpool captain has been spreading Christmas cheer in the city as he continues to recover from injury",
-   "tag": "TRUSTED"
   }
  ],
  "inj": [
@@ -204,7 +204,7 @@
    "h": "Hugo Ekitike injury return date emerges as Liverpool star closes in on matchday squad",
    "src": "Liverpool.com",
    "url": "https://www.liverpool.com/liverpool-fc-news/features/hugo-ekitike-injury-return-date-35072385",
-   "iso": "2026-12-18T06:44:22.000Z",
+   "iso": "2026-12-18T06:44:59.000Z",
    "s": "Liverpool will be hoping that Hugo Ekitike can make a return to action in the near future, with a match highlighted as a target return date for the striker"
   },
   {
@@ -239,7 +239,7 @@
    "h": "Tottenham XI vs Liverpool: Confirmed team news and predicted lineup",
    "src": "London Evening Standard",
    "url": "https://www.standard.co.uk/sport/football/tottenham-xi-vs-liverpool-fc-confirmed-team-news-predicted-lineup-injury-latest-2026-premier-league-b1309355.html",
-   "iso": "2026-12-17T11:27:25.000Z",
+   "iso": "2026-12-17T11:07:43.000Z",
    "s": "The Standard's journalism is supported by our readers. If you click links to other sites on this page, we will earn commission."
   },
   {

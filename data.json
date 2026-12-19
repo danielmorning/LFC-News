@@ -1,7 +1,14 @@
 {
- "updated": "2026-12-19T21:57:08.738Z",
+ "updated": "2026-12-19T22:27:11.998Z",
  "errors": [],
  "news": [
+  {
+   "h": "Team news: Confirmed Liverpool line-up v Tottenham Hotspur",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-tottenham-hotspur",
+   "iso": "2026-12-19T22:13:52.000Z",
+   "s": "Liverpool make seven changes for tonight’s visit of Tottenham Hotspur to Anfield."
+  },
   {
    "h": "Emirates FA Cup Round 3 - Nottingham Forest v Liverpool",
    "src": "Liverpool FC",
@@ -22,13 +29,6 @@
    "url": "https://www.liverpoolfc.com/news/revealed-liverpools-carlsberg-player-of-the-match-against-tottenham-hotspur",
    "iso": "2026-12-19T20:41:34.000Z",
    "s": "Cody Gakpo earned his second Carlsberg Player of the Match award in the 2026-27 season on Saturday."
-  },
-  {
-   "h": "James Maddison claims Spurs denied clear penalty at Anfield | Jamie Redknapp: It's a penalty",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/video/13625936/james-maddison-claims-spurs-denied-clear-penalty-at-anfield-jamie-redknapp-its-a-penalty",
-   "iso": "2026-12-19T20:37:17.000Z",
-   "s": "James Maddison claimed that Tottenham Hotspur were denied a clear penalty for a foul on Destiny Udogie by Liverpools Bradley Barcola. in Spurs 2-1 defeat at Anfield in the Premier League."
   },
   {
    "h": "Premier League highlights: Liverpool 2-1 Tottenham",
@@ -66,11 +66,11 @@
    "s": "Cody Gakpo scored twice to help Liverpool to a 2-1 victory over Tottenham Hotspur in the Premier League on Saturday evening."
   },
   {
-   "h": "Team news: Confirmed Liverpool line-up v Tottenham Hotspur",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-tottenham-hotspur",
-   "iso": "2026-12-19T16:15:31.000Z",
-   "s": "Liverpool make seven changes for tonight’s visit of Tottenham Hotspur to Anfield."
+   "h": "Liverpool 2-1 Tottenham: How the players rated in the Premier League at Anfield",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/crkgvg1k3qdyo",
+   "iso": "2026-12-19T19:24:58.000Z",
+   "s": "How Liverpool and Tottenham's players rated in their Premier League match at Anfield."
   },
   {
    "h": "U18s match report: Liverpool 4-0 Newcastle United",
@@ -87,29 +87,21 @@
    "s": "Giovanni Leoni played the full match as Liverpool U21s were beaten 1-0 by Aston Villa in Premier League 2."
   },
   {
-   "h": "Iraola heaps praise on Gakpo after he comes back to haunt Spurs again",
-   "src": "ESPN UK",
-   "url": "https://www.espn.co.uk/football/story/_/id/50830177/cody-gakpo-liverpool-andoni-iraola-spurs",
-   "iso": "2026-12-19T13:14:00.000Z",
-   "s": "Andoni Iraola praised Cody Gakpo after the Liverpool forward proved the scourge of Tottenham once again. The 27-year-old's future looked like it could lie away from Anfield as Manchester City and…"
+   "h": "16 Conclusions from Liverpool 2-1 Spurs: Gakpo embarrasses &#163;190m strikers (and &#163;160m right-backs)",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/16-conclusions-liverpool-spurs-gakpo-solanke-isak",
+   "iso": "2026-12-19T14:17:00.000Z",
+   "s": "The difference-maker between Liverpool and Spurs was inevitable - and somehow neither of the &#163;190m worth of struggling strikers who started."
   },
   {
-   "h": "Roberto De Zerbi demands answers over Spurs penalty decision: 'We will wait for the excuse'",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/13625933/roberto-de-zerbi-demands-answers-over-spurs-penalty-decision-we-will-wait-for-the-excuse",
-   "iso": "2026-12-19T12:54:00.000Z",
-   "s": "Cody Gakpo scored twice to secure Liverpool a 2-1 victory over Tottenham; Bradley Barcola appeared to clip Destiny Udogie inside the penalty area as the Spurs defender raced onto a pass but it was waved away leaving Roberto De Zerbi frustrated"
+   "h": "Cody Gakpo shows he is vital for Liverpool as they beat Spurs",
+   "src": "ESPN UK",
+   "url": "https://www.espn.co.uk/football/story/_/id/50828949/liverpool-tottenham-premier-league-cody-gakpo",
+   "iso": "2026-12-19T14:07:00.000Z",
+   "s": "Plenty of teams wanted Cody Gakpo last summer but he remained in Liverpool and showed Saturday just why he's so vital for Andoni Iraola as they defeated a resurgent Spurs."
   }
  ],
  "gossip": [
-  {
-   "h": "Unhappy De Zerbi says Spurs denied ‘clear penalty’ in defeat at Liverpool",
-   "src": "The Guardian",
-   "url": "https://www.theguardian.com/football/2026/dec/19/unhappy-de-zerbi-says-spurs-denied-clear-penalty-in-defeat-at-liverpool",
-   "iso": "2026-12-19T21:49:00.000Z",
-   "s": "Roberto De Zerbi spoke to Chris Kavanagh (third from left) about the non-award of a penalty to Spurs at 1-1. Photograph: Paul Ellis/AFP/Getty Images",
-   "tag": "TRUSTED"
-  },
   {
    "h": "Liverpool 2-1 Tottenham: Cody Gakpo scores twice to haunt Spurs as Reds go third in Premier League",
    "src": "Sky Sports",
@@ -175,6 +167,14 @@
    "tag": "TRUSTED"
   },
   {
+   "h": "Unhappy De Zerbi says Spurs denied ‘clear penalty’ in defeat at Liverpool",
+   "src": "The Guardian",
+   "url": "https://www.theguardian.com/football/2026/dec/19/unhappy-de-zerbi-says-spurs-denied-clear-penalty-in-defeat-at-liverpool",
+   "iso": "2026-12-19T13:49:00.000Z",
+   "s": "Roberto De Zerbi spoke to Chris Kavanagh (third from left) about the non-award of a penalty to Spurs at 1-1. Photograph: Paul Ellis/AFP/Getty Images",
+   "tag": "TRUSTED"
+  },
+  {
    "h": "Watkins attracting Premier League interest - Sunday's gossip",
    "src": "BBC Sport",
    "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgw7pg9p0o",
@@ -208,12 +208,6 @@
    "s": "Keith Andrews provides injury update on Jannik Schuster and Kevin Schade ahead of Premier League game against Liverpool at Gtech Community Stadium; Bees' head coach also discusses Sepp van den Berg, Nathan Collins, Mikkel Damsgaard, Mamadou Sangaré and Dango Ouattara"
   },
   {
-   "h": "Liverpool injury update: Frimpong out, Bradley back in training",
-   "src": "Premier League",
-   "url": "https://www.premierleague.com/ar/news/4390870/liverpool-injury-update-frimpong-out-bradley-back-in-training",
-   "iso": "2026-12-18T20:48:10.000Z"
-  },
-  {
    "h": "Liverpool v Tottenham Hotspur: Team news",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/liverpool-v-tottenham-hotspur-team-news-dec-2026",
@@ -224,7 +218,15 @@
    "h": "Frimpong ruled out with hamstring injury",
    "src": "Premier League",
    "url": "https://www.premierleague.com/ar/news/4387111/frimpong-ruled-out-with-hamstring-injury",
-   "iso": "2026-12-18T17:45:03.000Z"
+   "iso": "2026-12-18T17:45:03.000Z",
+   "s": "!Image 23 هالاند يُكمل قائمة الأندية التي سجل أمامها في الدوري الإنجليزي الممتاز بهدفه في شباك هال سيتي!Image 24 هالاند يصبح الأسرع في الوصول إلى 150 مساهمة تهديفية في تاريخ الدوري الإنجليزي الممتاز!Image 25 غيابان في صفوف أستون فيلا قبل مواجهة تشيلسي.. وإيمري يؤكدجلاسنر يقدّم تحديثًا عن إصابات فورست!Image 26 أرتيتا يستعد لقمة الأحد أمام مانشستر يونايتد!Image 27 فرانك يؤكد غياب لاعبَين بسبب الإصابة، ويقدّم تحديثًا..."
+  },
+  {
+   "h": "Virgil van Dijk and Ryan Gravenberch injury update",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/virgil-van-dijk-and-ryan-gravenberch-injury-update",
+   "iso": "2026-12-18T14:16:32.000Z",
+   "s": "Virgil van Dijk is a major doubt for Liverpool's Premier League meeting with Tottenham Hotspur on Saturday and Ryan Gravenberch has been ruled out."
   }
  ],
  "fix": [

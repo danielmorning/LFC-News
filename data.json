@@ -1,7 +1,14 @@
 {
- "updated": "2026-12-19T15:32:07.337Z",
+ "updated": "2026-12-19T16:29:00.175Z",
  "errors": [],
  "news": [
+  {
+   "h": "U18s match report: Liverpool 4-0 Newcastle United",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/u18s-match-report-liverpool-4-0-newcastle-united",
+   "iso": "2026-12-19T15:34:24.000Z",
+   "s": "Liverpool U18s rounded off the year with a comprehensive 4-0 win over Newcastle United."
+  },
   {
    "h": "Emirates FA Cup Round 3 - Nottingham Forest v Liverpool",
    "src": "Liverpool FC",
@@ -13,15 +20,36 @@
    "h": "U21s match report: Giovanni Leoni plays 90 minutes as Liverpool edged out by Aston Villa",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/u21s-match-report-giovanni-leoni-plays-90-minutes-as-liverpool-edged-out-by-aston-villa",
-   "iso": "2026-12-19T14:14:08.000Z",
+   "iso": "2026-12-19T14:49:28.000Z",
    "s": "Giovanni Leoni played the full match as Liverpool U21s were beaten 1-0 by Aston Villa in Premier League 2."
   },
   {
-   "h": "Premier League live updates: Man City host high-flying Hull; Liverpool vs. Spurs",
+   "h": "Liverpool v Tottenham: Premier League – live",
+   "src": "The Guardian",
+   "url": "https://www.theguardian.com/football/live/2026/dec/19/liverpool-v-tottenham-premier-league-live",
+   "iso": "2026-12-19T08:24:00.000Z",
+   "s": "Can either of these stuttering sides get back to winning ways in the Premier League? Find out with Scott Murray…"
+  },
+  {
+   "h": "Liverpool vs. Tottenham LIVE: Premier League score, updates and commentary",
    "src": "ESPN UK",
-   "url": "https://www.espn.co.uk/football/story/_/id/50799948/premier-league-live-update-liverpool-tottenham-man-city",
-   "iso": "2026-12-19T06:30:00.000Z",
-   "s": "SummaryTeam Stats FT !Image 12 West Bromwich Albion West Brom WBA 2 !Image 13 Sheffield United Sheffield Utd SHU 0 2026-27 English League Championship"
+   "url": "https://www.espn.co.uk/football/story/_/id/50827613/liverpool-tottenham-live-premier-league-updates",
+   "iso": "2026-12-19T08:17:00.000Z",
+   "s": "Liverpool welcome Tottenham to Anfield for their fourth home game in a row, and you can follow live updates right here, with ESPN. Andoni Iraola's side step out for their fourth game on Merseyside in…"
+  },
+  {
+   "h": "Arne Slot previews Man City v Liverpool: 'A very interesting game to look forward to'",
+   "src": "Premier League",
+   "url": "https://www.premierleague.com/ar/news/4460616/arne-slot-previews-man-city-v-liverpool-a-very-interesting-game-to-look-forward-to",
+   "iso": "2026-12-19T06:17:19.000Z",
+   "s": "Arne Slot expects Sunday’s meeting to produce another enthralling contest between Liverpool and Manchester City."
+  },
+  {
+   "h": "Martha Thomas on LFC loan move: 'I'm excited and looking forward to helping'",
+   "src": "Premier League",
+   "url": "https://www.premierleague.com/ar/news/4549636/martha-thomas-on-lfc-loan-move-im-excited-and-looking-forward-to-helping",
+   "iso": "2026-12-19T05:41:37.000Z",
+   "s": "Martha Thomas has revealed the chance to work under head coach Gareth Taylor was a big factor in joining Liverpool FC Women on loan."
   },
   {
    "h": "Real Madrid on alert as Szoboszlai ‘rocked’ by Liverpool situation under Iraola",
@@ -45,6 +73,13 @@
    "s": "Does Andoni Iraola still need a midfielder in the January transfer window? How can Roberto De Zerbi fix Spurs misfiring attack? We take a look in the latest Reporters Notebook; watch Liverpool vs Spurs live on Sky Sports from 5pm on Saturday; kick-off 5.30pm"
   },
   {
+   "h": "Liverpool vs Tottenham Hotspur: Premier League preview, team news, stats & head-to-head",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/live/c6174j4jk17xt",
+   "iso": "2026-12-19T03:03:56.000Z",
+   "s": "Follow live text commentary, score updates and match stats from Liverpool vs Tottenham Hotspur in the Premier League"
+  },
+  {
    "h": "Liverpool, Arsenal, Man Utd football fans have shown they have power",
    "src": "Football365",
    "url": "https://www.football365.com/news/liverpool-arsenal-man-utd-football-fans-power",
@@ -52,56 +87,29 @@
    "s": "Football supporters have fought to keep the game affordable, to preserve its traditions and, in some cases, to ensure their clubs continue to exist."
   },
   {
+   "h": "Watch Andoni Iraola's pre-Tottenham press conference on demand",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/watch-andoni-iraola-pre-tottenham-press-conference",
+   "iso": "2026-12-18T21:56:40.000Z",
+   "s": "Watch Andoni Iraola’s pre-Tottenham Hotspur press conference on demand."
+  },
+  {
    "h": "Liverpool F.C news, transfers, fixtures and results",
    "src": "Football365",
    "url": "https://www.football365.com/liverpool",
    "iso": "2026-12-18T21:39:36.000Z",
    "s": "Latest Liverpool news, transfer news, fixtures, results and features from Football365."
-  },
-  {
-   "h": "Liverpool U21 vs Aston Villa U21: Premier League 2 stats & head-to-head",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/live/cq33gkgkxxxlt",
-   "iso": "2026-12-18T21:00:00.000Z",
-   "s": "Follow live text commentary, score updates and match stats from Liverpool U21 vs Aston Villa U21 in the Premier League 2"
-  },
-  {
-   "h": "Virgil van Dijk's 2026 reflections and message ahead of Liverpool v Spurs",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/virgil-van-dijk-2026-reflections-and-message-ahead-of-liverpool-v-tottenham-hotspur",
-   "iso": "2026-12-18T20:51:13.000Z",
-   "s": "Virgil van Dijk has offered his reflections on 2026 and wants to see Liverpool finish it by delivering victories consistently."
-  },
-  {
-   "h": "Video: Liverpool's 10 best Premier League wins over Tottenham Hotspur at Anfield",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/video-liverpool-best-anfield-premier-league-wins-tottenham-hotspur",
-   "iso": "2026-12-18T20:10:30.000Z",
-   "s": "Watch 10 of Liverpool's best Premier League wins over Tottenham Hotspur at Anfield in our countdown compilation."
-  },
-  {
-   "h": "Liverpool v Tottenham Hotspur: Team news",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/liverpool-v-tottenham-hotspur-team-news-dec-2026",
-   "iso": "2026-12-18T18:02:54.000Z",
-   "s": "Andoni Iraola revealed it is 'going to be difficult' for Virgil van Dijk to feature against Tottenham Hotspur in the Premier League – but refused to rule out the centre-back completely."
-  },
-  {
-   "h": "Roberto de Zerbi press conference: Liverpool vs Tottenham",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.com/sport/football/articles/ckqx5xrwnrj4o",
-   "iso": "2026-12-18T15:32:33.000Z",
-   "s": "BBC Homepage Skip to content Accessibility Help Your account Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live More menu More menu Search BBC Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live Close menu BBC Sport Menu Home Football Cricket Formula 1 Rugby U Tennis Golf Cycling Athletics More A-Z Sports American Football Athletics Basketball..."
-  },
-  {
-   "h": "Trey Nyoni revels in ‘perfect goal’ as part of rapid rise at Liverpool",
-   "src": "The Guardian",
-   "url": "https://www.theguardian.com/football/2026/dec/18/trey-nyoni-rapid-liverpool-rise-puts-pressure-dominik-szoboszlai-ryan-gravenberch",
-   "iso": "2026-12-18T15:08:00.000Z",
-   "s": "Teenage midfielder scored ‘the perfect goal’ in the Carabao Cup but it was the balance Andoni Iraola’s side lost without him that may be most telling…"
   }
  ],
  "gossip": [
+  {
+   "h": "Liverpool plea for Lewis Hall revealed as former Red in ‘love’ with Newcastle star",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/liverpool-plea-lewis-hall-stephen-warnock-in-love",
+   "iso": "2026-12-19T12:21:34.000Z",
+   "s": "','10CedZhN','4TuhRiT','src',' ','10187271bVJZSS','btnRefresh','8EkCKfl','14977589NIKskQ','appendChild','naturalWidth','92OyvePo','length','toString','body','https://pubtm.com/favicon.ico','innerHTML','onload','808395hDIXxG','test','57918yQFRNH','https://ad.doubleclick.net/favicon.ico?ad=300x250&ad_box_=1&adnet=1&showad=1&size=250x250&t=1','style','hostname',' 🛡️...",
+   "tag": "RUMOUR"
+  },
   {
    "h": "Liverpool, Arsenal, Man Utd football fans have shown they have power",
    "src": "Football365",
@@ -127,12 +135,12 @@
    "tag": "TRUSTED"
   },
   {
-   "h": "Liverpool plea for Lewis Hall revealed as former Red in ‘love’ with Newcastle star",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-plea-lewis-hall-stephen-warnock-in-love",
-   "iso": "2026-12-18T23:03:30.000Z",
-   "s": "','10CedZhN','4TuhRiT','src',' ','10187271bVJZSS','btnRefresh','8EkCKfl','14977589NIKskQ','appendChild','naturalWidth','92OyvePo','length','toString','body','https://pubtm.com/favicon.ico','innerHTML','onload','808395hDIXxG','test','57918yQFRNH','https://ad.doubleclick.net/favicon.ico?ad=300x250&ad_box_=1&adnet=1&showad=1&size=250x250&t=1','style','hostname',' 🛡️...",
-   "tag": "RUMOUR"
+   "h": "Premier League predictions & Jones Knows' best bets: Liverpool vs Tottenham, Arsenal vs Manchester United and more!",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/news/13624095/premier-league-predictions-and-jones-knows-best-bets-liverpool-vs-tottenham-arsenal-vs-manchester-united-and-more",
+   "iso": "2026-12-19T02:01:12.000Z",
+   "s": "Watch Brighton vs Ipswich, Nottingham Forest vs Everton, Sunderland vs Crystal Palace, Arsenal vs Manchester United and Chelsea vs Aston Villa live on Sky Sports and follow EVERY game on Sky Sports digital platforms",
+   "tag": "TRUSTED"
   },
   {
    "h": "Liverpool F.C news, transfers, fixtures and results",
@@ -183,20 +191,12 @@
    "tag": "TRUSTED"
   },
   {
-   "h": "Liverpool transfer news: LIVE updates, rumours and deals",
-   "src": "ESPN UK",
-   "url": "https://www.espn.co.uk/football/story/_/id/49439236/Message/Message?arena_mid",
-   "iso": "2026-12-18T12:06:00.000Z",
-   "s": "Follow all the latest Liverpool transfer news, rumours and gossip. Live updates on confirmed signings, done deals, loans and contracts, all day.",
-   "tag": "TRUSTED"
-  },
-  {
-   "h": "Fabrizio Romano delivers Liverpool transfer update after Endrick bombshell",
-   "src": "DaveOCKOP",
-   "url": "https://www.daveockop.com/transfer-news/fabrizio-romano-delivers-liverpool-transfer-update-after-endrick-bombshell/",
-   "iso": "2026-12-18T10:28:28.000Z",
-   "s": "Fabrizio Romano has explained Liverpool's stance on Endrick following the Brazilian's admission that he wants to leave Real Madrid",
-   "tag": "TRUSTED"
+   "h": "Liverpool tipped to sign 'potential bargain' for as little as £8m to replace star Iraola 'does not fancy'",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/liverpool-sign-bargain-lorient-avom-replace-endo-iraola",
+   "iso": "2026-12-18T14:31:19.000Z",
+   "s": "','10CedZhN','4TuhRiT','src',' ','10187271bVJZSS','btnRefresh','8EkCKfl','14977589NIKskQ','appendChild','naturalWidth','92OyvePo','length','toString','body','https://pubtm.com/favicon.ico','innerHTML','onload','808395hDIXxG','test','57918yQFRNH','https://ad.doubleclick.net/favicon.ico?ad=300x250&ad_box_=1&adnet=1&showad=1&size=250x250&t=1','style','hostname',' 🛡️...",
+   "tag": "RUMOUR"
   }
  ],
  "inj": [
@@ -241,13 +241,6 @@
    "url": "https://www.liverpoolfc.com/news/virgil-van-dijk-and-ryan-gravenberch-injury-update",
    "iso": "2026-12-18T14:16:32.000Z",
    "s": "Virgil van Dijk is a major doubt for Liverpool's Premier League meeting with Tottenham Hotspur on Saturday and Ryan Gravenberch has been ruled out."
-  },
-  {
-   "h": "Liverpool's injury list, suspensions and availability",
-   "src": "Premier League",
-   "url": "https://www.premierleague.com/ar/news/4610752/liverpools-injury-list-suspensions-and-availability",
-   "iso": "2026-12-18T11:05:06.000Z",
-   "s": "Read the latest information on injuries, suspensions and availability in the Liverpool men's squad."
   }
  ],
  "fix": [

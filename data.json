@@ -1,7 +1,14 @@
 {
- "updated": "2026-12-19T22:27:11.998Z",
+ "updated": "2026-12-19T22:57:44.938Z",
  "errors": [],
  "news": [
+  {
+   "h": "Tottenham analysis: Spurs crying out for a goalscorer and a penalty after 2-1 defeat at Liverpool",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c98r7r2m84n4o",
+   "iso": "2026-12-19T22:40:02.000Z",
+   "s": "Tottenham Hotspur desperately need a goalscorer, with Dominic Solanke missing a sitter in the defeat at Liverpool and penalties proving elusive."
+  },
   {
    "h": "Team news: Confirmed Liverpool line-up v Tottenham Hotspur",
    "src": "Liverpool FC",
@@ -31,6 +38,13 @@
    "s": "Cody Gakpo earned his second Carlsberg Player of the Match award in the 2026-27 season on Saturday."
   },
   {
+   "h": "James Maddison claims Spurs denied clear penalty at Anfield | Jamie Redknapp: It's a penalty",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/video/13625936/james-maddison-claims-spurs-denied-clear-penalty-at-anfield-jamie-redknapp-its-a-penalty",
+   "iso": "2026-12-19T20:37:17.000Z",
+   "s": "James Maddison claimed that Tottenham Hotspur were denied a clear penalty for a foul on Destiny Udogie by Liverpools Bradley Barcola. in Spurs 2-1 defeat at Anfield in the Premier League."
+  },
+  {
    "h": "Premier League highlights: Liverpool 2-1 Tottenham",
    "src": "BBC Sport",
    "url": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo",
@@ -47,7 +61,7 @@
   {
    "h": "Liverpool 2-1 Tottenham: What Andoni Iraola said",
    "src": "BBC Sport",
-   "url": "https://www.bbc.com/sport/football/articles/cq2e8e14yvkno",
+   "url": "https://www.bbc.com/sport/football/articles/cq2e8e14yvkno?xtor",
    "iso": "2026-12-19T20:15:07.000Z",
    "s": "BBC Homepage Skip to content Accessibility Help Your account Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live More menu More menu Search BBC Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live Close menu BBC Sport Menu Home Football Cricket Formula 1 Rugby U Tennis Golf Cycling Athletics More A-Z Sports American Football Athletics Basketball..."
   },
@@ -85,28 +99,22 @@
    "url": "https://www.liverpoolfc.com/news/u21s-match-report-giovanni-leoni-plays-90-minutes-as-liverpool-edged-out-by-aston-villa",
    "iso": "2026-12-19T14:49:28.000Z",
    "s": "Giovanni Leoni played the full match as Liverpool U21s were beaten 1-0 by Aston Villa in Premier League 2."
-  },
-  {
-   "h": "16 Conclusions from Liverpool 2-1 Spurs: Gakpo embarrasses &#163;190m strikers (and &#163;160m right-backs)",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/16-conclusions-liverpool-spurs-gakpo-solanke-isak",
-   "iso": "2026-12-19T14:17:00.000Z",
-   "s": "The difference-maker between Liverpool and Spurs was inevitable - and somehow neither of the &#163;190m worth of struggling strikers who started."
-  },
-  {
-   "h": "Cody Gakpo shows he is vital for Liverpool as they beat Spurs",
-   "src": "ESPN UK",
-   "url": "https://www.espn.co.uk/football/story/_/id/50828949/liverpool-tottenham-premier-league-cody-gakpo",
-   "iso": "2026-12-19T14:07:00.000Z",
-   "s": "Plenty of teams wanted Cody Gakpo last summer but he remained in Liverpool and showed Saturday just why he's so vital for Andoni Iraola as they defeated a resurgent Spurs."
   }
  ],
  "gossip": [
   {
+   "h": "Real Madrid on alert as Szoboszlai ‘rocked’ by Liverpool situation under Iraola",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/real-madrid-alert-dominik-szoboszlai-liverpool",
+   "iso": "2026-12-19T22:45:53.000Z",
+   "s": "Dominik Szoboszlai&#039;s situation at Liverpool has Real Madrid on alert 👀",
+   "tag": "RUMOUR"
+  },
+  {
    "h": "Liverpool 2-1 Tottenham: Cody Gakpo scores twice to haunt Spurs as Reds go third in Premier League",
    "src": "Sky Sports",
    "url": "https://www.skysports.com/football/news/13623823/liverpool-2-1-tottenham-cody-gakpo-scores-twice-to-haunt-spurs-as-reds-go-third-in-premier-league",
-   "iso": "2026-12-19T21:07:55.000Z",
+   "iso": "2026-12-19T22:37:55.000Z",
    "s": "Report and free match highlights as Cody Gakpo scored twice to secure Liverpool a 2-1 victory over Tottenham; James Maddison had brought Spurs back on level terms, but Gakpos header seven minutes from time sent Liverpool up to third in the Premier League table",
    "tag": "TRUSTED"
   },
@@ -151,14 +159,6 @@
    "tag": "TRUSTED"
   },
   {
-   "h": "Real Madrid on alert as Szoboszlai ‘rocked’ by Liverpool situation under Iraola",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/real-madrid-alert-dominik-szoboszlai-liverpool",
-   "iso": "2026-12-19T18:54:31.000Z",
-   "s": "Dominik Szoboszlai&#039;s situation at Liverpool has Real Madrid on alert 👀",
-   "tag": "RUMOUR"
-  },
-  {
    "h": "Premier League predictions & Jones Knows' best bets: Liverpool vs Tottenham, Arsenal vs Manchester United and more!",
    "src": "Sky Sports",
    "url": "https://www.skysports.com/football/news/13624095/premier-league-predictions-and-jones-knows-best-bets-liverpool-vs-tottenham-arsenal-vs-manchester-united-and-more",
@@ -191,12 +191,12 @@
    "tag": "RUMOUR"
   },
   {
-   "h": "Were Liverpool too quick moving Andy Robertson on with Milos Kerkez still struggling to convince at Anfield?",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/13624521/were-liverpool-too-quick-moving-andy-robertson-on-with-milos-kerkez-still-struggling-to-convince-at-anfield",
-   "iso": "2026-12-19T09:59:00.000Z",
-   "s": "Andy Robertson is back at Anfield for just the second time since leaving Liverpool last summer when Tottenham Hotspur visit the Reds on SNF; watch Liverpool vs Spurs on Sky Sports Premier League & Main Event from 5pm on Saturday; kick-off 5.30pm",
-   "tag": "TRUSTED"
+   "h": "16 Conclusions from Liverpool 2-1 Spurs: Gakpo embarrasses £190m strikers (and £160m right-backs)",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/16-conclusions-liverpool-spurs-gakpo-solanke-isak",
+   "iso": "2026-12-19T10:29:58.000Z",
+   "s": "The difference-maker between Liverpool and Spurs was inevitable - and somehow neither of the &#163;190m worth of struggling strikers who started.",
+   "tag": "RUMOUR"
   }
  ],
  "inj": [
@@ -213,13 +213,6 @@
    "url": "https://www.liverpoolfc.com/news/liverpool-v-tottenham-hotspur-team-news-dec-2026",
    "iso": "2026-12-18T18:09:26.000Z",
    "s": "Andoni Iraola revealed it is 'going to be difficult' for Virgil van Dijk to feature against Tottenham Hotspur in the Premier League – but refused to rule out the centre-back completely."
-  },
-  {
-   "h": "Frimpong ruled out with hamstring injury",
-   "src": "Premier League",
-   "url": "https://www.premierleague.com/ar/news/4387111/frimpong-ruled-out-with-hamstring-injury",
-   "iso": "2026-12-18T17:45:03.000Z",
-   "s": "!Image 23 هالاند يُكمل قائمة الأندية التي سجل أمامها في الدوري الإنجليزي الممتاز بهدفه في شباك هال سيتي!Image 24 هالاند يصبح الأسرع في الوصول إلى 150 مساهمة تهديفية في تاريخ الدوري الإنجليزي الممتاز!Image 25 غيابان في صفوف أستون فيلا قبل مواجهة تشيلسي.. وإيمري يؤكدجلاسنر يقدّم تحديثًا عن إصابات فورست!Image 26 أرتيتا يستعد لقمة الأحد أمام مانشستر يونايتد!Image 27 فرانك يؤكد غياب لاعبَين بسبب الإصابة، ويقدّم تحديثًا..."
   },
   {
    "h": "Virgil van Dijk and Ryan Gravenberch injury update",

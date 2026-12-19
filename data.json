@@ -1,7 +1,14 @@
 {
- "updated": "2026-12-19T14:26:28.691Z",
+ "updated": "2026-12-19T14:59:07.505Z",
  "errors": [],
  "news": [
+  {
+   "h": "U21s match report: Giovanni Leoni plays 90 minutes as Liverpool edged out by Aston Villa",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/u21s-match-report-giovanni-leoni-plays-90-minutes-as-liverpool-edged-out-by-aston-villa",
+   "iso": "2026-12-19T14:14:08.000Z",
+   "s": "Giovanni Leoni played the full match as Liverpool U21s were beaten 1-0 by Aston Villa in Premier League 2."
+  },
   {
    "h": "Arne Slot previews Man City v Liverpool: 'A very interesting game to look forward to'",
    "src": "Premier League",
@@ -13,7 +20,7 @@
    "h": "Premier League live updates: Man City host high-flying Hull; Liverpool vs. Spurs",
    "src": "ESPN UK",
    "url": "https://www.espn.co.uk/football/story/_/id/50799948/premier-league-live-update-liverpool-tottenham-man-city",
-   "iso": "2026-12-19T05:45:00.000Z",
+   "iso": "2026-12-19T06:00:00.000Z",
    "s": "SummaryTeam Stats FT !Image 12 West Bromwich Albion West Brom WBA 2 !Image 13 Sheffield United Sheffield Utd SHU 0 2026-27 English League Championship"
   },
   {
@@ -35,7 +42,7 @@
    "src": "Football365",
    "url": "https://www.football365.com/news/liverpool-plea-lewis-hall-stephen-warnock-in-love",
    "iso": "2026-12-19T04:19:00.000Z",
-   "s": "Former Liverpool left-back Stephen Warnock has detailed the views about signing Lewis Hall, as he’s in “love” with the star Newcastle defender. Hall is one of the main left-backs being linked with the…"
+   "s": "','10CedZhN','4TuhRiT','src',' ','10187271bVJZSS','btnRefresh','8EkCKfl','14977589NIKskQ','appendChild','naturalWidth','92OyvePo','length','toString','body','https://pubtm.com/favicon.ico','innerHTML','onload','808395hDIXxG','test','57918yQFRNH','https://ad.doubleclick.net/favicon.ico?ad=300x250&ad_box_=1&adnet=1&showad=1&size=250x250&t=1','style','hostname',' 🛡️..."
   },
   {
    "h": "Liverpool vs Spurs: Two clubs in transition meet as Andoni Iraola and Roberto De Zerbi try to make their mark",
@@ -84,7 +91,7 @@
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/matches/academy/liverpool-u21-v-aston-villa-u21-english-premier-league-2-20261219",
    "iso": "2026-12-18T20:26:36.000Z",
-   "s": "Giovanni Leoni played the full match as Liverpool U21s were beaten 1-0 by Aston Villa in Premier League 2."
+   "s": "Relive all the action from the Premier League 2 match between Liverpool and Aston Villa that took place at Liverpool Academy in Liverpool"
   },
   {
    "h": "Video: Liverpool's 10 best Premier League wins over Tottenham Hotspur at Anfield",
@@ -92,22 +99,15 @@
    "url": "https://www.liverpoolfc.com/news/video-liverpool-best-anfield-premier-league-wins-tottenham-hotspur",
    "iso": "2026-12-18T20:10:30.000Z",
    "s": "Watch 10 of Liverpool's best Premier League wins over Tottenham Hotspur at Anfield in our countdown compilation."
-  },
-  {
-   "h": "How the Reds will line-up against FC Porto",
-   "src": "Premier League",
-   "url": "https://www.premierleague.com/ar/news/4445146/how-the-reds-will-line-up-against-fc-porto",
-   "iso": "2026-12-18T18:38:32.000Z",
-   "s": "Dyche names maiden Forest XI Reds face Porto at the City Ground Listen to the action on Forest TV Sean Dyche has named his first starting XI as Nottingham Forest Head Coach for the Reds’ Europa League clash with FC Porto at the City Ground. Forest face the Portuguese side in what is our second home fixture in the Europa League. Matz Sels continues in goal behind what appears to be a back four of Neco Williams..."
   }
  ],
  "gossip": [
   {
-   "h": "Real Madrid on alert as Szoboszlai ‘rocked’ by Liverpool situation under Iraola",
+   "h": "Liverpool, Arsenal, Man Utd football fans have shown they have power",
    "src": "Football365",
-   "url": "https://www.football365.com/news/real-madrid-alert-dominik-szoboszlai-liverpool",
-   "iso": "2026-12-19T13:12:07.000Z",
-   "s": "Real Madrid and Bayern Munich have both been alerted to the situation of Dominik Szoboszlai, with the Liverpool man and his representatives ‘rocked’ by his situation at the club.",
+   "url": "https://www.football365.com/news/liverpool-arsenal-man-utd-football-fans-power",
+   "iso": "2026-12-19T08:05:26.000Z",
+   "s": "Football supporters have fought to keep the game affordable, to preserve its traditions and, in some cases, to ensure their clubs continue to exist.",
    "tag": "RUMOUR"
   },
   {
@@ -167,6 +167,14 @@
    "tag": "TRUSTED"
   },
   {
+   "h": "Real Madrid on alert as Szoboszlai ‘rocked’ by Liverpool situation under Iraola",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/real-madrid-alert-dominik-szoboszlai-liverpool",
+   "iso": "2026-12-18T16:33:35.000Z",
+   "s": "Real Madrid and Bayern Munich have both been alerted to the situation of Dominik Szoboszlai, with the Liverpool man and his representatives ‘rocked’ by his situation at the club.",
+   "tag": "RUMOUR"
+  },
+  {
    "h": "Andoni Iraola confirms Liverpool are planning on midfield incomings",
    "src": "Sky Sports",
    "url": "https://www.skysports.com/football/video/13625336/andoni-iraola-confirms-liverpool-are-planning-on-midfield-incomings",
@@ -189,14 +197,6 @@
    "iso": "2026-12-18T10:28:28.000Z",
    "s": "Fabrizio Romano has explained Liverpool's stance on Endrick following the Brazilian's admission that he wants to leave Real Madrid",
    "tag": "TRUSTED"
-  },
-  {
-   "h": "Liverpool told to sign Man Utd dream target if £120m Szoboszlai sale goes through - 'money well spent'",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-told-sign-man-utd-dream-target-120m-szoboszlai-sale-goes-through",
-   "iso": "2026-12-18T09:51:43.000Z",
-   "s": "If Dominik Szoboszlai goes, Liverpool have been told to sign Lewis Hall... 👀",
-   "tag": "RUMOUR"
   }
  ],
  "inj": [
@@ -248,13 +248,6 @@
    "url": "https://www.premierleague.com/ar/news/4610752/liverpools-injury-list-suspensions-and-availability",
    "iso": "2026-12-18T11:05:06.000Z",
    "s": "Read the latest information on injuries, suspensions and availability in the Liverpool men's squad."
-  },
-  {
-   "h": "Iraola provides injury update ahead of Arsenal",
-   "src": "Premier League",
-   "url": "https://www.premierleague.com/ar/news/4526058/iraola-provides-injury-update-ahead-of-arsenal",
-   "iso": "2026-12-18T08:19:58.000Z",
-   "s": "!Image 33 غيابان في صفوف أستون فيلا قبل مواجهة تشيلسي.. وإيمري يؤكدجلاسنر يقدّم تحديثًا عن إصابات فورست!Image 34 أرتيتا يستعد لقمة الأحد أمام مانشستر يونايتد!Image 35 فرانك يؤكد غياب لاعبَين بسبب الإصابة، ويقدّم تحديثًا عن سار!Image 36 دي زيربي يكشف مدى اقتراب تونالي وفان هيكي من العودة!Image 37: Liverpool أندوني يقدّم تحديثًا مهمًا عن فان دايك وجرافنبرخ!Image 38: Brentford شوستر يخضع لعملية جراحية.. وآخر مستجدات..."
   }
  ],
  "fix": [
@@ -358,11 +351,20 @@
   },
   {
    "team": "Brentford",
-   "p": 15,
+   "p": 16,
    "w": 6,
    "d": 7,
-   "l": 2,
-   "gd": 15,
+   "l": 3,
+   "gd": 12,
+   "pts": 25
+  },
+  {
+   "team": "Newcastle",
+   "p": 16,
+   "w": 7,
+   "d": 4,
+   "l": 5,
+   "gd": 4,
    "pts": 25
   },
   {
@@ -399,15 +401,6 @@
    "d": 7,
    "l": 3,
    "gd": 4,
-   "pts": 22
-  },
-  {
-   "team": "Newcastle",
-   "p": 15,
-   "w": 6,
-   "d": 4,
-   "l": 5,
-   "gd": 1,
    "pts": 22
   },
   {

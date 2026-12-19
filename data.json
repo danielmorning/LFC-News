@@ -1,20 +1,27 @@
 {
- "updated": "2026-12-19T19:15:36.319Z",
+ "updated": "2026-12-19T19:57:24.000Z",
  "errors": [],
  "news": [
+  {
+   "h": "Match report: Cody Gakpo scores twice as Liverpool beat Tottenham",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/liverpool-2-1-tottenham-hotspur-match-report-premier-league",
+   "iso": "2026-12-19T19:33:00.000Z",
+   "s": "Cody Gakpo scored twice to help Liverpool to a 2-1 victory over Tottenham Hotspur in the Premier League on Saturday evening."
+  },
+  {
+   "h": "Cody Gakpo capitalises on horror error from Mateus Fernandes to give Liverpool the lead against Spurs!",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/video/13625868/goal-c-gakpo-37-liverpool-1-0-tottenham-hotspur",
+   "iso": "2026-12-19T18:21:05.000Z",
+   "s": "Cody Gakpo capitalises on a horrible error from Mateus Fernandes in the middle of the park to give Liverpool the lead against Spurs."
+  },
   {
    "h": "Emirates FA Cup Round 3 - Nottingham Forest v Liverpool",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/tickets/ticket-info/2026-27/fa-cup-away/nottingham-forest-v-liverpool",
    "iso": "2026-12-19T18:04:05.000Z",
    "s": "Menu Search Log in • 2026/27 Premier League Matchday Hospitality On Sale Now • UEFA Champions League, League Phase Hospitality on sale now • 2026/27 LFC Legends Fixture Hospitality On Sale Now • 2026/27 Premier League Matchday Hospitality On Sale Now • UEFA Champions League, League Phase Hospitality on sale now • 2026/27 LFC Legends Fixture Hospitality On Sale Now Standard Chartered Official Partner of LFC Back..."
-  },
-  {
-   "h": "Florian Wirtz wins LFC Goal of the Month award for December",
-   "src": "Premier League",
-   "url": "https://www.premierleague.com/ar/news/4549673/florian-wirtz-wins-lfc-goal-of-the-month-award-for-december",
-   "iso": "2026-12-19T16:58:50.000Z",
-   "s": "Florian Wirtz's first strike for Liverpool has been voted the club's Goal of the Month for December."
   },
   {
    "h": "Team news: Confirmed Liverpool line-up v Tottenham Hotspur",
@@ -48,67 +55,76 @@
    "h": "Liverpool v Tottenham: Premier League – live",
    "src": "The Guardian",
    "url": "https://www.theguardian.com/football/live/2026/dec/19/liverpool-v-tottenham-premier-league-live",
-   "iso": "2026-12-19T11:10:00.000Z",
+   "iso": "2026-12-19T11:49:00.000Z",
    "s": "Half-time postbag. “That first half was Spurs’ issues this season in a nutshell. Solanke presented with a chance he simply had to take and couldn’t. With a bit of scoreboard pressure the rest of the half might have been different but with the number of turnovers Spurs gave away, a goal was coming. Great finish from Gakpo though. 52 games and counting for a win coming from behind” – Martin Gamage"
+  },
+  {
+   "h": "Liverpool match-winner Cody Gakpo makes Tottenham pay again after transfer miss",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/cody-gakpo-tottenham-pay-transfer-miss-liverpool-match-winner",
+   "iso": "2026-12-19T11:43:00.000Z",
+   "s": "For all the focus there had been on left-backs heading into the game as Andy Robertson returned to Anfield, it was a left winger who decided it."
+  },
+  {
+   "h": "Liverpool 2-1 Tottenham: Cody Gakpo scores twice to haunt Spurs as Reds go third in Premier League",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/news/13623823/liverpool-2-1-tottenham-cody-gakpo-scores-twice-to-haunt-spurs-as-reds-go-third-in-premier-league",
+   "iso": "2026-12-19T11:34:00.000Z",
+   "s": "Report and free match highlights as Cody Gakpo scored twice to secure Liverpool a 2-1 victory over Tottenham; James Maddison had brought Spurs back on level terms, but Gakpos header seven minutes from time sent Liverpool up to third in the Premier League table"
+  },
+  {
+   "h": "Cody Gakpo scores twice against Tottenham, sends Liverpool third",
+   "src": "ESPN UK",
+   "url": "https://www.espn.co.uk/football/story/_/id/50829150/cody-gakpo-liverpool-tottenham",
+   "iso": "2026-12-19T11:25:00.000Z",
+   "s": "Cody Gakpo struck twice to steer Liverpool to a 2-1 win against Tottenham Hotspur on Saturday at Anfield. Gakpo charged through the Spurs defence to open the scoring in the 37th minute, before James…"
+  },
+  {
+   "h": "Gakpo stars while Solanke flops - player ratings for Liverpool v Spurs",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.com/sport/football/articles/crkgvg1k3qdyo",
+   "iso": "2026-12-19T11:25:00.000Z",
+   "s": "Cody Gakpo scored twice as Liverpool beat Tottenham in the Premier League at Anfield. Here's how I rated the players, and how you rated the players."
   },
   {
    "h": "Liverpool vs. Tottenham LIVE: Premier League score, updates and commentary",
    "src": "ESPN UK",
    "url": "https://www.espn.co.uk/football/story/_/id/50827613/liverpool-tottenham-live-premier-league-updates",
-   "iso": "2026-12-19T10:27:00.000Z",
+   "iso": "2026-12-19T10:49:00.000Z",
    "s": "Liverpool welcome Tottenham to Anfield for their fourth home game in a row, and you can follow live updates right here, with ESPN. Andoni Iraola's side step out for their fourth game on Merseyside in…"
   },
   {
-   "h": "Were Liverpool too quick moving Andy Robertson on with Milos Kerkez still struggling to convince at Anfield?",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/13624521/were-liverpool-too-quick-moving-andy-robertson-on-with-milos-kerkez-still-struggling-to-convince-at-anfield",
-   "iso": "2026-12-19T09:59:00.000Z",
-   "s": "Andy Robertson is back at Anfield for just the second time since leaving Liverpool last summer when Tottenham Hotspur visit the Reds on SNF; watch Liverpool vs Spurs on Sky Sports Premier League & Main Event from 5pm on Saturday; kick-off 5.30pm"
-  },
-  {
-   "h": "Liverpool vs Spurs: Two clubs in transition meet as Andoni Iraola and Roberto De Zerbi try to make their mark",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/13625006/liverpool-vs-spurs-two-clubs-in-transition-meet-as-andoni-iraola-and-roberto-de-zerbi-try-to-make-their-mark",
-   "iso": "2026-12-19T09:58:00.000Z",
-   "s": "Does Andoni Iraola still need a midfielder in the January transfer window? How can Roberto De Zerbi fix Spurs misfiring attack? We take a look in the latest Reporters Notebook; watch Liverpool vs Spurs live on Sky Sports from 5pm on Saturday; kick-off 5.30pm"
-  },
-  {
-   "h": "Arne Slot previews Man City v Liverpool: 'A very interesting game to look forward to'",
-   "src": "Premier League",
-   "url": "https://www.premierleague.com/ar/news/4460616/arne-slot-previews-man-city-v-liverpool-a-very-interesting-game-to-look-forward-to",
-   "iso": "2026-12-19T06:17:19.000Z",
-   "s": "Arne Slot expects Sunday’s meeting to produce another enthralling contest between Liverpool and Manchester City."
-  },
-  {
-   "h": "Martha Thomas on LFC loan move: 'I'm excited and looking forward to helping'",
-   "src": "Premier League",
-   "url": "https://www.premierleague.com/ar/news/4549636/martha-thomas-on-lfc-loan-move-im-excited-and-looking-forward-to-helping",
-   "iso": "2026-12-19T05:41:37.000Z",
-   "s": "Martha Thomas has revealed the chance to work under head coach Gareth Taylor was a big factor in joining Liverpool FC Women on loan."
-  },
-  {
-   "h": "Liverpool F.C news, transfers, fixtures and results",
-   "src": "Football365",
-   "url": "https://www.football365.com/liverpool",
-   "iso": "2026-12-19T05:19:33.000Z",
-   "s": "Latest Liverpool news, transfer news, fixtures, results and features from Football365."
-  },
-  {
-   "h": "Real Madrid on alert as Szoboszlai ‘rocked’ by Liverpool situation under Iraola",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/real-madrid-alert-dominik-szoboszlai-liverpool",
-   "iso": "2026-12-19T05:07:00.000Z",
-   "s": "Real Madrid and Bayern Munich have both been alerted to the situation of Dominik Szoboszlai, with the Liverpool man and his representatives ‘rocked’ by his situation at the club."
+   "h": "Premier League live updates: Liverpool host Spurs; Man City beat Hull; more",
+   "src": "ESPN UK",
+   "url": "https://www.espn.co.uk/football/story/_/id/50799948/premier-league-live-update-liverpool-tottenham-man-city",
+   "iso": "2026-12-19T10:06:00.000Z",
+   "s": "SummaryTeam Stats FT !Image 18 West Bromwich Albion West Brom WBA 2 !Image 19 Sheffield United Sheffield Utd SHU 0 2026-27 English League Championship"
   }
  ],
  "gossip": [
   {
+   "h": "Liverpool 2-1 Tottenham: Cody Gakpo scores twice to haunt Spurs as Reds go third in Premier League",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/news/13623823/liverpool-2-1-tottenham-cody-gakpo-scores-twice-to-haunt-spurs-as-reds-go-third-in-premier-league",
+   "iso": "2026-12-19T19:36:10.000Z",
+   "s": "Report and free match highlights as Cody Gakpo scored twice to secure Liverpool a 2-1 victory over Tottenham; James Maddison had brought Spurs back on level terms, but Gakpos header seven minutes from time sent Liverpool up to third in the Premier League table",
+   "tag": "TRUSTED"
+  },
+  {
    "h": "Real Madrid on alert as Szoboszlai ‘rocked’ by Liverpool situation under Iraola",
    "src": "Football365",
    "url": "https://www.football365.com/news/real-madrid-alert-dominik-szoboszlai-liverpool",
-   "iso": "2026-12-19T18:10:50.000Z",
+   "iso": "2026-12-19T18:54:31.000Z",
    "s": "Real Madrid and Bayern Munich have both been alerted to the situation of Dominik Szoboszlai, with the Liverpool man and his representatives ‘rocked’ by his situation at the club.",
    "tag": "RUMOUR"
+  },
+  {
+   "h": "Cody Gakpo capitalises on horror error from Mateus Fernandes to give Liverpool the lead against Spurs!",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/video/13625868/goal-c-gakpo-37-liverpool-1-0-tottenham-hotspur",
+   "iso": "2026-12-19T18:21:05.000Z",
+   "s": "Cody Gakpo capitalises on a horrible error from Mateus Fernandes in the middle of the park to give Liverpool the lead against Spurs.",
+   "tag": "TRUSTED"
   },
   {
    "h": "Premier League predictions & Jones Knows' best bets: Liverpool vs Tottenham, Arsenal vs Manchester United and more!",
@@ -117,6 +133,14 @@
    "iso": "2026-12-19T16:48:16.000Z",
    "s": "Watch Brighton vs Ipswich, Nottingham Forest vs Everton, Sunderland vs Crystal Palace, Arsenal vs Manchester United and Chelsea vs Aston Villa live on Sky Sports and follow EVERY game on Sky Sports digital platforms",
    "tag": "TRUSTED"
+  },
+  {
+   "h": "Liverpool match-winner Cody Gakpo makes Tottenham pay again after transfer miss",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/cody-gakpo-tottenham-pay-transfer-miss-liverpool-match-winner",
+   "iso": "2026-12-19T11:43:00.000Z",
+   "s": "For all the focus there had been on left-backs heading into the game as Andy Robertson returned to Anfield, it was a left winger who decided it.",
+   "tag": "RUMOUR"
   },
   {
    "h": "Were Liverpool too quick moving Andy Robertson on with Milos Kerkez still struggling to convince at Anfield?",
@@ -143,6 +167,14 @@
    "tag": "RUMOUR"
   },
   {
+   "h": "Man Utd relegation ensured by Liverpool, Man City and Real Madrid in 15 January transfer hijacks",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/feature-man-utd-relegation-ensured-15-january-transfer-hijacks",
+   "iso": "2026-12-19T07:42:29.000Z",
+   "s": "Man Utd simply must not be allowed to sign any new players in January and we&#039;ve come up with hijackers for their 15 transfer targets to ensure their relegation.",
+   "tag": "RUMOUR"
+  },
+  {
    "h": "Liverpool F.C news, transfers, fixtures and results",
    "src": "Football365",
    "url": "https://www.football365.com/liverpool",
@@ -151,51 +183,19 @@
    "tag": "RUMOUR"
   },
   {
+   "h": "Liverpool plea for Lewis Hall revealed as former Red in ‘love’ with Newcastle star",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/liverpool-plea-lewis-hall-stephen-warnock-in-love",
+   "iso": "2026-12-19T05:00:22.000Z",
+   "s": "','10CedZhN','4TuhRiT','src',' ','10187271bVJZSS','btnRefresh','8EkCKfl','14977589NIKskQ','appendChild','naturalWidth','92OyvePo','length','toString','body','https://pubtm.com/favicon.ico','innerHTML','onload','808395hDIXxG','test','57918yQFRNH','https://ad.doubleclick.net/favicon.ico?ad=300x250&ad_box_=1&adnet=1&showad=1&size=250x250&t=1','style','hostname',' 🛡️...",
+   "tag": "RUMOUR"
+  },
+  {
    "h": "Fabrizio Romano confirms massive Virgil van Dijk decision",
    "src": "Anfield Watch",
    "url": "https://www.anfieldwatch.co.uk/liverpool-fc/news/fabrizio-romano-confirms-massive-virgil-van-dijk-decision/",
    "iso": "2026-12-18T21:30:16.000Z",
    "s": "This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.",
-   "tag": "TRUSTED"
-  },
-  {
-   "h": "Liverpool U21 vs Aston Villa U21: Premier League 2 stats & head-to-head",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/live/cq33gkgkxxxlt",
-   "iso": "2026-12-18T21:00:00.000Z",
-   "s": "Follow live text commentary, score updates and match stats from Liverpool U21 vs Aston Villa U21 in the Premier League 2",
-   "tag": "TRUSTED"
-  },
-  {
-   "h": "Carabao Cup semi-final draw: Everton play Man City, Liverpool draw Crystal Palace in last four",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/13624995/carabao-cup-semi-final-draw-everton-play-man-city-liverpool-draw-crystal-palace-in-last-four",
-   "iso": "2026-12-18T19:52:32.000Z",
-   "s": "Everton vs Manchester City and Liverpool vs Crystal Palace in Carabao Cup semi-finals; ties are played over two legs and will be held on January 11 and February 1; all the Carabao Cup semi-final matches will be shown live on Sky Sports",
-   "tag": "TRUSTED"
-  },
-  {
-   "h": "Andoni Iraola confirms Liverpool are planning on midfield incomings",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/video/13625336/andoni-iraola-confirms-liverpool-are-planning-on-midfield-incomings",
-   "iso": "2026-12-18T14:55:26.000Z",
-   "s": "Liverpool manager Andoni Iraola has confirmed that the club are working on bringing in some midfield options in the January transfer window.",
-   "tag": "TRUSTED"
-  },
-  {
-   "h": "Liverpool tipped to sign 'potential bargain' for as little as £8m to replace star Iraola 'does not fancy'",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-sign-bargain-lorient-avom-replace-endo-iraola",
-   "iso": "2026-12-18T14:31:19.000Z",
-   "s": "','10CedZhN','4TuhRiT','src',' ','10187271bVJZSS','btnRefresh','8EkCKfl','14977589NIKskQ','appendChild','naturalWidth','92OyvePo','length','toString','body','https://pubtm.com/favicon.ico','innerHTML','onload','808395hDIXxG','test','57918yQFRNH','https://ad.doubleclick.net/favicon.ico?ad=300x250&ad_box_=1&adnet=1&showad=1&size=250x250&t=1','style','hostname',' 🛡️...",
-   "tag": "RUMOUR"
-  },
-  {
-   "h": "Fabrizio Romano delivers Liverpool transfer update after Endrick bombshell",
-   "src": "DaveOCKOP",
-   "url": "https://www.daveockop.com/transfer-news/fabrizio-romano-delivers-liverpool-transfer-update-after-endrick-bombshell/",
-   "iso": "2026-12-18T10:28:28.000Z",
-   "s": "Fabrizio Romano has explained Liverpool's stance on Endrick following the Brazilian's admission that he wants to leave Real Madrid",
    "tag": "TRUSTED"
   }
  ],
@@ -230,12 +230,6 @@
   }
  ],
  "fix": [
-  {
-   "iso": "2026-12-19T17:30:00.000Z",
-   "comp": "Premier League",
-   "home": true,
-   "h": "Liverpool v Tottenham Hotspur"
-  },
   {
    "iso": "2026-12-26T17:30:00.000Z",
    "comp": "Premier League",
@@ -289,6 +283,12 @@
    "comp": "Premier League",
    "home": false,
    "h": "Manchester United v Liverpool"
+  },
+  {
+   "iso": "2027-01-27T20:00:00.000Z",
+   "comp": "Champions League",
+   "home": true,
+   "h": "Liverpool v Lens"
   }
  ],
  "pl": [
@@ -311,6 +311,15 @@
    "pts": 31
   },
   {
+   "team": "Liverpool",
+   "p": 16,
+   "w": 8,
+   "d": 5,
+   "l": 3,
+   "gd": 7,
+   "pts": 29
+  },
+  {
    "team": "Brighton",
    "p": 15,
    "w": 8,
@@ -327,15 +336,6 @@
    "l": 3,
    "gd": 10,
    "pts": 27
-  },
-  {
-   "team": "Liverpool",
-   "p": 15,
-   "w": 7,
-   "d": 5,
-   "l": 3,
-   "gd": 6,
-   "pts": 26
   },
   {
    "team": "Brentford",
@@ -393,11 +393,11 @@
   },
   {
    "team": "Spurs",
-   "p": 15,
+   "p": 16,
    "w": 5,
    "d": 5,
-   "l": 5,
-   "gd": 1,
+   "l": 6,
+   "gd": 0,
    "pts": 20
   },
   {
@@ -800,6 +800,13 @@
   }
  ],
  "res": [
+  {
+   "iso": "2026-12-19T17:30:00.000Z",
+   "comp": "Premier League",
+   "home": true,
+   "h": "Liverpool 2-1 Tottenham Hotspur",
+   "r": "W"
+  },
   {
    "iso": "2026-12-16T20:00:00.000Z",
    "comp": "Carabao Cup",

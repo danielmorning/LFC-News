@@ -1,18 +1,11 @@
 {
- "updated": "2026-12-19T23:25:46.958Z",
+ "updated": "2026-12-19T23:53:13.864Z",
  "errors": [],
  "news": [
   {
-   "h": "Real Madrid on alert as Szoboszlai ‘rocked’ by Liverpool situation under Iraola",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/real-madrid-alert-dominik-szoboszlai-liverpool",
-   "iso": "2026-12-19T22:45:53.000Z",
-   "s": "Dominik Szoboszlai&#039;s situation at Liverpool has Real Madrid on alert 👀"
-  },
-  {
    "h": "Tottenham analysis: Spurs crying out for a goalscorer and a penalty after 2-1 defeat at Liverpool",
    "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c98r7r2m84n4o",
+   "url": "https://www.bbc.com/sport/football/articles/c98r7r2m84n4o",
    "iso": "2026-12-19T22:40:02.000Z",
    "s": "Tottenham Hotspur desperately need a goalscorer, with Dominic Solanke missing a sitter in the defeat at Liverpool and penalties proving elusive."
   },
@@ -50,6 +43,13 @@
    "url": "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-liverpool-2-1-tottenham-hotspur",
    "iso": "2026-12-19T20:48:32.000Z",
    "s": "Andoni Iraola believed Liverpool were fully deserving of their hard-fought victory over Tottenham Hotspur on Saturday evening."
+  },
+  {
+   "h": "Cody Gakpo: A very important win for us - we're going in the right direction",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/cody-gakpo-tottenham-hotspur-reaction-premier-league",
+   "iso": "2026-12-19T20:19:06.000Z",
+   "s": "Cody Gakpo was pleased to help guide Liverpool to a 'very important' 2-1 win over Tottenham Hotspur in the Premier League."
   },
   {
    "h": "Premier League highlights: Liverpool 2-1 Tottenham",
@@ -111,12 +111,12 @@
    "tag": "TRUSTED"
   },
   {
-   "h": "Real Madrid on alert as Szoboszlai ‘rocked’ by Liverpool situation under Iraola",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/real-madrid-alert-dominik-szoboszlai-liverpool",
-   "iso": "2026-12-19T22:45:53.000Z",
-   "s": "Dominik Szoboszlai&#039;s situation at Liverpool has Real Madrid on alert 👀",
-   "tag": "RUMOUR"
+   "h": "Cody Gakpo shows he is vital for Liverpool as they beat Spurs",
+   "src": "ESPN UK",
+   "url": "https://www.espn.co.uk/football/story/_/id/50828949/liverpool-tottenham-premier-league-cody-gakpo",
+   "iso": "2026-12-19T22:07:00.000Z",
+   "s": "SummaryTeam Stats FT !Image 2 West Bromwich Albion West Brom WBA 2 !Image 3 Sheffield United Sheffield Utd SHU 0 2026-27 English League Championship",
+   "tag": "TRUSTED"
   },
   {
    "h": "Liverpool 2-1 Tottenham: Roberto De Zerbi post-match interview",
@@ -124,6 +124,14 @@
    "url": "https://www.bbc.co.uk/sport/football/videos/cvn0d07gz05jo",
    "iso": "2026-12-19T20:41:48.000Z",
    "s": "Tottenham manager Roberto De Zerbi questions VAR's decision not to award his side a penalty for Bradley Barcola's challenge on Destiny Udogie following their 2-1 Premier League defeat at Liverpool.",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "James Maddison claims Spurs denied clear penalty at Anfield as SNF panel agree",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/video/13625936/james-maddison-claims-spurs-denied-clear-penalty-at-anfield-jamie-redknapp-its-a-penalty",
+   "iso": "2026-12-19T20:37:17.000Z",
+   "s": "James Maddison claimed that Tottenham Hotspur were denied a clear penalty for a foul on Destiny Udogie by Liverpools Bradley Barcola. in Spurs 2-1 defeat at Anfield in the Premier League.",
    "tag": "TRUSTED"
   },
   {
@@ -175,28 +183,20 @@
    "tag": "TRUSTED"
   },
   {
+   "h": "Real Madrid on alert as Szoboszlai ‘rocked’ by Liverpool situation under Iraola",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/real-madrid-alert-dominik-szoboszlai-liverpool",
+   "iso": "2026-12-19T13:12:07.000Z",
+   "s": "Dominik Szoboszlai&#039;s situation at Liverpool has Real Madrid on alert 👀",
+   "tag": "RUMOUR"
+  },
+  {
    "h": "Watkins attracting Premier League interest - Sunday's gossip",
    "src": "BBC Sport",
    "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgw7pg9p0o",
    "iso": "2026-12-19T12:48:00.000Z",
    "s": "Ollie Watkins might be handed a route back to the Premier League, Manchester United are assessing left-back options, Dominik Szoboszlai is considering his Liverpool future, plus more.",
    "tag": "TRUSTED"
-  },
-  {
-   "h": "Liverpool match-winner Cody Gakpo makes Tottenham pay again after transfer miss",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/cody-gakpo-tottenham-pay-transfer-miss-liverpool-match-winner",
-   "iso": "2026-12-19T11:43:00.000Z",
-   "s": "For all the focus there had been on left-backs heading into the game as Andy Robertson returned to Anfield, it was a left winger who decided it.",
-   "tag": "RUMOUR"
-  },
-  {
-   "h": "16 Conclusions from Liverpool 2-1 Spurs: Gakpo embarrasses £190m strikers (and £160m right-backs)",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/16-conclusions-liverpool-spurs-gakpo-solanke-isak",
-   "iso": "2026-12-19T10:29:58.000Z",
-   "s": "The difference-maker between Liverpool and Spurs was inevitable - and somehow neither of the &#163;190m worth of struggling strikers who started.",
-   "tag": "RUMOUR"
   }
  ],
  "inj": [
@@ -213,20 +213,6 @@
    "url": "https://www.liverpoolfc.com/news/liverpool-v-tottenham-hotspur-team-news-dec-2026",
    "iso": "2026-12-18T18:09:26.000Z",
    "s": "Andoni Iraola revealed it is 'going to be difficult' for Virgil van Dijk to feature against Tottenham Hotspur in the Premier League – but refused to rule out the centre-back completely."
-  },
-  {
-   "h": "Frimpong ruled out with hamstring injury",
-   "src": "Premier League",
-   "url": "https://www.premierleague.com/ar/news/4387111/frimpong-ruled-out-with-hamstring-injury",
-   "iso": "2026-12-18T17:45:03.000Z",
-   "s": "!Image 23 هالاند يُكمل قائمة الأندية التي سجل أمامها في الدوري الإنجليزي الممتاز بهدفه في شباك هال سيتي!Image 24 هالاند يصبح الأسرع في الوصول إلى 150 مساهمة تهديفية في تاريخ الدوري الإنجليزي الممتاز!Image 25 غيابان في صفوف أستون فيلا قبل مواجهة تشيلسي.. وإيمري يؤكدجلاسنر يقدّم تحديثًا عن إصابات فورست!Image 26 أرتيتا يستعد لقمة الأحد أمام مانشستر يونايتد!Image 27 فرانك يؤكد غياب لاعبَين بسبب الإصابة، ويقدّم تحديثًا..."
-  },
-  {
-   "h": "Virgil van Dijk and Ryan Gravenberch injury update",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/virgil-van-dijk-and-ryan-gravenberch-injury-update",
-   "iso": "2026-12-18T14:01:55.000Z",
-   "s": "Virgil van Dijk is a major doubt for Liverpool's Premier League meeting with Tottenham Hotspur on Saturday and Ryan Gravenberch has been ruled out."
   }
  ],
  "fix": [

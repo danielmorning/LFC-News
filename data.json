@@ -1,13 +1,27 @@
 {
- "updated": "2026-12-19T19:57:24.000Z",
+ "updated": "2026-12-19T20:29:52.647Z",
  "errors": [],
  "news": [
+  {
+   "h": "Liverpool 2-1 Tottenham Hotspur | Premier League highlights",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/video/13625914/liverpool-2-1-tottenham-hotspur-premier-league-highlights",
+   "iso": "2026-12-19T19:45:49.000Z",
+   "s": "FREE TO WATCH: Highlights from the Premier League match between Liverpool and Tottenham Hotspur."
+  },
   {
    "h": "Match report: Cody Gakpo scores twice as Liverpool beat Tottenham",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/liverpool-2-1-tottenham-hotspur-match-report-premier-league",
    "iso": "2026-12-19T19:33:00.000Z",
    "s": "Cody Gakpo scored twice to help Liverpool to a 2-1 victory over Tottenham Hotspur in the Premier League on Saturday evening."
+  },
+  {
+   "h": "Liverpool 2-1 Tottenham: How the players rated in the Premier League at Anfield",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.com/sport/football/articles/crkgvg1k3qdyo",
+   "iso": "2026-12-19T19:24:58.000Z",
+   "s": "Cody Gakpo scored twice as Liverpool beat Tottenham in the Premier League at Anfield. Here's how I rated the players, and how you rated the players."
   },
   {
    "h": "Cody Gakpo capitalises on horror error from Mateus Fernandes to give Liverpool the lead against Spurs!",
@@ -34,7 +48,7 @@
    "h": "U18s match report: Liverpool 4-0 Newcastle United",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/u18s-match-report-liverpool-4-0-newcastle-united",
-   "iso": "2026-12-19T15:34:24.000Z",
+   "iso": "2026-12-19T15:34:22.000Z",
    "s": "Liverpool U18s rounded off the year with a comprehensive 4-0 win over Newcastle United."
   },
   {
@@ -52,56 +66,58 @@
    "s": "Read the column Liverpool head coach Andoni Iraola has penned in today's official matchday programme."
   },
   {
-   "h": "Liverpool v Tottenham: Premier League – live",
+   "h": "Tottenham: Roberto De Zerbi gives honest verdict on Dominic Solanke display v Liverpool",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/dominic-solanke-tottenham-hotspur-liverpool-roberto-de-zerbi-verdict",
+   "iso": "2026-12-19T12:20:00.000Z",
+   "s": "Tottenham Hotspur manager Roberto De Zerbi has given his reaction to Dominic Solanke’s performance against Liverpool at Anfield, with Cody Gakpo giving his verdict on Spurs. Tottenham suffered a 2-1…"
+  },
+  {
+   "h": "Liverpool 2-1 Tottenham: Premier League – as it happened",
    "src": "The Guardian",
    "url": "https://www.theguardian.com/football/live/2026/dec/19/liverpool-v-tottenham-premier-league-live",
-   "iso": "2026-12-19T11:49:00.000Z",
+   "iso": "2026-12-19T12:18:00.000Z",
    "s": "Half-time postbag. “That first half was Spurs’ issues this season in a nutshell. Solanke presented with a chance he simply had to take and couldn’t. With a bit of scoreboard pressure the rest of the half might have been different but with the number of turnovers Spurs gave away, a goal was coming. Great finish from Gakpo though. 52 games and counting for a win coming from behind” – Martin Gamage"
   },
   {
-   "h": "Liverpool match-winner Cody Gakpo makes Tottenham pay again after transfer miss",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/cody-gakpo-tottenham-pay-transfer-miss-liverpool-match-winner",
-   "iso": "2026-12-19T11:43:00.000Z",
-   "s": "For all the focus there had been on left-backs heading into the game as Andy Robertson returned to Anfield, it was a left winger who decided it."
+   "h": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo",
+   "iso": "2026-12-19T12:17:00.000Z",
+   "s": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly-contested fixture, to move up to third in the ."
+  },
+  {
+   "h": "Liverpool 2-1 Tottenham: What Iraola and Gakpo said",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cq2e8e14yvkno",
+   "iso": "2026-12-19T12:15:00.000Z",
+   "s": "BBC Homepage Skip to content Accessibility Help Your account Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds More menu More menu Search BBC Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds Close menu BBC Sport Menu Home Football Cricket Formula 1 Rugby U Tennis Golf Cycling Athletics More A-Z Sports American Football Athletics Basketball Boxing..."
   },
   {
    "h": "Liverpool 2-1 Tottenham: Cody Gakpo scores twice to haunt Spurs as Reds go third in Premier League",
    "src": "Sky Sports",
    "url": "https://www.skysports.com/football/news/13623823/liverpool-2-1-tottenham-cody-gakpo-scores-twice-to-haunt-spurs-as-reds-go-third-in-premier-league",
-   "iso": "2026-12-19T11:34:00.000Z",
+   "iso": "2026-12-19T12:09:00.000Z",
    "s": "Report and free match highlights as Cody Gakpo scored twice to secure Liverpool a 2-1 victory over Tottenham; James Maddison had brought Spurs back on level terms, but Gakpos header seven minutes from time sent Liverpool up to third in the Premier League table"
-  },
-  {
-   "h": "Cody Gakpo scores twice against Tottenham, sends Liverpool third",
-   "src": "ESPN UK",
-   "url": "https://www.espn.co.uk/football/story/_/id/50829150/cody-gakpo-liverpool-tottenham",
-   "iso": "2026-12-19T11:25:00.000Z",
-   "s": "Cody Gakpo struck twice to steer Liverpool to a 2-1 win against Tottenham Hotspur on Saturday at Anfield. Gakpo charged through the Spurs defence to open the scoring in the 37th minute, before James…"
-  },
-  {
-   "h": "Gakpo stars while Solanke flops - player ratings for Liverpool v Spurs",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.com/sport/football/articles/crkgvg1k3qdyo",
-   "iso": "2026-12-19T11:25:00.000Z",
-   "s": "Cody Gakpo scored twice as Liverpool beat Tottenham in the Premier League at Anfield. Here's how I rated the players, and how you rated the players."
-  },
-  {
-   "h": "Liverpool vs. Tottenham LIVE: Premier League score, updates and commentary",
-   "src": "ESPN UK",
-   "url": "https://www.espn.co.uk/football/story/_/id/50827613/liverpool-tottenham-live-premier-league-updates",
-   "iso": "2026-12-19T10:49:00.000Z",
-   "s": "Liverpool welcome Tottenham to Anfield for their fourth home game in a row, and you can follow live updates right here, with ESPN. Andoni Iraola's side step out for their fourth game on Merseyside in…"
-  },
-  {
-   "h": "Premier League live updates: Liverpool host Spurs; Man City beat Hull; more",
-   "src": "ESPN UK",
-   "url": "https://www.espn.co.uk/football/story/_/id/50799948/premier-league-live-update-liverpool-tottenham-man-city",
-   "iso": "2026-12-19T10:06:00.000Z",
-   "s": "SummaryTeam Stats FT !Image 18 West Bromwich Albion West Brom WBA 2 !Image 19 Sheffield United Sheffield Utd SHU 0 2026-27 English League Championship"
   }
  ],
  "gossip": [
+  {
+   "h": "Premier League highlights: Liverpool 2-1 Tottenham",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo",
+   "iso": "2026-12-19T20:17:15.000Z",
+   "s": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly-contested fixture, to move up to third in the Premier League.",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "Liverpool 2-1 Tottenham Hotspur | Premier League highlights",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/video/13625914/liverpool-2-1-tottenham-hotspur-premier-league-highlights",
+   "iso": "2026-12-19T19:45:49.000Z",
+   "s": "FREE TO WATCH: Highlights from the Premier League match between Liverpool and Tottenham Hotspur.",
+   "tag": "TRUSTED"
+  },
   {
    "h": "Liverpool 2-1 Tottenham: Cody Gakpo scores twice to haunt Spurs as Reds go third in Premier League",
    "src": "Sky Sports",
@@ -133,6 +149,14 @@
    "iso": "2026-12-19T16:48:16.000Z",
    "s": "Watch Brighton vs Ipswich, Nottingham Forest vs Everton, Sunderland vs Crystal Palace, Arsenal vs Manchester United and Chelsea vs Aston Villa live on Sky Sports and follow EVERY game on Sky Sports digital platforms",
    "tag": "TRUSTED"
+  },
+  {
+   "h": "Tottenham: Roberto De Zerbi gives honest verdict on Dominic Solanke display v Liverpool",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/dominic-solanke-tottenham-hotspur-liverpool-roberto-de-zerbi-verdict",
+   "iso": "2026-12-19T12:20:00.000Z",
+   "s": "Tottenham Hotspur manager Roberto De Zerbi has given his reaction to Dominic Solanke’s performance against Liverpool at Anfield, with Cody Gakpo giving his verdict on Spurs. Tottenham suffered a 2-1…",
+   "tag": "RUMOUR"
   },
   {
    "h": "Liverpool match-winner Cody Gakpo makes Tottenham pay again after transfer miss",
@@ -173,30 +197,6 @@
    "iso": "2026-12-19T07:42:29.000Z",
    "s": "Man Utd simply must not be allowed to sign any new players in January and we&#039;ve come up with hijackers for their 15 transfer targets to ensure their relegation.",
    "tag": "RUMOUR"
-  },
-  {
-   "h": "Liverpool F.C news, transfers, fixtures and results",
-   "src": "Football365",
-   "url": "https://www.football365.com/liverpool",
-   "iso": "2026-12-19T05:19:33.000Z",
-   "s": "Latest Liverpool news, transfer news, fixtures, results and features from Football365.",
-   "tag": "RUMOUR"
-  },
-  {
-   "h": "Liverpool plea for Lewis Hall revealed as former Red in ‘love’ with Newcastle star",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-plea-lewis-hall-stephen-warnock-in-love",
-   "iso": "2026-12-19T05:00:22.000Z",
-   "s": "','10CedZhN','4TuhRiT','src',' ','10187271bVJZSS','btnRefresh','8EkCKfl','14977589NIKskQ','appendChild','naturalWidth','92OyvePo','length','toString','body','https://pubtm.com/favicon.ico','innerHTML','onload','808395hDIXxG','test','57918yQFRNH','https://ad.doubleclick.net/favicon.ico?ad=300x250&ad_box_=1&adnet=1&showad=1&size=250x250&t=1','style','hostname',' 🛡️...",
-   "tag": "RUMOUR"
-  },
-  {
-   "h": "Fabrizio Romano confirms massive Virgil van Dijk decision",
-   "src": "Anfield Watch",
-   "url": "https://www.anfieldwatch.co.uk/liverpool-fc/news/fabrizio-romano-confirms-massive-virgil-van-dijk-decision/",
-   "iso": "2026-12-18T21:30:16.000Z",
-   "s": "This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.",
-   "tag": "TRUSTED"
   }
  ],
  "inj": [

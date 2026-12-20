@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:29:33.768Z",
+ "updated": "2026-12-20T06:05:29.518Z",
  "errors": [],
  "news": [
   {
@@ -17,11 +17,25 @@
    "s": "Andoni Iraola believed Liverpool were fully deserving of their hard-fought victory over Tottenham Hotspur on Saturday evening."
   },
   {
+   "h": "Real Madrid on alert as Szoboszlai ‘rocked’ by Liverpool situation under Iraola",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/real-madrid-alert-dominik-szoboszlai-liverpool",
+   "iso": "2026-12-19T22:57:32.000Z",
+   "s": "Dominik Szoboszlai&#039;s situation at Liverpool has Real Madrid on alert 👀"
+  },
+  {
    "h": "Tottenham analysis: Spurs crying out for a goalscorer and a penalty after 2-1 defeat at Liverpool",
    "src": "BBC Sport",
    "url": "https://www.bbc.com/sport/football/articles/c98r7r2m84n4o",
    "iso": "2026-12-19T22:40:02.000Z",
    "s": "Tottenham Hotspur desperately need a goalscorer, with Dominic Solanke missing a sitter in the defeat at Liverpool and penalties proving elusive."
+  },
+  {
+   "h": "16 Conclusions from Liverpool 2-1 Spurs: Gakpo embarrasses £190m strikers (and £160m right-backs)",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/16-conclusions-liverpool-spurs-gakpo-solanke-isak",
+   "iso": "2026-12-19T22:20:52.000Z",
+   "s": "The difference-maker between Liverpool and Spurs was inevitable - and somehow neither of the £190m worth of struggling strikers who started."
   },
   {
    "h": "Match report: Cody Gakpo scores twice as Liverpool beat Tottenham",
@@ -36,6 +50,13 @@
    "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-tottenham-hotspur",
    "iso": "2026-12-19T22:13:52.000Z",
    "s": "Liverpool make seven changes for tonight’s visit of Tottenham Hotspur to Anfield."
+  },
+  {
+   "h": "Liverpool match-winner Cody Gakpo makes Tottenham pay again after transfer miss",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/cody-gakpo-tottenham-pay-transfer-miss-liverpool-match-winner",
+   "iso": "2026-12-19T21:09:36.000Z",
+   "s": "For all the focus there had been on left-backs heading into the game as Andy Robertson returned to Anfield, it was a left winger who decided it."
   },
   {
    "h": "Emirates FA Cup Round 3 - Nottingham Forest v Liverpool",
@@ -78,27 +99,6 @@
    "url": "https://www.bbc.co.uk/sport/football/articles/crkgvg1k3qdyo",
    "iso": "2026-12-19T19:24:58.000Z",
    "s": "How Liverpool and Tottenham's players rated in their Premier League match at Anfield."
-  },
-  {
-   "h": "Cody Gakpo restores Liverpool's lead against Spurs with second goal of the game!",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/video/13625903/goal-c-gakpo-83-liverpool-2-1-tottenham-hotspur",
-   "iso": "2026-12-19T19:20:58.000Z",
-   "s": "Cody Gakpo restores Liverpools lead against Spurs with second goal of the game!"
-  },
-  {
-   "h": "Vote: Liverpool's Carlsberg Player of the Match against Tottenham",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/vote-liverpool-player-of-the-match-tottenham",
-   "iso": "2026-12-19T17:15:51.000Z",
-   "s": "Standard Chartered Official Partner of LFC!Image 5: Standard Chartered Official Club Partner to Liverpool Football Club"
-  },
-  {
-   "h": "Spurs should have been given a penalty in Liverpool defeat - Hart",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/videos/c68j4jn3m7jjo",
-   "iso": "2026-12-19T16:00:00.000Z",
-   "s": "Match of the Day pundits Joe Hart and Dion Dublin believe Bradley Barcola's slight contact on Destiny Udogie was enough to warrant a penalty, due to the speed at which the Tottenham defender was moving when he was brought down during his side's 2-1 defeat to Liverpool in the Premier League."
   }
  ],
  "gossip": [
@@ -213,6 +213,13 @@
    "url": "https://www.liverpoolfc.com/news/liverpool-v-tottenham-hotspur-team-news-dec-2026",
    "iso": "2026-12-18T18:09:26.000Z",
    "s": "Andoni Iraola revealed it is 'going to be difficult' for Virgil van Dijk to feature against Tottenham Hotspur in the Premier League – but refused to rule out the centre-back completely."
+  },
+  {
+   "h": "Virgil van Dijk and Ryan Gravenberch injury update",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/virgil-van-dijk-and-ryan-gravenberch-injury-update",
+   "iso": "2026-12-18T14:01:55.000Z",
+   "s": "Virgil van Dijk is a major doubt for Liverpool's Premier League meeting with Tottenham Hotspur on Saturday and Ryan Gravenberch has been ruled out."
   }
  ],
  "fix": [

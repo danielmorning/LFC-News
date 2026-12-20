@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T01:42:20.638Z",
+ "updated": "2026-12-20T02:32:50.429Z",
  "errors": [],
  "news": [
   {
@@ -45,13 +45,6 @@
    "s": "Menu Search Log in • 2026/27 Premier League Matchday Hospitality On Sale Now • UEFA Champions League, League Phase Hospitality on sale now • 2026/27 LFC Legends Fixture Hospitality On Sale Now • 2026/27 Premier League Matchday Hospitality On Sale Now • UEFA Champions League, League Phase Hospitality on sale now • 2026/27 LFC Legends Fixture Hospitality On Sale Now Standard Chartered Official Partner of LFC Back..."
   },
   {
-   "h": "Liverpool 2-1 Tottenham Hotspur: Andoni Iraola post-match interview",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/videos/c60mdmy8lv92o",
-   "iso": "2026-12-19T20:29:47.000Z",
-   "s": "Andoni Iraola reacts to his Liverpool side's 2-1 win over Tottenham in an \"open and entertaining\" contest at Anfield."
-  },
-  {
    "h": "Cody Gakpo: A very important win for us - we're going in the right direction",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/cody-gakpo-tottenham-hotspur-reaction-premier-league",
@@ -75,7 +68,7 @@
   {
    "h": "Liverpool 2-1 Tottenham: What Andoni Iraola said",
    "src": "BBC Sport",
-   "url": "https://www.bbc.com/sport/football/articles/cq2e8e14yvkno?xtor",
+   "url": "https://www.bbc.com/sport/football/articles/cq2e8e14yvkno",
    "iso": "2026-12-19T20:15:07.000Z",
    "s": "BBC Homepage Skip to content Accessibility Help Your account Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live More menu More menu Search BBC Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live Close menu BBC Sport Menu Home Football Cricket Formula 1 Rugby U Tennis Golf Cycling Athletics More A-Z Sports American Football Athletics Basketball..."
   },
@@ -99,6 +92,13 @@
    "url": "https://www.liverpoolfc.com/news/vote-liverpool-player-of-the-match-tottenham",
    "iso": "2026-12-19T17:15:51.000Z",
    "s": "Standard Chartered Official Partner of LFC!Image 5: Standard Chartered Official Club Partner to Liverpool Football Club"
+  },
+  {
+   "h": "Spurs should have been given a penalty in Liverpool defeat - Hart",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/videos/c68j4jn3m7jjo",
+   "iso": "2026-12-19T16:00:00.000Z",
+   "s": "Match of the Day pundits Joe Hart and Dion Dublin believe Bradley Barcola's slight contact on Destiny Udogie was enough to warrant a penalty, due to the speed at which the Tottenham defender was moving when he was brought down during his side's 2-1 defeat to Liverpool in the Premier League."
   }
  ],
  "gossip": [
@@ -106,7 +106,7 @@
    "h": "Liverpool 2-1 Tottenham: Cody Gakpo scores twice to haunt Spurs as Reds go third in Premier League",
    "src": "Sky Sports",
    "url": "https://www.skysports.com/football/news/13623823/liverpool-2-1-tottenham-cody-gakpo-scores-twice-to-haunt-spurs-as-reds-go-third-in-premier-league",
-   "iso": "2026-12-20T01:37:55.000Z",
+   "iso": "2026-12-20T02:03:57.000Z",
    "s": "Report and free match highlights as Cody Gakpo scored twice to secure Liverpool a 2-1 victory over Tottenham; James Maddison had brought Spurs back on level terms, but Gakpos header seven minutes from time sent Liverpool up to third in the Premier League table",
    "tag": "TRUSTED"
   },
@@ -130,7 +130,7 @@
    "h": "Real Madrid on alert as Szoboszlai ‘rocked’ by Liverpool situation under Iraola",
    "src": "Football365",
    "url": "https://www.football365.com/news/real-madrid-alert-dominik-szoboszlai-liverpool",
-   "iso": "2026-12-19T23:10:50.000Z",
+   "iso": "2026-12-19T23:55:13.000Z",
    "s": "Dominik Szoboszlai&#039;s situation at Liverpool has Real Madrid on alert 👀",
    "tag": "RUMOUR"
   },

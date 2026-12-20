@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T04:33:04.429Z",
+ "updated": "2026-12-20T05:29:33.768Z",
  "errors": [],
  "news": [
   {
@@ -8,13 +8,6 @@
    "url": "https://www.liverpoolfc.com/news/revealed-liverpools-carlsberg-player-of-the-match-against-tottenham-hotspur",
    "iso": "2026-12-20T01:13:32.000Z",
    "s": "Cody Gakpo earned his second Carlsberg Player of the Match award in the 2026-27 season on Saturday."
-  },
-  {
-   "h": "Jamie Redknapp and Daniel Sturridge heap praise on young Liverpool star Trey Nyoni",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/video/13625930/jamie-redknapp-and-daniel-sturridge-heap-praise-on-young-liverpool-star-trey-nyoni",
-   "iso": "2026-12-19T23:42:52.000Z",
-   "s": "Following Liverpools 2-1 win over Tottenham Hotspur, Jamie Redknapp and Daniel Sturridge heap praise on young Liverpool star Trey Nyoni."
   },
   {
    "h": "Andoni Iraola press conference: 'Deserved' win over Spurs, Gakpo impact, Szoboszlai and more",
@@ -87,6 +80,13 @@
    "s": "How Liverpool and Tottenham's players rated in their Premier League match at Anfield."
   },
   {
+   "h": "Cody Gakpo restores Liverpool's lead against Spurs with second goal of the game!",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/video/13625903/goal-c-gakpo-83-liverpool-2-1-tottenham-hotspur",
+   "iso": "2026-12-19T19:20:58.000Z",
+   "s": "Cody Gakpo restores Liverpools lead against Spurs with second goal of the game!"
+  },
+  {
    "h": "Vote: Liverpool's Carlsberg Player of the Match against Tottenham",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/vote-liverpool-player-of-the-match-tottenham",
@@ -106,7 +106,7 @@
    "h": "Liverpool 2-1 Tottenham: Cody Gakpo scores twice to haunt Spurs as Reds go third in Premier League",
    "src": "Sky Sports",
    "url": "https://www.skysports.com/football/news/13623823/liverpool-2-1-tottenham-cody-gakpo-scores-twice-to-haunt-spurs-as-reds-go-third-in-premier-league",
-   "iso": "2026-12-20T03:07:55.000Z",
+   "iso": "2026-12-20T05:08:16.000Z",
    "s": "Report and free match highlights as Cody Gakpo scored twice to secure Liverpool a 2-1 victory over Tottenham; James Maddison had brought Spurs back on level terms, but Gakpos header seven minutes from time sent Liverpool up to third in the Premier League table",
    "tag": "TRUSTED"
   },
@@ -119,11 +119,27 @@
    "tag": "TRUSTED"
   },
   {
+   "h": "Match of the Day analysis: Joe Hart explains why Tottenham should have been given a penalty against Liverpool",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cwj0506z0l0ro",
+   "iso": "2026-12-20T00:01:10.000Z",
+   "s": "Match of the Day pundits Joe Hart and Dion Dublin believe Bradley Barcola's slight contact on Destiny Udogie was enough to warrant a penalty for Tottenham during his side's 2-1 defeat to Liverpool in the Premier League.",
+   "tag": "TRUSTED"
+  },
+  {
    "h": "Real Madrid on alert as Szoboszlai ‘rocked’ by Liverpool situation under Iraola",
    "src": "Football365",
    "url": "https://www.football365.com/news/real-madrid-alert-dominik-szoboszlai-liverpool",
-   "iso": "2026-12-19T23:55:13.000Z",
+   "iso": "2026-12-19T22:57:32.000Z",
    "s": "Dominik Szoboszlai&#039;s situation at Liverpool has Real Madrid on alert 👀",
+   "tag": "RUMOUR"
+  },
+  {
+   "h": "16 Conclusions from Liverpool 2-1 Spurs: Gakpo embarrasses £190m strikers (and £160m right-backs)",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/16-conclusions-liverpool-spurs-gakpo-solanke-isak",
+   "iso": "2026-12-19T22:20:52.000Z",
+   "s": "The difference-maker between Liverpool and Spurs was inevitable - and somehow neither of the £190m worth of struggling strikers who started.",
    "tag": "RUMOUR"
   },
   {
@@ -180,22 +196,6 @@
    "url": "https://www.skysports.com/football/video/13625914/liverpool-2-1-tottenham-hotspur-premier-league-highlights",
    "iso": "2026-12-19T19:45:49.000Z",
    "s": "FREE TO WATCH: Highlights from the Premier League match between Liverpool and Tottenham Hotspur.",
-   "tag": "TRUSTED"
-  },
-  {
-   "h": "Liverpool 2-1 Tottenham: How the players rated in the Premier League at Anfield",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/articles/crkgvg1k3qdyo",
-   "iso": "2026-12-19T19:24:58.000Z",
-   "s": "How Liverpool and Tottenham's players rated in their Premier League match at Anfield.",
-   "tag": "TRUSTED"
-  },
-  {
-   "h": "Premier League predictions & Jones Knows' best bets: Liverpool vs Tottenham, Arsenal vs Manchester United and more!",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/13624095/premier-league-predictions-and-jones-knows-best-bets-liverpool-vs-tottenham-arsenal-vs-manchester-united-and-more",
-   "iso": "2026-12-19T16:51:51.000Z",
-   "s": "Watch Brighton vs Ipswich, Nottingham Forest vs Everton, Sunderland vs Crystal Palace, Arsenal vs Manchester United and Chelsea vs Aston Villa live on Sky Sports and follow EVERY game on Sky Sports digital platforms",
    "tag": "TRUSTED"
   }
  ],

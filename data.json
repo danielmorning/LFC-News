@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T22:39:53.146Z",
+ "updated": "2026-12-20T23:34:02.091Z",
  "errors": [],
  "news": [
   {
@@ -17,18 +17,18 @@
    "s": "Get the latest Liverpool news, transfer rumours, match reports and press conference updates from Football365."
   },
   {
-   "h": "Real Madrid on alert as Szoboszlai ‘rocked’ by Liverpool situation under Iraola",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/real-madrid-alert-dominik-szoboszlai-liverpool",
-   "iso": "2026-12-20T18:09:37.000Z",
-   "s": "Dominik Szoboszlai&#039;s situation at Liverpool has Real Madrid on alert 👀"
-  },
-  {
    "h": "Liverpool F.C news, transfers, fixtures and results",
    "src": "Football365",
    "url": "https://www.football365.com/liverpool",
    "iso": "2026-12-20T15:47:28.000Z",
    "s": "Latest Liverpool news, transfer news, fixtures, results and features from Football365."
+  },
+  {
+   "h": "Transfer news: Federico Chiesa to leave Liverpool in January as Spurs outcast Richarlison nears move to Turkey - Paper Talk",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/transfer-paper-talk/13626330/transfer-news-federico-chiesa-to-leave-liverpool-in-january-as-spurs-outcast-richarlison-nears-move-to-turkey-paper-talk",
+   "iso": "2026-12-20T15:01:00.000Z",
+   "s": "Plus: Andoni Iraola says there is no doubt that Liverpool want to keep Rio Ngumoha; Man United star Bryan Mbeumo could be set for an injury lay-off; Bournemouth star Alex Scott remains on Chelseas…"
   },
   {
    "h": "Historical quirk revealed about Hugo Ekitike's first six Liverpool goals",
@@ -52,6 +52,20 @@
    "s": "Our official podcast brings you reaction and analysis from Anfield after Liverpool’s 2-1 defeat of Tottenham Hotspur."
   },
   {
+   "h": "Liverpool match-winner Cody Gakpo makes Tottenham pay again after transfer miss",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/cody-gakpo-tottenham-pay-transfer-miss-liverpool-match-winner",
+   "iso": "2026-12-20T11:15:00.000Z",
+   "s": "For all the focus there had been on left-backs heading into the game as Andy Robertson returned to Anfield, it was a left winger who decided it."
+  },
+  {
+   "h": "Arsenal now leading Liverpool for £84m star with January transfer to be approved on one condition",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/arsenal-now-leading-liverpool-84m-star-club-decide-sell-january-one-condition",
+   "iso": "2026-12-20T11:12:08.000Z",
+   "s": "Arsenal are reportedly ahead of Liverpool in the race to sign Porto star Victor Froholdt, with a January transfer on the cards. 20-year-old Froholdt has been sporadically linked with a potential…"
+  },
+  {
    "h": "Why Milos Kerkez was left feeling 'proud' after Liverpool's win over Spurs",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/why-milos-kerkez-was-left-feeling-proud-after-liverpool-win-over-spurs",
@@ -66,25 +80,11 @@
    "s": "&#039;There&#039;s a f***ing reason&#039; PSG sold Bradley Barcola, but VAR has been tipped to win Liverpool the Premier League... 👀"
   },
   {
-   "h": "16 Conclusions from Liverpool 2-1 Spurs: Gakpo embarrasses £190m strikers (and £160m right-backs)",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/16-conclusions-liverpool-spurs-gakpo-solanke-isak",
-   "iso": "2026-12-20T08:41:29.000Z",
-   "s": "The difference-maker between Liverpool and Spurs was inevitable - and somehow neither of the £190m worth of struggling strikers who started."
-  },
-  {
    "h": "Real Madrid interest in Trey Nyoni revealed as Iraola confirms his Liverpool decision",
    "src": "Football365",
    "url": "https://www.football365.com/news/real-madrid-interest-trey-nyoni-liverpool-andoni-iraola",
-   "iso": "2026-12-20T06:53:46.000Z",
+   "iso": "2026-12-20T07:48:00.000Z",
    "s": "Real Madrid interest in thriving Liverpool man Trey Nyoni during the summer has been revealed by an insider X account, with Andoni Iraola confirming why he didn’t let him go."
-  },
-  {
-   "h": "Arsenal now leading Liverpool for &#163;84m star with January transfer to be approved on one condition",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/arsenal-now-leading-liverpool-84m-star-club-decide-sell-january-one-condition",
-   "iso": "2026-12-20T03:06:00.000Z",
-   "s": "Arsenal are reportedly ahead of Liverpool in the race to sign Porto star Victor Froholdt, with a January transfer on the cards. 20-year-old Froholdt has been sporadically linked with a potential…"
   },
   {
    "h": "Transfer rumors, news: Real Madrid eye Liverpool's Szoboszlai",
@@ -103,12 +103,12 @@
  ],
  "gossip": [
   {
-   "h": "Real Madrid on alert as Szoboszlai ‘rocked’ by Liverpool situation under Iraola",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/real-madrid-alert-dominik-szoboszlai-liverpool",
-   "iso": "2026-12-20T18:09:37.000Z",
-   "s": "Dominik Szoboszlai&#039;s situation at Liverpool has Real Madrid on alert 👀",
-   "tag": "RUMOUR"
+   "h": "Transfer news: Federico Chiesa to leave Liverpool in January as Spurs outcast Richarlison nears move to Turkey - Paper Talk",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/transfer-paper-talk/13626330/transfer-news-federico-chiesa-to-leave-liverpool-in-january-as-spurs-outcast-richarlison-nears-move-to-turkey-paper-talk",
+   "iso": "2026-12-20T15:01:00.000Z",
+   "s": "Plus: Andoni Iraola says there is no doubt that Liverpool want to keep Rio Ngumoha; Man United star Bryan Mbeumo could be set for an injury lay-off; Bournemouth star Alex Scott remains on Chelseas…",
+   "tag": "TRUSTED"
   },
   {
    "h": "Fabrizio Romano: Liverpool have held talks over move for midfielder",
@@ -127,22 +127,6 @@
    "tag": "RUMOUR"
   },
   {
-   "h": "16 Conclusions from Liverpool 2-1 Spurs: Gakpo embarrasses £190m strikers (and £160m right-backs)",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/16-conclusions-liverpool-spurs-gakpo-solanke-isak",
-   "iso": "2026-12-20T08:41:29.000Z",
-   "s": "The difference-maker between Liverpool and Spurs was inevitable - and somehow neither of the £190m worth of struggling strikers who started.",
-   "tag": "RUMOUR"
-  },
-  {
-   "h": "Real Madrid interest in Trey Nyoni revealed as Iraola confirms his Liverpool decision",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/real-madrid-interest-trey-nyoni-liverpool-andoni-iraola",
-   "iso": "2026-12-20T06:53:46.000Z",
-   "s": "Real Madrid interest in thriving Liverpool man Trey Nyoni during the summer has been revealed by an insider X account, with Andoni Iraola confirming why he didn’t let him go.",
-   "tag": "RUMOUR"
-  },
-  {
    "h": "Arsenal now leading Liverpool for &#163;84m star with January transfer to be approved on one condition",
    "src": "Football365",
    "url": "https://www.football365.com/news/arsenal-now-leading-liverpool-84m-star-club-decide-sell-january-one-condition",
@@ -155,7 +139,7 @@
    "src": "ESPN UK",
    "url": "https://www.espn.co.uk/football/story/_/id/50836323/transfer-rumors-news-real-madrid-liverpool-szoboszlai",
    "iso": "2026-12-20T02:00:00.000Z",
-   "s": "SummaryTeam Stats FT !Image 1 West Bromwich Albion West Brom WBA 2 !Image 2 Sheffield United Sheffield Utd SHU 0 2026-27 English League Championship",
+   "s": "Liverpool midfielder Dominik Szoboszlai is a target for Bayern Munich and Real Madrid. Transfer Talk has the latest.",
    "tag": "TRUSTED"
   },
   {
@@ -175,20 +159,12 @@
    "tag": "TRUSTED"
   },
   {
-   "h": "Cody Gakpo capitalises on horror error from Mateus Fernandes to give Liverpool the lead against Spurs!",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/video/13625868/goal-c-gakpo-37-liverpool-1-0-tottenham-hotspur",
-   "iso": "2026-12-19T21:37:28.000Z",
-   "s": "Cody Gakpo capitalises on a horrible error from Mateus Fernandes in the middle of the park to give Liverpool the lead against Spurs.",
-   "tag": "TRUSTED"
-  },
-  {
-   "h": "Iraola heaps praise on Gakpo after he comes back to haunt Spurs again",
-   "src": "ESPN UK",
-   "url": "https://www.espn.co.uk/football/story/_/id/50830177/cody-gakpo-liverpool-andoni-iraola-spurs",
-   "iso": "2026-12-19T21:15:00.000Z",
-   "s": "SummaryTeam Stats FT !Image 1 West Bromwich Albion West Brom WBA 2 !Image 2 Sheffield United Sheffield Utd SHU 0 2026-27 English League Championship",
-   "tag": "TRUSTED"
+   "h": "16 Conclusions from Liverpool 2-1 Spurs: Gakpo embarrasses £190m strikers (and £160m right-backs)",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/16-conclusions-liverpool-spurs-gakpo-solanke-isak",
+   "iso": "2026-12-19T22:20:52.000Z",
+   "s": "The difference-maker between Liverpool and Spurs was inevitable - and somehow neither of the £190m worth of struggling strikers who started.",
+   "tag": "RUMOUR"
   },
   {
    "h": "Football gossip: Watkins, Balde, Robinson, Veiga, Szoboszlai, Lukaku",
@@ -196,6 +172,30 @@
    "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgw7pg9p0o",
    "iso": "2026-12-19T20:47:37.000Z",
    "s": "Ollie Watkins might be handed a route back to the Premier League, Manchester United are assessing left-back options, Dominik Szoboszlai is considering his Liverpool future, plus more.",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "Liverpool 2-1 Tottenham: Roberto De Zerbi post-match interview",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cvn0d07gz05jo",
+   "iso": "2026-12-19T20:41:48.000Z",
+   "s": "Tottenham manager Roberto De Zerbi questions VAR's decision not to award his side a penalty for Bradley Barcola's challenge on Destiny Udogie following their 2-1 Premier League defeat at Liverpool.",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "James Maddison claims Spurs denied clear penalty at Anfield as SNF panel agree",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/video/13625936/james-maddison-claims-spurs-denied-clear-penalty-at-anfield-jamie-redknapp-its-a-penalty",
+   "iso": "2026-12-19T20:36:43.000Z",
+   "s": "James Maddison claimed that Tottenham Hotspur were denied a clear penalty for a foul on Destiny Udogie by Liverpools Bradley Barcola. in Spurs 2-1 defeat at Anfield in the Premier League.",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "Liverpool 2-1 Tottenham Hotspur: Andoni Iraola post-match interview",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/videos/c60mdmy8lv92o",
+   "iso": "2026-12-19T20:29:47.000Z",
+   "s": "Andoni Iraola reacts to his Liverpool side's 2-1 win over Tottenham in an \"open and entertaining\" contest at Anfield.",
    "tag": "TRUSTED"
   }
  ],
@@ -206,6 +206,13 @@
    "url": "https://www.premierleague.com/ar/news/4392109/newcastle-hit-by-triple-injury-setback-after-defeat-to-liverpool",
    "iso": "2026-12-20T18:05:59.000Z",
    "s": "!Image 23 أخبار فريق يونايتد: مشاركة كونيا واثنين من الأساسيين رهن التقييم!Image 24 أرتيتا يستعيد ذكريات سبع سنوات \"استثنائية\" في قيادة الفريق!Image 25 إيراولا يوضح سبب استبدال سوبوسلاي!Image 26 تشاكا يتعرض لانتكاسة، مع آخر مستجدات خمسة من لاعبي سندرلاند!Image 27 فرانك يؤكد غياب لاعبَين بسبب الإصابة، ويقدّم تحديثًا عن سار!Image 28 هالاند يُكمل قائمة الأندية التي سجل أمامها في الدوري الإنجليزي الممتاز بهدفه في شباك..."
+  },
+  {
+   "h": "Transfer news: Federico Chiesa to leave Liverpool in January as Spurs outcast Richarlison nears move to Turkey - Paper Talk",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/transfer-paper-talk/13626330/transfer-news-federico-chiesa-to-leave-liverpool-in-january-as-spurs-outcast-richarlison-nears-move-to-turkey-paper-talk",
+   "iso": "2026-12-20T15:01:00.000Z",
+   "s": "Plus: Andoni Iraola says there is no doubt that Liverpool want to keep Rio Ngumoha; Man United star Bryan Mbeumo could be set for an injury lay-off; Bournemouth star Alex Scott remains on Chelseas radar; Arsenal discuss whether to pursue a move for Ollie Watkins in January"
   },
   {
    "h": "Team news: Confirmed Liverpool line-up v Tottenham Hotspur",

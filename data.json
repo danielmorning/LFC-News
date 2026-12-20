@@ -1,7 +1,14 @@
 {
- "updated": "2026-12-19T23:53:13.864Z",
+ "updated": "2026-12-20T00:37:02.630Z",
  "errors": [],
  "news": [
+  {
+   "h": "Andoni Iraola press conference: 'Deserved' win over Spurs, Gakpo impact, Szoboszlai and more",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-liverpool-2-1-tottenham-hotspur",
+   "iso": "2026-12-19T23:25:23.000Z",
+   "s": "Andoni Iraola believed Liverpool were fully deserving of their hard-fought victory over Tottenham Hotspur on Saturday evening."
+  },
   {
    "h": "Tottenham analysis: Spurs crying out for a goalscorer and a penalty after 2-1 defeat at Liverpool",
    "src": "BBC Sport",
@@ -38,11 +45,11 @@
    "s": "Menu Search Log in • 2026/27 Premier League Matchday Hospitality On Sale Now • UEFA Champions League, League Phase Hospitality on sale now • 2026/27 LFC Legends Fixture Hospitality On Sale Now • 2026/27 Premier League Matchday Hospitality On Sale Now • UEFA Champions League, League Phase Hospitality on sale now • 2026/27 LFC Legends Fixture Hospitality On Sale Now Standard Chartered Official Partner of LFC Back..."
   },
   {
-   "h": "Andoni Iraola press conference - 19/12/26 - Liverpool FC",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-liverpool-2-1-tottenham-hotspur",
-   "iso": "2026-12-19T20:48:32.000Z",
-   "s": "Andoni Iraola believed Liverpool were fully deserving of their hard-fought victory over Tottenham Hotspur on Saturday evening."
+   "h": "Liverpool 2-1 Tottenham Hotspur: Andoni Iraola post-match interview",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/videos/c60mdmy8lv92o",
+   "iso": "2026-12-19T20:29:47.000Z",
+   "s": "Andoni Iraola reacts to his Liverpool side's 2-1 win over Tottenham in an \"open and entertaining\" contest at Anfield."
   },
   {
    "h": "Cody Gakpo: A very important win for us - we're going in the right direction",
@@ -87,27 +94,28 @@
    "s": "How Liverpool and Tottenham's players rated in their Premier League match at Anfield."
   },
   {
-   "h": "Vote: Liverpool's Carlsberg Player of the Match against Tottenham",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/vote-liverpool-player-of-the-match-tottenham",
-   "iso": "2026-12-19T17:15:51.000Z",
-   "s": "Standard Chartered Official Partner of LFC!Image 5: Standard Chartered Official Club Partner to Liverpool Football Club"
-  },
-  {
-   "h": "U18s match report: Liverpool 4-0 Newcastle United",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/u18s-match-report-liverpool-4-0-newcastle-united",
-   "iso": "2026-12-19T15:34:24.000Z",
-   "s": "Liverpool U18s rounded off the year with a comprehensive 4-0 win over Newcastle United."
+   "h": "Liverpool vs Spurs: Two clubs in transition meet as Andoni Iraola and Roberto De Zerbi try to make their mark",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/news/13625006/liverpool-vs-spurs-two-clubs-in-transition-meet-as-andoni-iraola-and-roberto-de-zerbi-try-to-make-their-mark",
+   "iso": "2026-12-19T17:26:46.000Z",
+   "s": "Does Andoni Iraola still need a midfielder in the January transfer window? How can Roberto De Zerbi fix Spurs misfiring attack? We take a look in the latest Reporters Notebook; watch Liverpool vs Spurs live on Sky Sports from 5pm on Saturday; kick-off 5.30pm"
   }
  ],
  "gossip": [
   {
-   "h": "Liverpool 2-1 Tottenham: Cody Gakpo scores twice to haunt Spurs as Reds go third in Premier League",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/13623823/liverpool-2-1-tottenham-cody-gakpo-scores-twice-to-haunt-spurs-as-reds-go-third-in-premier-league",
-   "iso": "2026-12-19T23:03:47.000Z",
-   "s": "Report and free match highlights as Cody Gakpo scored twice to secure Liverpool a 2-1 victory over Tottenham; James Maddison had brought Spurs back on level terms, but Gakpos header seven minutes from time sent Liverpool up to third in the Premier League table",
+   "h": "Match of the Day analysis: Why Tottenham should have been given a penalty in Liverpool defeat",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/videos/c68j4jn3m7jjo?at_medium",
+   "iso": "2026-12-20T00:02:00.000Z",
+   "s": "Match of the Day pundits Joe Hart and Dion Dublin believe Bradley Barcola's slight contact on Destiny Udogie was enough to warrant a penalty, due to the speed at which the Tottenham defender was moving when he was brought down during his side's 2-1 defeat to Liverpool in the Premier League.",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "Match of the Day analysis: Joe Hart explains why Tottenham should have been given a penalty against Liverpool",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cwj0506z0l0ro?at_medium",
+   "iso": "2026-12-20T00:01:10.000Z",
+   "s": "Match of the Day pundits Joe Hart and Dion Dublin believe Bradley Barcola's slight contact on Destiny Udogie was enough to warrant a penalty for Tottenham during his side's 2-1 defeat to Liverpool in the Premier League.",
    "tag": "TRUSTED"
   },
   {
@@ -124,14 +132,6 @@
    "url": "https://www.bbc.co.uk/sport/football/videos/cvn0d07gz05jo",
    "iso": "2026-12-19T20:41:48.000Z",
    "s": "Tottenham manager Roberto De Zerbi questions VAR's decision not to award his side a penalty for Bradley Barcola's challenge on Destiny Udogie following their 2-1 Premier League defeat at Liverpool.",
-   "tag": "TRUSTED"
-  },
-  {
-   "h": "James Maddison claims Spurs denied clear penalty at Anfield as SNF panel agree",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/video/13625936/james-maddison-claims-spurs-denied-clear-penalty-at-anfield-jamie-redknapp-its-a-penalty",
-   "iso": "2026-12-19T20:37:17.000Z",
-   "s": "James Maddison claimed that Tottenham Hotspur were denied a clear penalty for a foul on Destiny Udogie by Liverpools Bradley Barcola. in Spurs 2-1 defeat at Anfield in the Premier League.",
    "tag": "TRUSTED"
   },
   {
@@ -167,10 +167,18 @@
    "tag": "TRUSTED"
   },
   {
+   "h": "Liverpool vs Spurs: Two clubs in transition meet as Andoni Iraola and Roberto De Zerbi try to make their mark",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/news/13625006/liverpool-vs-spurs-two-clubs-in-transition-meet-as-andoni-iraola-and-roberto-de-zerbi-try-to-make-their-mark",
+   "iso": "2026-12-19T17:26:46.000Z",
+   "s": "Does Andoni Iraola still need a midfielder in the January transfer window? How can Roberto De Zerbi fix Spurs misfiring attack? We take a look in the latest Reporters Notebook; watch Liverpool vs Spurs live on Sky Sports from 5pm on Saturday; kick-off 5.30pm",
+   "tag": "TRUSTED"
+  },
+  {
    "h": "Premier League predictions & Jones Knows' best bets: Liverpool vs Tottenham, Arsenal vs Manchester United and more!",
    "src": "Sky Sports",
    "url": "https://www.skysports.com/football/news/13624095/premier-league-predictions-and-jones-knows-best-bets-liverpool-vs-tottenham-arsenal-vs-manchester-united-and-more",
-   "iso": "2026-12-19T16:48:16.000Z",
+   "iso": "2026-12-19T16:51:51.000Z",
    "s": "Watch Brighton vs Ipswich, Nottingham Forest vs Everton, Sunderland vs Crystal Palace, Arsenal vs Manchester United and Chelsea vs Aston Villa live on Sky Sports and follow EVERY game on Sky Sports digital platforms",
    "tag": "TRUSTED"
   },
@@ -189,14 +197,6 @@
    "iso": "2026-12-19T13:12:07.000Z",
    "s": "Dominik Szoboszlai&#039;s situation at Liverpool has Real Madrid on alert 👀",
    "tag": "RUMOUR"
-  },
-  {
-   "h": "Watkins attracting Premier League interest - Sunday's gossip",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgw7pg9p0o",
-   "iso": "2026-12-19T12:48:00.000Z",
-   "s": "Ollie Watkins might be handed a route back to the Premier League, Manchester United are assessing left-back options, Dominik Szoboszlai is considering his Liverpool future, plus more.",
-   "tag": "TRUSTED"
   }
  ],
  "inj": [
@@ -963,7 +963,7 @@
   }
  ],
  "alerts": {
-  "day": "2026-12-19",
+  "day": "2026-12-20",
   "count": 0,
   "sent": [
    "res:2026-12-12T15:00:00.000ZLiverpool 0-0 Leeds United",

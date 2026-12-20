@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:45:04.106Z",
+ "updated": "2026-12-20T21:40:49.667Z",
  "errors": [],
  "news": [
   {
@@ -94,11 +94,11 @@
    "s": "SummaryTeam Stats FT !Image 1 West Bromwich Albion West Brom WBA 2 !Image 2 Sheffield United Sheffield Utd SHU 0 2026-27 English League Championship"
   },
   {
-   "h": "Revealed: Liverpool's Carlsberg Player of the Match against Tottenham Hotspur",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/revealed-liverpools-carlsberg-player-of-the-match-against-tottenham-hotspur",
-   "iso": "2026-12-20T01:13:32.000Z",
-   "s": "Cody Gakpo earned his second Carlsberg Player of the Match award in the 2026-27 season on Saturday."
+   "h": "Match of the Day analysis: Why Tottenham should have been given a penalty in Liverpool defeat",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/videos/c68j4jn3m7jjo",
+   "iso": "2026-12-20T00:02:00.000Z",
+   "s": "Match of the Day pundits Joe Hart and Dion Dublin believe Bradley Barcola's slight contact on Destiny Udogie was enough to warrant a penalty, due to the speed at which the Tottenham defender was moving when he was brought down during his side's 2-1 defeat to Liverpool in the Premier League."
   }
  ],
  "gossip": [
@@ -155,7 +155,7 @@
    "src": "ESPN UK",
    "url": "https://www.espn.co.uk/football/story/_/id/50836323/transfer-rumors-news-real-madrid-liverpool-szoboszlai",
    "iso": "2026-12-20T02:00:00.000Z",
-   "s": "SummaryTeam Stats FT !Image 1 West Bromwich Albion West Brom WBA 2 !Image 2 Sheffield United Sheffield Utd SHU 0 2026-27 English League Championship",
+   "s": "Liverpool midfielder Dominik Szoboszlai is a target for Bayern Munich and Real Madrid. Transfer Talk has the latest.",
    "tag": "TRUSTED"
   },
   {
@@ -183,19 +183,19 @@
    "tag": "TRUSTED"
   },
   {
-   "h": "Iraola heaps praise on Gakpo after he comes back to haunt Spurs again",
-   "src": "ESPN UK",
-   "url": "https://www.espn.co.uk/football/story/_/id/50830177/cody-gakpo-liverpool-andoni-iraola-spurs",
-   "iso": "2026-12-19T21:15:00.000Z",
-   "s": "SummaryTeam Stats FT !Image 1 West Bromwich Albion West Brom WBA 2 !Image 2 Sheffield United Sheffield Utd SHU 0 2026-27 English League Championship",
-   "tag": "TRUSTED"
-  },
-  {
    "h": "Football gossip: Watkins, Balde, Robinson, Veiga, Szoboszlai, Lukaku",
    "src": "BBC Sport",
    "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgw7pg9p0o",
    "iso": "2026-12-19T20:47:37.000Z",
    "s": "Ollie Watkins might be handed a route back to the Premier League, Manchester United are assessing left-back options, Dominik Szoboszlai is considering his Liverpool future, plus more.",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "Liverpool 2-1 Tottenham: Roberto De Zerbi post-match interview",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cvn0d07gz05jo",
+   "iso": "2026-12-19T20:41:48.000Z",
+   "s": "Tottenham manager Roberto De Zerbi questions VAR's decision not to award his side a penalty for Bradley Barcola's challenge on Destiny Udogie following their 2-1 Premier League defeat at Liverpool.",
    "tag": "TRUSTED"
   }
  ],

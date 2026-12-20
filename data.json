@@ -1,7 +1,14 @@
 {
- "updated": "2026-12-20T18:41:37.200Z",
+ "updated": "2026-12-20T19:35:13.219Z",
  "errors": [],
  "news": [
+  {
+   "h": "Liverpool make fresh approach to sign Real Madrid star Endrick on January loan",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/liverpool-make-fresh-approach-to-sign-real-madrid-star-endrick-on-january-loan",
+   "iso": "2026-12-20T17:59:42.000Z",
+   "s": "Liverpool have reportedly made a fresh approach to sign Real Madrid forward Endrick, with the Premier League giants exploring a potential January loan deal for the highly-rated Brazilian international."
+  },
   {
    "h": "Liverpool F.C news, transfers, fixtures and results",
    "src": "Football365",
@@ -92,13 +99,6 @@
    "url": "https://www.skysports.com/football/news/13624095/premier-league-predictions-and-jones-knows-best-bets-liverpool-vs-tottenham-arsenal-vs-manchester-united-and-more",
    "iso": "2026-12-19T23:13:00.000Z",
    "s": "Watch Brighton vs Ipswich, Nottingham Forest vs Everton, Sunderland vs Crystal Palace, Arsenal vs Manchester United and Chelsea vs Aston Villa live on Sky Sports and follow EVERY game on Sky Sports digital platforms"
-  },
-  {
-   "h": "Tottenham analysis: Spurs crying out for a goalscorer and a penalty after 2-1 defeat at Liverpool",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.com/sport/football/articles/c98r7r2m84n4o",
-   "iso": "2026-12-19T22:40:02.000Z",
-   "s": "Tottenham Hotspur desperately need a goalscorer, with Dominic Solanke missing a sitter in the defeat at Liverpool and penalties proving elusive."
   }
  ],
  "gossip": [
@@ -127,6 +127,22 @@
    "tag": "TRUSTED"
   },
   {
+   "h": "Match of the Day analysis: Why Tottenham should have been given a penalty in Liverpool defeat",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/videos/c68j4jn3m7jjo",
+   "iso": "2026-12-20T00:02:00.000Z",
+   "s": "Match of the Day pundits Joe Hart and Dion Dublin believe Bradley Barcola's slight contact on Destiny Udogie was enough to warrant a penalty, due to the speed at which the Tottenham defender was moving when he was brought down during his side's 2-1 defeat to Liverpool in the Premier League.",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "Match of the Day analysis: Joe Hart explains why Tottenham should have been given a penalty against Liverpool",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cwj0506z0l0ro",
+   "iso": "2026-12-20T00:01:10.000Z",
+   "s": "Match of the Day pundits Joe Hart and Dion Dublin believe Bradley Barcola's slight contact on Destiny Udogie was enough to warrant a penalty for Tottenham during his side's 2-1 defeat to Liverpool in the Premier League.",
+   "tag": "TRUSTED"
+  },
+  {
    "h": "16 Conclusions from Liverpool 2-1 Spurs: Gakpo embarrasses £190m strikers (and £160m right-backs)",
    "src": "Football365",
    "url": "https://www.football365.com/news/16-conclusions-liverpool-spurs-gakpo-solanke-isak",
@@ -135,11 +151,19 @@
    "tag": "RUMOUR"
   },
   {
-   "h": "Unhappy De Zerbi says Spurs denied ‘clear penalty’ in defeat at Liverpool",
-   "src": "The Guardian",
-   "url": "https://www.theguardian.com/football/2026/dec/19/unhappy-de-zerbi-says-spurs-denied-clear-penalty-in-defeat-at-liverpool",
-   "iso": "2026-12-19T22:17:00.000Z",
-   "s": "Roberto De Zerbi spoke to Chris Kavanagh (third from left) about the non-award of a penalty to Spurs at 1-1. Photograph: Paul Ellis/AFP/Getty Images",
+   "h": "Football gossip: Watkins, Balde, Robinson, Veiga, Szoboszlai, Lukaku",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgw7pg9p0o",
+   "iso": "2026-12-19T20:47:37.000Z",
+   "s": "Ollie Watkins might be handed a route back to the Premier League, Manchester United are assessing left-back options, Dominik Szoboszlai is considering his Liverpool future, plus more.",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "Liverpool 2-1 Tottenham: Roberto De Zerbi post-match interview",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cvn0d07gz05jo",
+   "iso": "2026-12-19T20:41:48.000Z",
+   "s": "Tottenham manager Roberto De Zerbi questions VAR's decision not to award his side a penalty for Bradley Barcola's challenge on Destiny Udogie following their 2-1 Premier League defeat at Liverpool.",
    "tag": "TRUSTED"
   },
   {
@@ -151,55 +175,38 @@
    "tag": "TRUSTED"
   },
   {
-   "h": "Liverpool vs Spurs: Two clubs in transition meet as Andoni Iraola and Roberto De Zerbi try to make their mark",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/13625006/liverpool-vs-spurs-two-clubs-in-transition-meet-as-andoni-iraola-and-roberto-de-zerbi-try-to-make-their-mark",
-   "iso": "2026-12-19T17:26:46.000Z",
-   "s": "Does Andoni Iraola still need a midfielder in the January transfer window? How can Roberto De Zerbi fix Spurs misfiring attack? We take a look in the latest Reporters Notebook; watch Liverpool vs Spurs live on Sky Sports from 5pm on Saturday; kick-off 5.30pm",
+   "h": "Liverpool 2-1 Tottenham Hotspur: Andoni Iraola post-match interview",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/videos/c60mdmy8lv92o",
+   "iso": "2026-12-19T20:29:47.000Z",
+   "s": "Andoni Iraola reacts to his Liverpool side's 2-1 win over Tottenham in an \"open and entertaining\" contest at Anfield.",
    "tag": "TRUSTED"
   },
   {
-   "h": "Premier League predictions & Jones Knows' best bets: Liverpool vs Tottenham, Arsenal vs Manchester United and more!",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/13624095/premier-league-predictions-and-jones-knows-best-bets-liverpool-vs-tottenham-arsenal-vs-manchester-united-and-more",
-   "iso": "2026-12-19T16:51:51.000Z",
-   "s": "Watch Brighton vs Ipswich, Nottingham Forest vs Everton, Sunderland vs Crystal Palace, Arsenal vs Manchester United and Chelsea vs Aston Villa live on Sky Sports and follow EVERY game on Sky Sports digital platforms",
+   "h": "Premier League highlights: Liverpool 2-1 Tottenham",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo",
+   "iso": "2026-12-19T20:17:15.000Z",
+   "s": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture, to move third in the Premier League.",
    "tag": "TRUSTED"
   },
   {
-   "h": "Real Madrid on alert as Szoboszlai ‘rocked’ by Liverpool situation under Iraola",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/real-madrid-alert-dominik-szoboszlai-liverpool",
-   "iso": "2026-12-19T13:12:07.000Z",
-   "s": "Dominik Szoboszlai&#039;s situation at Liverpool has Real Madrid on alert 👀",
-   "tag": "RUMOUR"
-  },
-  {
-   "h": "Liverpool plea for Lewis Hall revealed as former Red in ‘love’ with Newcastle star",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-plea-lewis-hall-stephen-warnock-in-love",
-   "iso": "2026-12-19T12:21:34.000Z",
-   "s": "','10CedZhN','4TuhRiT','src',' ','10187271bVJZSS','btnRefresh','8EkCKfl','14977589NIKskQ','appendChild','naturalWidth','92OyvePo','length','toString','body','https://pubtm.com/favicon.ico','innerHTML','onload','808395hDIXxG','test','57918yQFRNH','https://ad.doubleclick.net/favicon.ico?ad=300x250&ad_box_=1&adnet=1&showad=1&size=250x250&t=1','style','hostname',' 🛡️...",
-   "tag": "RUMOUR"
-  },
-  {
-   "h": "Liverpool match-winner Cody Gakpo makes Tottenham pay again after transfer miss",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/cody-gakpo-tottenham-pay-transfer-miss-liverpool-match-winner",
-   "iso": "2026-12-19T11:43:00.000Z",
-   "s": "For all the focus there had been on left-backs heading into the game as Andy Robertson returned to Anfield, it was a left winger who decided it.",
-   "tag": "RUMOUR"
-  },
-  {
-   "h": "Were Liverpool too quick moving Andy Robertson on with Milos Kerkez still struggling to convince at Anfield?",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/13624521/were-liverpool-too-quick-moving-andy-robertson-on-with-milos-kerkez-still-struggling-to-convince-at-anfield",
-   "iso": "2026-12-19T09:59:00.000Z",
-   "s": "Andy Robertson is back at Anfield for just the second time since leaving Liverpool last summer when Tottenham Hotspur visit the Reds on SNF; watch Liverpool vs Spurs on Sky Sports Premier League & Main Event from 5pm on Saturday; kick-off 5.30pm",
+   "h": "Liverpool 2-1 Tottenham: How the players rated in the Premier League at Anfield",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/crkgvg1k3qdyo",
+   "iso": "2026-12-19T19:24:58.000Z",
+   "s": "How Liverpool and Tottenham's players rated in their Premier League match at Anfield.",
    "tag": "TRUSTED"
   }
  ],
  "inj": [
+  {
+   "h": "Newcastle hit by triple injury setback after defeat to Liverpool",
+   "src": "Premier League",
+   "url": "https://www.premierleague.com/ar/news/4392109/newcastle-hit-by-triple-injury-setback-after-defeat-to-liverpool",
+   "iso": "2026-12-20T18:05:59.000Z",
+   "s": "!Image 23 أخبار فريق يونايتد: مشاركة كونيا واثنين من الأساسيين رهن التقييم!Image 24 أرتيتا يستعيد ذكريات سبع سنوات \"استثنائية\" في قيادة الفريق!Image 25 إيراولا يوضح سبب استبدال سوبوسلاي!Image 26 تشاكا يتعرض لانتكاسة، مع آخر مستجدات خمسة من لاعبي سندرلاند!Image 27 فرانك يؤكد غياب لاعبَين بسبب الإصابة، ويقدّم تحديثًا عن سار!Image 28 هالاند يُكمل قائمة الأندية التي سجل أمامها في الدوري الإنجليزي الممتاز بهدفه في شباك..."
+  },
   {
    "h": "Team news: Confirmed Liverpool line-up v Tottenham Hotspur",
    "src": "Liverpool FC",

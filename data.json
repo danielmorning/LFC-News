@@ -1,11 +1,18 @@
 {
- "updated": "2026-12-21T09:52:04.778Z",
+ "updated": "2026-12-21T10:46:14.596Z",
  "errors": [],
  "news": [
   {
+   "h": "Liverpool news: Gakpo does it again for Reds",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.com/sport/football/articles/c65yy8vy3dljo?xtor",
+   "iso": "2026-12-21T10:21:02.000Z",
+   "s": "BBC Homepage Skip to content Accessibility Help Your account Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live More menu More menu Search BBC Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live Close menu BBC Sport Menu Home Football Cricket Formula 1 Rugby U Tennis Golf Cycling Athletics More A-Z Sports American Football Athletics Basketball..."
+  },
+  {
    "h": "Liverpool transfer rumours: Bayern Munich eye Rio Ngumoha",
    "src": "BBC Sport",
-   "url": "https://www.bbc.com/sport/football/articles/c6rmmwlrmz4yo?xtor",
+   "url": "https://www.bbc.com/sport/football/articles/c6rmmwlrmz4yo",
    "iso": "2026-12-21T07:54:46.000Z",
    "s": "BBC Homepage Skip to content Accessibility Help Your account Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live More menu More menu Search BBC Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live Close menu BBC Sport Menu Home Football Cricket Formula 1 Rugby U Tennis Golf Cycling Athletics More A-Z Sports American Football Athletics Basketball..."
   },
@@ -15,6 +22,13 @@
    "url": "https://www.football365.com/news/arsenal-now-leading-liverpool-84m-star-club-decide-sell-january-one-condition",
    "iso": "2026-12-21T05:56:19.000Z",
    "s": "Arsenal are reportedly ahead of Liverpool in the race to sign Porto star Victor Froholdt, with a January transfer on the cards. 20-year-old Froholdt has been sporadically linked with a potential…"
+  },
+  {
+   "h": "Gakpo does it again for Reds",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c65yy8vy3dljo",
+   "iso": "2026-12-21T02:21:00.000Z",
+   "s": "BBC Homepage Skip to content Accessibility Help Your account Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds More menu More menu Search BBC Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds Close menu BBC Sport Menu Home Football Cricket Formula 1 Rugby U Tennis Golf Cycling Athletics More A-Z Sports American Football Athletics Basketball Boxing..."
   },
   {
    "h": "Romano reveals Liverpool are ‘working on’ &#163;58m signing in ‘realistic’ January transfer",
@@ -31,6 +45,13 @@
    "s": "Watch Brighton vs Ipswich, Nottingham Forest vs Everton, Sunderland vs Crystal Palace, Arsenal vs Manchester United and Chelsea vs Aston Villa live on Sky Sports and follow EVERY game on Sky Sports digital platforms"
   },
   {
+   "h": "Why Milos Kerkez was left feeling 'proud' after Liverpool's win over Spurs",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/why-milos-kerkez-was-left-feeling-proud-after-liverpool-win-over-spurs",
+   "iso": "2026-12-20T21:56:40.000Z",
+   "s": "Milos Kerkez believes Liverpool players and supporters should be proud of their efforts in finding a way to win against Tottenham Hotspur."
+  },
+  {
    "h": "Liverpool make fresh approach to sign Real Madrid star Endrick on January loan",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/liverpool-make-fresh-approach-to-sign-real-madrid-star-endrick-on-january-loan",
@@ -45,11 +66,18 @@
    "s": "Menu Search Log in • 2026/27 Premier League Matchday Hospitality On Sale Now • UEFA Champions League, League Phase Hospitality on sale now • 2026/27 LFC Legends Fixture Hospitality On Sale Now • 2026/27 Premier League Matchday Hospitality On Sale Now • UEFA Champions League, League Phase Hospitality on sale now • 2026/27 LFC Legends Fixture Hospitality On Sale Now Standard Chartered Official Partner of LFC Back..."
   },
   {
+   "h": "Podcast: Iraola and Kerkez reaction, analysis and more from Liverpool 2-1 Tottenham",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/podcast-iraola-and-kerkez-reaction-analysis-and-more-from-liverpool-2-1-tottenham",
+   "iso": "2026-12-20T16:48:18.000Z",
+   "s": "Our official podcast brings you reaction and analysis from Anfield after Liverpool’s 2-1 defeat of Tottenham Hotspur."
+  },
+  {
    "h": "Transfer news: Federico Chiesa to leave Liverpool in January as Spurs outcast Richarlison nears move to Turkey - Paper Talk",
    "src": "Sky Sports",
    "url": "https://www.skysports.com/football/news/13626330/transfer-news-federico-chiesa-to-leave-liverpool-in-january-as-spurs-outcast-richarlison-nears-move-to-turkey-paper-talk",
    "iso": "2026-12-20T15:01:00.000Z",
-   "s": "Plus: Andoni Iraola says there is no doubt that Liverpool want to keep Rio Ngumoha; Man United star Bryan Mbeumo could be set for an injury lay-off; Bournemouth star Alex Scott remains on Chelseas…"
+   "s": "Plus: Andoni Iraola says there is no doubt that Liverpool want to keep Rio Ngumoha; Man United star Bryan Mbeumo could be set for an injury lay-off; Bournemouth star Alex Scott remains on Chelseas radar; Arsenal discuss whether to pursue a move for Ollie Watkins in January"
   },
   {
    "h": "Cody Gakpo moves into top 50 of Liverpool's all-time leading goalscorers",
@@ -66,64 +94,44 @@
    "s": "For all the focus there had been on left-backs heading into the game as Andy Robertson returned to Anfield, it was a left winger who decided it."
   },
   {
-   "h": "Why Milos Kerkez was left feeling 'proud' after Liverpool's win over Spurs",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/why-milos-kerkez-was-left-feeling-proud-after-liverpool-win-over-spurs",
-   "iso": "2026-12-20T10:03:28.000Z",
-   "s": "Milos Kerkez believes Liverpool players and supporters should be proud of their efforts in finding a way to win against Tottenham Hotspur."
-  },
-  {
    "h": "Liverpool to beat Arsenal to win Premier League thanks to VAR amid real reason for PSG selling Barcola",
    "src": "Football365",
    "url": "https://www.football365.com/news/mailbox-liverpool-beat-arsenal-win-premier-league-var-real-reason-psg-selling-barcola",
    "iso": "2026-12-20T09:13:01.000Z",
    "s": "&#039;There&#039;s a f***ing reason&#039; PSG sold Bradley Barcola, but VAR has been tipped to win Liverpool the Premier League... 👀"
-  },
-  {
-   "h": "Podcast: Iraola and Kerkez reaction, analysis and more from Liverpool 2-1 Tottenham",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/podcast-iraola-and-kerkez-reaction-analysis-and-more-from-liverpool-2-1-tottenham",
-   "iso": "2026-12-20T08:43:12.000Z",
-   "s": "Our official podcast brings you reaction and analysis from Anfield after Liverpool’s 2-1 defeat of Tottenham Hotspur."
-  },
-  {
-   "h": "Real Madrid interest in Trey Nyoni revealed as Iraola confirms his Liverpool decision",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/real-madrid-interest-trey-nyoni-liverpool-andoni-iraola",
-   "iso": "2026-12-20T07:48:00.000Z",
-   "s": "Real Madrid interest in thriving Liverpool man Trey Nyoni during the summer has been revealed by an insider X account, with Andoni Iraola confirming why he didn’t let him go."
-  },
-  {
-   "h": "Transfer rumors, news: Real Madrid eye Liverpool's Szoboszlai",
-   "src": "ESPN UK",
-   "url": "https://www.espn.co.uk/football/story/_/id/50836323/transfer-rumors-news-real-madrid-liverpool-szoboszlai",
-   "iso": "2026-12-20T02:00:00.000Z",
-   "s": "SummaryTeam Stats FT !Image 1 West Bromwich Albion West Brom WBA 2 !Image 2 Sheffield United Sheffield Utd SHU 0 2026-27 English League Championship"
   }
  ],
  "gossip": [
   {
-   "h": "Fabrizio Romano cites Liverpool as ‘realistic destination’ for £59m midfield powerhouse",
-   "src": "The Empire of The Kop",
-   "url": "https://www.empireofthekop.com/2026/12/21/romano-cites-liverpool-as-realistic-destination-for-camara/",
-   "iso": "2026-12-21T08:55:52.000Z",
-   "s": "Fabrizio Romano has said that Liverpool could be a &#8216;realistic destination&#8217; for Lamine Camara in January if the Reds &#8216;decide to attack&#8217; for the Monaco midfielder. The Senegal…",
-   "tag": "TRUSTED"
-  },
-  {
    "h": "Premier League predictions & Jones Knows' best bets: Liverpool vs Tottenham, Arsenal vs Manchester United and more!",
    "src": "Sky Sports",
    "url": "https://www.skysports.com/football/news/13624095/premier-league-predictions-and-jones-knows-best-bets-liverpool-vs-tottenham-arsenal-vs-manchester-united-and-more",
-   "iso": "2026-12-21T08:42:02.000Z",
+   "iso": "2026-12-21T10:11:29.000Z",
    "s": "Watch Brighton vs Ipswich, Nottingham Forest vs Everton, Sunderland vs Crystal Palace, Arsenal vs Manchester United and Chelsea vs Aston Villa live on Sky Sports and follow EVERY game on Sky Sports digital platforms",
    "tag": "TRUSTED"
   },
   {
-   "h": "Romano reveals Liverpool are ‘working on’ &#163;58m signing in ‘realistic’ January transfer",
+   "h": "Romano reveals Liverpool are ‘working on’ £58m signing in ‘realistic’ January transfer",
    "src": "Football365",
    "url": "https://www.football365.com/news/liverpool-romano-working-on-camara-monaco-realistic-january-transfer",
-   "iso": "2026-12-21T00:48:00.000Z",
+   "iso": "2026-12-21T08:28:59.000Z",
    "s": "Fabrizio Romano has revealed that Liverpool are “working on” a deal to sign Lamine Camara from Monaco in the January transfer window. The Reds are looking to bring in a new midfielder in 2027 to give…",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "Fabrizio Romano cites Liverpool as ‘realistic destination’ for &#163;59m midfield powerhouse",
+   "src": "Empire of the Kop",
+   "url": "https://www.empireofthekop.com/2026/12/21/romano-cites-liverpool-as-realistic-destination-for-camara/",
+   "iso": "2026-12-21T00:56:00.000Z",
+   "s": "Fabrizio Romano has said that Liverpool could be a &#8216;realistic destination&#8217; for Lamine Camara in January if the Reds &#8216;decide to attack&#8217; for the Monaco midfielder. The Senegal…",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "Romano reveals Liverpool are ‘working on’ &#163;58m signing in ‘realistic’ January transfer",
+   "src": "Football365 on MSN",
+   "url": "https://www.msn.com/en-gb/news/other/romano-reveals-liverpool-are-working-on-58m-signing-in-realistic-january-transfer/ar-AA2k2mhB",
+   "iso": "2026-12-21T00:48:33.000Z",
+   "s": "Fabrizio Romano has revealed that Liverpool are \"working on\" a deal to sign Lamine Camara from Monaco in the January transfer window.",
    "tag": "TRUSTED"
   },
   {
@@ -155,7 +163,7 @@
    "src": "Sky Sports",
    "url": "https://www.skysports.com/football/news/13626330/transfer-news-federico-chiesa-to-leave-liverpool-in-january-as-spurs-outcast-richarlison-nears-move-to-turkey-paper-talk",
    "iso": "2026-12-20T15:01:00.000Z",
-   "s": "Plus: Andoni Iraola says there is no doubt that Liverpool want to keep Rio Ngumoha; Man United star Bryan Mbeumo could be set for an injury lay-off; Bournemouth star Alex Scott remains on Chelseas…",
+   "s": "Plus: Andoni Iraola says there is no doubt that Liverpool want to keep Rio Ngumoha; Man United star Bryan Mbeumo could be set for an injury lay-off; Bournemouth star Alex Scott remains on Chelseas radar; Arsenal discuss whether to pursue a move for Ollie Watkins in January",
    "tag": "TRUSTED"
   },
   {
@@ -189,17 +197,16 @@
    "iso": "2026-12-20T02:00:00.000Z",
    "s": "SummaryTeam Stats FT !Image 1 West Bromwich Albion West Brom WBA 2 !Image 2 Sheffield United Sheffield Utd SHU 0 2026-27 English League Championship",
    "tag": "TRUSTED"
-  },
-  {
-   "h": "Match of the Day analysis: Why Tottenham should have been given a penalty in Liverpool defeat",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/videos/c68j4jn3m7jjo",
-   "iso": "2026-12-20T00:02:00.000Z",
-   "s": "Match of the Day pundits Joe Hart and Dion Dublin believe Bradley Barcola's slight contact on Destiny Udogie was enough to warrant a penalty, due to the speed at which the Tottenham defender was moving when he was brought down during his side's 2-1 defeat to Liverpool in the Premier League.",
-   "tag": "TRUSTED"
   }
  ],
  "inj": [
+  {
+   "h": "Gakpo does it again for Reds",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c65yy8vy3dljo",
+   "iso": "2026-12-21T02:21:00.000Z",
+   "s": "BBC Homepage Skip to content Accessibility Help Your account Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds More menu More menu Search BBC Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds Close menu BBC Sport Menu Home Football Cricket Formula 1 Rugby U Tennis Golf Cycling Athletics More A-Z Sports American Football Athletics Basketball Boxing..."
+  },
   {
    "h": "Newcastle hit by triple injury setback after defeat to Liverpool",
    "src": "Premier League",

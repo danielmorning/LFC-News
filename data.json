@@ -1,20 +1,13 @@
 {
- "updated": "2026-12-21T10:46:14.596Z",
+ "updated": "2026-12-21T11:41:06.734Z",
  "errors": [],
  "news": [
   {
-   "h": "Liverpool news: Gakpo does it again for Reds",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.com/sport/football/articles/c65yy8vy3dljo?xtor",
-   "iso": "2026-12-21T10:21:02.000Z",
-   "s": "BBC Homepage Skip to content Accessibility Help Your account Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live More menu More menu Search BBC Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live Close menu BBC Sport Menu Home Football Cricket Formula 1 Rugby U Tennis Golf Cycling Athletics More A-Z Sports American Football Athletics Basketball..."
-  },
-  {
-   "h": "Liverpool transfer rumours: Bayern Munich eye Rio Ngumoha",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.com/sport/football/articles/c6rmmwlrmz4yo",
-   "iso": "2026-12-21T07:54:46.000Z",
-   "s": "BBC Homepage Skip to content Accessibility Help Your account Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live More menu More menu Search BBC Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live Close menu BBC Sport Menu Home Football Cricket Formula 1 Rugby U Tennis Golf Cycling Athletics More A-Z Sports American Football Athletics Basketball..."
+   "h": "Ref Watch: Should Tottenham Hotspur have had a penalty for Destiny Udogie trip against Liverpool?",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/video/13626450/ref-watch-should-tottenham-hotspur-have-had-a-penalty-for-destiny-udogie-trip-against-liverpool",
+   "iso": "2026-12-21T11:27:32.000Z",
+   "s": "Dermot Gallagher and the Ref Watch panel discuss whether Destiny Udogie should have had a penalty for Tottenham after a challenge from Liverpools Bradley Barcola."
   },
   {
    "h": "Arsenal now leading Liverpool for £84m star with January transfer to be approved on one condition",
@@ -99,6 +92,13 @@
    "url": "https://www.football365.com/news/mailbox-liverpool-beat-arsenal-win-premier-league-var-real-reason-psg-selling-barcola",
    "iso": "2026-12-20T09:13:01.000Z",
    "s": "&#039;There&#039;s a f***ing reason&#039; PSG sold Bradley Barcola, but VAR has been tipped to win Liverpool the Premier League... 👀"
+  },
+  {
+   "h": "Real Madrid interest in Trey Nyoni revealed as Iraola confirms his Liverpool decision",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/real-madrid-interest-trey-nyoni-liverpool-andoni-iraola",
+   "iso": "2026-12-20T07:48:00.000Z",
+   "s": "Real Madrid interest in thriving Liverpool man Trey Nyoni during the summer has been revealed by an insider X account, with Andoni Iraola confirming why he didn’t let him go."
   }
  ],
  "gossip": [
@@ -151,6 +151,14 @@
    "tag": "TRUSTED"
   },
   {
+   "h": "Fabrizio Romano confirms Liverpool contact over Lamine Camara transfer",
+   "src": "CaughtOffside",
+   "url": "https://www.caughtoffside.com/2026/12/21/liverpool-lamine-camara-transfer-contact-fabrizio-romano-january/",
+   "iso": "2026-12-20T19:03:00.000Z",
+   "s": "Fabrizio Romano has confirmed Liverpool have made contact over a potential January move for &#163;59m-rated AS Monaco midfielder Lamine Camara.",
+   "tag": "TRUSTED"
+  },
+  {
    "h": "Real Madrid interest in Trey Nyoni revealed as Iraola confirms his Liverpool decision",
    "src": "Football365",
    "url": "https://www.football365.com/news/real-madrid-interest-trey-nyoni-liverpool-andoni-iraola",
@@ -175,14 +183,6 @@
    "tag": "TRUSTED"
   },
   {
-   "h": "Liverpool to beat Arsenal to win Premier League thanks to VAR amid real reason for PSG selling Barcola",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/mailbox-liverpool-beat-arsenal-win-premier-league-var-real-reason-psg-selling-barcola",
-   "iso": "2026-12-20T09:13:01.000Z",
-   "s": "&#039;There&#039;s a f***ing reason&#039; PSG sold Bradley Barcola, but VAR has been tipped to win Liverpool the Premier League... 👀",
-   "tag": "RUMOUR"
-  },
-  {
    "h": "Arsenal now leading Liverpool for &#163;84m star with January transfer to be approved on one condition",
    "src": "Football365",
    "url": "https://www.football365.com/news/arsenal-now-leading-liverpool-84m-star-club-decide-sell-january-one-condition",
@@ -200,6 +200,13 @@
   }
  ],
  "inj": [
+  {
+   "h": "Sunderland report no new injuries ahead of Liverpool match",
+   "src": "Premier League",
+   "url": "https://www.premierleague.com/es/news/4481110/sunderland-report-no-new-injuries-ahead-of-liverpool-match",
+   "iso": "2026-12-21T08:26:29.000Z",
+   "s": "João Pedro podría volver ante Aston Villa!Image 23 Cunha, entre los tres jugadores clave que serán evaluadosArteta reflexiona sobre siete años al mando del Arsenal!Image 24 Xhaka sufre un revés en su regreso!Image 25 Frank habló sobre las dos bajas por lesión del Palace y ofreció novedades sobre Sarr!Image 26 Haaland completó su colección de equipos de la Premier League al marcar ante Hull!Image 27 Haaland iguala el..."
+  },
   {
    "h": "Gakpo does it again for Reds",
    "src": "BBC Sport",
@@ -220,13 +227,6 @@
    "url": "https://www.skysports.com/football/news/13626330/transfer-news-federico-chiesa-to-leave-liverpool-in-january-as-spurs-outcast-richarlison-nears-move-to-turkey-paper-talk",
    "iso": "2026-12-20T15:01:00.000Z",
    "s": "Plus: Andoni Iraola says there is no doubt that Liverpool want to keep Rio Ngumoha; Man United star Bryan Mbeumo could be set for an injury lay-off; Bournemouth star Alex Scott remains on Chelseas radar; Arsenal discuss whether to pursue a move for Ollie Watkins in January"
-  },
-  {
-   "h": "Team news: Confirmed Liverpool line-up v Tottenham Hotspur",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-tottenham-hotspur",
-   "iso": "2026-12-19T22:31:52.000Z",
-   "s": "Liverpool make seven changes for tonight’s visit of Tottenham Hotspur to Anfield."
   },
   {
    "h": "Brentford v Liverpool team news: Schade and Schuster injury update",

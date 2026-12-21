@@ -1,7 +1,14 @@
 {
- "updated": "2026-12-21T12:49:56.393Z",
+ "updated": "2026-12-21T13:55:35.920Z",
  "errors": [],
  "news": [
+  {
+   "h": "Emirates FA Cup Round 3 - Nottingham Forest v Liverpool",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/tickets/ticket-info/2026-27/fa-cup-away/nottingham-forest-v-liverpool",
+   "iso": "2026-12-21T12:22:33.000Z",
+   "s": "Menu Search Log in • 2026/27 Premier League Matchday Hospitality On Sale Now • UEFA Champions League, League Phase Hospitality on sale now • 2026/27 LFC Legends Fixture Hospitality On Sale Now • 2026/27 Premier League Matchday Hospitality On Sale Now • UEFA Champions League, League Phase Hospitality on sale now • 2026/27 LFC Legends Fixture Hospitality On Sale Now Standard Chartered Official Partner of LFC Back..."
+  },
   {
    "h": "Interview | How Armin Pecsi is maximising his loan spell away from Liverpool",
    "src": "Liverpool FC",
@@ -12,7 +19,7 @@
   {
    "h": "Liverpool: Milos Kerkez on social media critics and Andoni Iraola",
    "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6177gn1ppw9o",
+   "url": "https://www.bbc.com/sport/football/articles/c6177gn1ppw9o",
    "iso": "2026-12-21T12:01:07.000Z",
    "s": "Liverpool's Milos Kerkez on dealing with social media criticism, how he is improving as a defender, and life under Andoni Iraola."
   },
@@ -24,18 +31,11 @@
    "s": "Dermot Gallagher and the Ref Watch panel discuss whether Destiny Udogie should have had a penalty for Tottenham after a challenge from Liverpools Bradley Barcola."
   },
   {
-   "h": "Liverpool news: Gakpo does it again for Reds",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.com/sport/football/articles/c65yy8vy3dljo?xtor",
-   "iso": "2026-12-21T10:21:02.000Z",
-   "s": "BBC Homepage Skip to content Accessibility Help Your account Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live More menu More menu Search BBC Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live Close menu BBC Sport Menu Home Football Cricket Formula 1 Rugby U Tennis Golf Cycling Athletics More A-Z Sports American Football Athletics Basketball..."
-  },
-  {
-   "h": "Liverpool transfer rumours: Bayern Munich eye Rio Ngumoha",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.com/sport/football/articles/c6rmmwlrmz4yo",
-   "iso": "2026-12-21T07:54:46.000Z",
-   "s": "BBC Homepage Skip to content Accessibility Help Your account Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live More menu More menu Search BBC Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live Close menu BBC Sport Menu Home Football Cricket Formula 1 Rugby U Tennis Golf Cycling Athletics More A-Z Sports American Football Athletics Basketball..."
+   "h": "Romano reveals Liverpool are ‘working on’ £58m signing in ‘realistic’ January transfer",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/liverpool-romano-working-on-camara-monaco-realistic-january-transfer",
+   "iso": "2026-12-21T08:51:19.000Z",
+   "s": "Fabrizio Romano has revealed that Liverpool are “working on” a deal to sign Lamine Camara from Monaco in the January transfer window. The Reds are looking to bring in a new midfielder in 2027 to give…"
   },
   {
    "h": "Liverpool make fresh approach to sign Real Madrid star Endrick on January loan",
@@ -59,18 +59,18 @@
    "s": "Liverpool defender Milos Kerkez has hit back at criticism of his performances this season but admitted he is working to improve the offensive side of his game."
   },
   {
+   "h": "Liverpool F.C news, transfers, fixtures and results",
+   "src": "Football365",
+   "url": "https://www.football365.com/liverpool",
+   "iso": "2026-12-21T03:37:19.000Z",
+   "s": "Latest Liverpool news, transfer news, fixtures, results and features from Football365."
+  },
+  {
    "h": "Gakpo does it again for Reds",
    "src": "BBC Sport",
    "url": "https://www.bbc.co.uk/sport/football/articles/c65yy8vy3dljo",
    "iso": "2026-12-21T02:21:00.000Z",
    "s": "BBC Homepage Skip to content Accessibility Help Your account Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds More menu More menu Search BBC Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds Close menu BBC Sport Menu Home Football Cricket Formula 1 Rugby U Tennis Golf Cycling Athletics More A-Z Sports American Football Athletics Basketball Boxing..."
-  },
-  {
-   "h": "Romano reveals Liverpool are ‘working on’ &#163;58m signing in ‘realistic’ January transfer",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-romano-working-on-camara-monaco-realistic-january-transfer",
-   "iso": "2026-12-21T00:48:00.000Z",
-   "s": "Fabrizio Romano has revealed that Liverpool are “working on” a deal to sign Lamine Camara from Monaco in the January transfer window. The Reds are looking to bring in a new midfielder in 2027 to give…"
   },
   {
    "h": "Premier League predictions & Jones Knows' best bets: Liverpool vs Tottenham, Arsenal vs Manchester United and more!",
@@ -87,18 +87,18 @@
    "s": "Milos Kerkez believes Liverpool players and supporters should be proud of their efforts in finding a way to win against Tottenham Hotspur."
   },
   {
-   "h": "Emirates FA Cup Round 3 - Nottingham Forest v Liverpool",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/tickets/ticket-info/2026-27/fa-cup-away/nottingham-forest-v-liverpool",
-   "iso": "2026-12-20T20:29:49.000Z",
-   "s": "Menu Search Log in • 2026/27 Premier League Matchday Hospitality On Sale Now • UEFA Champions League, League Phase Hospitality on sale now • 2026/27 LFC Legends Fixture Hospitality On Sale Now • 2026/27 Premier League Matchday Hospitality On Sale Now • UEFA Champions League, League Phase Hospitality on sale now • 2026/27 LFC Legends Fixture Hospitality On Sale Now Standard Chartered Official Partner of LFC Back..."
-  },
-  {
    "h": "Podcast: Iraola and Kerkez reaction, analysis and more from Liverpool 2-1 Tottenham",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/podcast-iraola-and-kerkez-reaction-analysis-and-more-from-liverpool-2-1-tottenham",
    "iso": "2026-12-20T16:48:18.000Z",
    "s": "Our official podcast brings you reaction and analysis from Anfield after Liverpool’s 2-1 defeat of Tottenham Hotspur."
+  },
+  {
+   "h": "Real Madrid interest in Trey Nyoni revealed as Iraola confirms his Liverpool decision",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/real-madrid-interest-trey-nyoni-liverpool-andoni-iraola",
+   "iso": "2026-12-20T15:52:18.000Z",
+   "s": "Real Madrid interest in thriving Liverpool man Trey Nyoni during the summer has been revealed by an insider X account, with Andoni Iraola confirming why he didn’t let him go."
   }
  ],
  "gossip": [
@@ -106,7 +106,7 @@
    "h": "Premier League predictions & Jones Knows' best bets: Liverpool vs Tottenham, Arsenal vs Manchester United and more!",
    "src": "Sky Sports",
    "url": "https://www.skysports.com/football/news/13624095/premier-league-predictions-and-jones-knows-best-bets-liverpool-vs-tottenham-arsenal-vs-manchester-united-and-more",
-   "iso": "2026-12-21T11:45:49.000Z",
+   "iso": "2026-12-21T13:11:29.000Z",
    "s": "Watch Brighton vs Ipswich, Nottingham Forest vs Everton, Sunderland vs Crystal Palace, Arsenal vs Manchester United and Chelsea vs Aston Villa live on Sky Sports and follow EVERY game on Sky Sports digital platforms",
    "tag": "TRUSTED"
   },
@@ -119,10 +119,18 @@
    "tag": "TRUSTED"
   },
   {
+   "h": "Fabrizio Romano cites Liverpool as ‘realistic destination’ for £59m midfield powerhouse",
+   "src": "The Empire of The Kop",
+   "url": "https://www.empireofthekop.com/2026/12/21/romano-cites-liverpool-as-realistic-destination-for-camara/",
+   "iso": "2026-12-21T08:55:52.000Z",
+   "s": "Fabrizio Romano has said that Liverpool could be a &#8216;realistic destination&#8217; for Lamine Camara in January if the Reds &#8216;decide to attack&#8217; for the Monaco midfielder. The Senegal…",
+   "tag": "TRUSTED"
+  },
+  {
    "h": "Romano reveals Liverpool are ‘working on’ £58m signing in ‘realistic’ January transfer",
    "src": "Football365",
    "url": "https://www.football365.com/news/liverpool-romano-working-on-camara-monaco-realistic-january-transfer",
-   "iso": "2026-12-21T09:27:26.000Z",
+   "iso": "2026-12-21T08:51:19.000Z",
    "s": "Fabrizio Romano has revealed that Liverpool are “working on” a deal to sign Lamine Camara from Monaco in the January transfer window. The Reds are looking to bring in a new midfielder in 2027 to give…",
    "tag": "TRUSTED"
   },
@@ -143,27 +151,11 @@
    "tag": "TRUSTED"
   },
   {
-   "h": "Fabrizio Romano confirms Liverpool contact over Lamine Camara transfer",
-   "src": "CaughtOffside",
-   "url": "https://www.caughtoffside.com/2026/12/21/liverpool-lamine-camara-transfer-contact-fabrizio-romano-january/",
+   "h": "‘Contacts have already taken place’: Fabrizio Romano drops exciting Liverpool transfer update",
+   "src": "CaughtOffside on MSN",
+   "url": "https://www.msn.com/en-gb/sport/football/contacts-have-already-taken-place-fabrizio-romano-drops-exciting-liverpool-transfer-update/ar-AA2k2syZ",
    "iso": "2026-12-21T03:56:00.000Z",
-   "s": "Fabrizio Romano has confirmed Liverpool have made contact over a potential January move for &#163;59m-rated AS Monaco midfielder Lamine Camara.",
-   "tag": "TRUSTED"
-  },
-  {
-   "h": "Contacts have already taken place: Fabrizio Romano drops exciting Liverpool transfer update",
-   "src": "Yardbarker on MSN",
-   "url": "https://www.msn.com/en-gb/news/other/contacts-have-already-taken-place-fabrizio-romano-drops-exciting-liverpool-transfer-update/ar-AA2k2syZ",
-   "iso": "2026-12-21T03:47:01.000Z",
    "s": "Liverpool have already made contact over a potential move for AS Monaco midfielder Lamine Camara ahead of the January transfer window, according to Fabrizio Romano.",
-   "tag": "TRUSTED"
-  },
-  {
-   "h": "Fabrizio Romano cites Liverpool as ‘realistic destination’ for &#163;59m midfield powerhouse",
-   "src": "Empire of the Kop",
-   "url": "https://www.empireofthekop.com/2026/12/21/romano-cites-liverpool-as-realistic-destination-for-camara/",
-   "iso": "2026-12-21T00:56:00.000Z",
-   "s": "Fabrizio Romano has said that Liverpool could be a &#8216;realistic destination&#8217; for Lamine Camara in January if the Reds &#8216;decide to attack&#8217; for the Monaco midfielder. The Senegal…",
    "tag": "TRUSTED"
   },
   {
@@ -197,6 +189,14 @@
    "iso": "2026-12-20T15:52:18.000Z",
    "s": "Real Madrid interest in thriving Liverpool man Trey Nyoni during the summer has been revealed by an insider X account, with Andoni Iraola confirming why he didn’t let him go.",
    "tag": "RUMOUR"
+  },
+  {
+   "h": "Transfer news: Federico Chiesa to leave Liverpool in January as Spurs outcast Richarlison nears move to Turkey - Paper Talk",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/news/13626330/transfer-news-federico-chiesa-to-leave-liverpool-in-january-as-spurs-outcast-richarlison-nears-move-to-turkey-paper-talk",
+   "iso": "2026-12-20T15:01:00.000Z",
+   "s": "Plus: Andoni Iraola says there is no doubt that Liverpool want to keep Rio Ngumoha; Man United star Bryan Mbeumo could be set for an injury lay-off; Bournemouth star Alex Scott remains on Chelseas radar; Arsenal discuss whether to pursue a move for Ollie Watkins in January",
+   "tag": "TRUSTED"
   }
  ],
  "inj": [

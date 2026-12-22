@@ -1,14 +1,7 @@
 {
- "updated": "2026-12-22T08:53:16.795Z",
+ "updated": "2026-12-22T09:45:09.001Z",
  "errors": [],
  "news": [
-  {
-   "h": "Liverpool transfer rumours: Ngumoha, Mattar, Balde",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.com/sport/football/articles/ckq664g8e0v8o?xtor",
-   "iso": "2026-12-22T08:23:17.000Z",
-   "s": "BBC Homepage Skip to content Accessibility Help Your account Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live More menu More menu Search BBC Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live Close menu BBC Sport Menu Home Football Cricket Formula 1 Rugby U Tennis Golf Cycling Athletics More A-Z Sports American Football Athletics Basketball..."
-  },
   {
    "h": "Virgil van Dijk voted into EA SPORTS FC Team of the Year for seventh time",
    "src": "Premier League",
@@ -59,6 +52,13 @@
    "s": "Latest Liverpool news, transfer news, fixtures, results and features from Football365."
   },
   {
+   "h": "Liverpool now 'clearly pushing' for £59m star as 'more realistic' January signing with Chelsea hijack off",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/liverpool-clearly-pushing-59m-star-realistic-january-signing-chelsea-hijack-off",
+   "iso": "2026-12-21T18:33:55.000Z",
+   "s": "Liverpool are stepping up their move for AS Monaco star Lamine Camara... 🤯"
+  },
+  {
    "h": "TEAM NEWS | HOW THE REDS WILL LINE-UP AGAINST FC PORTO",
    "src": "Premier League",
    "url": "https://www.premierleague.com/es/news/4631228/team-news-how-the-reds-will-line-up-against-fc-porto",
@@ -87,17 +87,17 @@
    "s": "Dermot Gallagher and the Ref Watch panel discuss whether Destiny Udogie should have had a penalty for Tottenham after a challenge from Liverpools Bradley Barcola."
   },
   {
-   "h": "Liverpool news: Gakpo does it again for Reds",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.com/sport/football/articles/c65yy8vy3dljo?xtor",
-   "iso": "2026-12-21T10:21:02.000Z",
-   "s": "BBC Homepage Skip to content Accessibility Help Your account Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live More menu More menu Search BBC Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live Close menu BBC Sport Menu Home Football Cricket Formula 1 Rugby U Tennis Golf Cycling Athletics More A-Z Sports American Football Athletics Basketball..."
+   "h": "Chelsea star aims dig at Liverpool fans who are ‘first to say bad things’ after 2023 ‘regret’",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/chelsea-takes-aim-liverpool-fans-regret-2023-decision-blame-klopp-for",
+   "iso": "2026-12-21T11:16:00.000Z",
+   "s": "Chelsea star Romeo Lavia has aimed a dig at Liverpool fans after they jeered him and Moises Caicedo during the Blues 3-0 win over the Reds. Xabi Alonso’s side put in their best performance of the…"
   },
   {
    "h": "Romano reveals Liverpool are ‘working on’ £58m signing in ‘realistic’ January transfer",
    "src": "Football365",
    "url": "https://www.football365.com/news/liverpool-romano-working-on-camara-monaco-realistic-january-transfer",
-   "iso": "2026-12-21T09:34:23.000Z",
+   "iso": "2026-12-21T08:51:19.000Z",
    "s": "😮\"I’m told the club working on the Lamine Camara topic is more Liverpool.\""
   }
  ],
@@ -108,6 +108,14 @@
    "url": "https://www.skysports.com/football/news/13624095/premier-league-predictions-and-jones-knows-best-bets-liverpool-vs-tottenham-arsenal-vs-manchester-united-and-more",
    "iso": "2026-12-22T01:13:53.000Z",
    "s": "Watch Brighton vs Ipswich, Nottingham Forest vs Everton, Sunderland vs Crystal Palace, Arsenal vs Manchester United and Chelsea vs Aston Villa live on Sky Sports and follow EVERY game on Sky Sports digital platforms",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "Liverpool considering handing Iraola important puzzle piece in January – Fabrizio Romano",
+   "src": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/soccer/articles/liverpool-considering-handing-iraola-important-090800963.html",
+   "iso": "2026-12-22T01:08:00.000Z",
+   "s": "Liverpool are now considered the ‘most concrete’ club with regard to the possibility of signing Lamine Camara, according to Fabrizio Romano.Chelsea came incredibly close to sealing a deal for the ...",
    "tag": "TRUSTED"
   },
   {
@@ -132,6 +140,14 @@
    "url": "https://www.football365.com/news/chelsea-takes-aim-liverpool-fans-regret-2023-decision-blame-klopp-for",
    "iso": "2026-12-21T19:17:57.000Z",
    "s": "Chelsea star Romeo Lavia has aimed a dig at Liverpool fans after they jeered him and Moises Caicedo during the Blues 3-0 win over the Reds. Xabi Alonso’s side put in their best performance of the…",
+   "tag": "RUMOUR"
+  },
+  {
+   "h": "Liverpool now 'clearly pushing' for £59m star as 'more realistic' January signing with Chelsea hijack off",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/liverpool-clearly-pushing-59m-star-realistic-january-signing-chelsea-hijack-off",
+   "iso": "2026-12-21T18:33:55.000Z",
+   "s": "Liverpool are stepping up their move for AS Monaco star Lamine Camara... 🤯",
    "tag": "RUMOUR"
   },
   {
@@ -167,14 +183,6 @@
    "tag": "RUMOUR"
   },
   {
-   "h": "Romano reveals Liverpool are ‘working on’ £58m signing in ‘realistic’ January transfer",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-romano-working-on-camara-monaco-realistic-january-transfer",
-   "iso": "2026-12-21T09:34:23.000Z",
-   "s": "😮\"I’m told the club working on the Lamine Camara topic is more Liverpool.\"",
-   "tag": "TRUSTED"
-  },
-  {
    "h": "Fabrizio Romano cites Liverpool as ‘realistic destination’ for £59m midfield powerhouse",
    "src": "The Empire of The Kop",
    "url": "https://www.empireofthekop.com/2026/12/21/romano-cites-liverpool-as-realistic-destination-for-camara/",
@@ -183,19 +191,11 @@
    "tag": "TRUSTED"
   },
   {
-   "h": "Liverpool: GAME OVER as winger has ‘decided to leave’ Anfield – Fabrizio Romano",
+   "h": "Romano reveals Liverpool are ‘working on’ £58m signing in ‘realistic’ January transfer",
    "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-game-over-winger-decided-leave-anfield-fabrizio-romano",
-   "iso": "2026-12-21T06:54:00.000Z",
-   "s": "An exit-linked winger has now taken the decision to leave Liverpool in January, and Fabrizio Romano has outlined where the player wants to go. Liverpool overhauled their wide options last summer,…",
-   "tag": "TRUSTED"
-  },
-  {
-   "h": "Romano: Liverpool Hold Talks to Sign 'One of the Best Midfielders in the World'",
-   "src": "GiveMeSport on MSN",
-   "url": "https://www.msn.com/en-gb/sport/football/romano-liverpool-hold-talks-to-sign-one-of-the-best-midfielders-in-the-world/ar-AA2k3nqr",
-   "iso": "2026-12-21T04:16:14.000Z",
-   "s": "Liverpool have opened talks over a move for a &#163;58 million midfielder.",
+   "url": "https://www.football365.com/news/liverpool-romano-working-on-camara-monaco-realistic-january-transfer",
+   "iso": "2026-12-21T08:51:19.000Z",
+   "s": "😮\"I’m told the club working on the Lamine Camara topic is more Liverpool.\"",
    "tag": "TRUSTED"
   }
  ],

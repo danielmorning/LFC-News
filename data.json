@@ -1,7 +1,14 @@
 {
- "updated": "2026-12-22T17:39:06.103Z",
+ "updated": "2026-12-22T18:41:01.140Z",
  "errors": [],
  "news": [
+  {
+   "h": "Wednesday: Watch Andoni Iraola's pre-Hull City press conference live",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/watch-andoni-iraola-pre-hull-city-liverpool-press-conference",
+   "iso": "2026-12-22T17:08:46.000Z",
+   "s": "Watch Andoni Iraola's pre-Hull City press conference live at 2pm GMT on Wednesday."
+  },
   {
    "h": "Hull City v Liverpool: Referee and match officials announced",
    "src": "Liverpool FC",
@@ -52,6 +59,13 @@
    "s": "Join us in our match centre for this Carabao Cup match between Liverpool and Crystal Palace at Anfield in Liverpool"
   },
   {
+   "h": "Liverpool news: Van Dijk absent from training on Tuesday",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.com/sport/football/articles/c5rmm2vp7zjno?xtor",
+   "iso": "2026-12-22T15:40:00.000Z",
+   "s": "BBC Homepage Skip to content Accessibility Help Your account Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live More menu More menu Search BBC Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live Close menu BBC Sport Menu Home Football Cricket Formula 1 Rugby U Tennis Golf Cycling Athletics More A-Z Sports American Football Athletics Basketball..."
+  },
+  {
    "h": "Cody Gakpo nominated for Premier League Player of the Matchweek",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/cody-gakpo-nominated-for-premier-league-player-of-the-matchweek",
@@ -64,13 +78,6 @@
    "url": "https://www.football365.com/liverpool/news-liverpool",
    "iso": "2026-12-22T12:00:02.000Z",
    "s": "Get the latest Liverpool news, transfer rumours, match reports and press conference updates from Football365."
-  },
-  {
-   "h": "Wednesday: Watch Andoni Iraola's pre-Hull City press conference live",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/watch-andoni-iraola-pre-hull-city-liverpool-press-conference",
-   "iso": "2026-12-22T11:55:24.000Z",
-   "s": "Watch Andoni Iraola's pre-Hull City press conference live at 2pm GMT on Wednesday."
   },
   {
    "h": "'A game you love to play' - Hugo Ekitike's excitement for Man City clash",
@@ -92,13 +99,6 @@
    "url": "https://www.skysports.com/football/news/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games",
    "iso": "2026-12-22T09:10:00.000Z",
    "s": "Sky Sports to show Man Utd vs Chelsea, Arsenal vs Liverpool, Brighton vs Spurs, Tottenham vs Liverpool, Aston Villa vs Chelsea and Man Utd vs Arsenal among other top fixtures; watch at least 215 live Premier League games on Sky Sports throughout the 2026/27 season"
-  },
-  {
-   "h": "Carabao Cup semi-final draw: Everton play Man City, Liverpool draw Crystal Palace in last four",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/13624995/carabao-cup-semi-final-draw-everton-play-man-city-liverpool-draw-crystal-palace-in-last-four",
-   "iso": "2026-12-22T08:50:00.000Z",
-   "s": "Everton vs Manchester City and Liverpool vs Crystal Palace in Carabao Cup semi-finals; ties are played over two legs and will be held on January 11 and February 1; all the Carabao Cup semi-final matches will be shown live on Sky Sports"
   }
  ],
  "gossip": [
@@ -119,14 +119,6 @@
    "tag": "TRUSTED"
   },
   {
-   "h": "Liverpool now 'clearly pushing' for £59m star as 'more realistic' January signing with Chelsea hijack off",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-clearly-pushing-59m-star-realistic-january-signing-chelsea-hijack-off",
-   "iso": "2026-12-22T15:29:55.000Z",
-   "s": "Liverpool are to turn their attention to signing a midfielder and/or full-back after bolstering their attack this summer, and Camara increasingly looks a realistic option for the Reds. Now, Liverpool…",
-   "tag": "RUMOUR"
-  },
-  {
    "h": "Fabrizio Romano: Liverpool are ‘working on’ huge January signing",
    "src": "Yahoo Sports",
    "url": "https://sports.yahoo.com/soccer/articles/fabrizio-romano-liverpool-working-huge-145000269.html",
@@ -136,10 +128,10 @@
   },
   {
    "h": "Liverpool considering handing Iraola important puzzle piece in January – Fabrizio Romano",
-   "src": "Empire of the Kop on MSN",
-   "url": "https://www.msn.com/en-gb/sport/football/liverpool-considering-handing-iraola-important-puzzle-piece-in-january-fabrizio-romano/ar-AA2k875b",
-   "iso": "2026-12-22T08:44:33.000Z",
-   "s": "Liverpool are now considered the ‘most concrete’ club with regard to the possibility of signing Lamine Camara, according to Fabrizio Romano. Chelsea came incredibly close to sealing a deal for the…",
+   "src": "The Empire of The Kop",
+   "url": "https://www.empireofthekop.com/2026/12/22/liverpool-considering-handing-iraola-important-puzzle-piece-in-january-fabrizio-romano/",
+   "iso": "2026-12-22T09:08:24.000Z",
+   "s": "Liverpool are now considered the &#8216;most concrete&#8217; club with regard to the possibility of signing Lamine Camara, according to Fabrizio Romano. Chelsea came incredibly close to sealing a d…",
    "tag": "TRUSTED"
   },
   {
@@ -191,6 +183,14 @@
    "tag": "TRUSTED"
   },
   {
+   "h": "Liverpool now 'clearly pushing' for £59m star as 'more realistic' January signing with Chelsea hijack off",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/liverpool-clearly-pushing-59m-star-realistic-january-signing-chelsea-hijack-off",
+   "iso": "2026-12-22T03:07:22.000Z",
+   "s": "Liverpool are to turn their attention to signing a midfielder and/or full-back after bolstering their attack this summer, and Camara increasingly looks a realistic option for the Reds. Now, Liverpool…",
+   "tag": "RUMOUR"
+  },
+  {
    "h": "Kerkez's attacking output falling short of Robertson's",
    "src": "BBC Sport",
    "url": "https://www.bbc.co.uk/sport/football/articles/c9p881llnp2eo",
@@ -234,6 +234,13 @@
    "url": "https://www.premierleague.com/en/news/4799246/araujo-suspended-for-liverpools-match-at-hull",
    "iso": "2026-12-20T07:20:11.000Z",
    "s": "!Image 29 Alonso on why Palmer didn't start v Aston Villa!Image 30 Alonso provides injury update on James, Gittens and Hato!Image 31 Ipswich part company with manager Gary O'Neil!Image 32 Iraola explains why he took Szoboszlai off!Image 33 Le Bris injury update on FIVE Sunderland players"
+  },
+  {
+   "h": "Brentford v Liverpool team news: Schade and Schuster injury update",
+   "src": "Premier League",
+   "url": "https://www.premierleague.com/ar/news/4737588/brentford-v-liverpool-team-news-schade-and-schuster-injury-update",
+   "iso": "2026-12-19T07:34:47.000Z",
+   "s": "Keith Andrews provides injury update on Jannik Schuster and Kevin Schade ahead of Premier League game against Liverpool at Gtech Community Stadium; Bees' head coach also discusses Sepp van den Berg, Nathan Collins, Mikkel Damsgaard, Mamadou Sangaré and Dango Ouattara"
   }
  ],
  "fix": [
@@ -268,6 +275,12 @@
    "h": "Nottingham Forest v Liverpool"
   },
   {
+   "iso": "2027-01-13T20:00:00.000Z",
+   "comp": "Carabao Cup",
+   "home": true,
+   "h": "Liverpool v Crystal Palace"
+  },
+  {
    "iso": "2027-01-16T15:00:00.000Z",
    "comp": "Premier League",
    "home": true,
@@ -290,12 +303,6 @@
    "comp": "Champions League",
    "home": true,
    "h": "Liverpool v Lens"
-  },
-  {
-   "iso": "2027-01-30T12:30:00.000Z",
-   "comp": "Premier League",
-   "home": true,
-   "h": "Liverpool v Everton"
   }
  ],
  "pl": [

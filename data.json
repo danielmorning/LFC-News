@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T04:45:25.258Z",
+ "updated": "2026-12-22T05:43:44.225Z",
  "errors": [],
  "news": [
   {
@@ -22,6 +22,13 @@
    "url": "https://www.football365.com/liverpool",
    "iso": "2026-12-21T19:38:36.000Z",
    "s": "Latest Liverpool news, transfer news, fixtures, results and features from Football365."
+  },
+  {
+   "h": "TEAM NEWS | HOW THE REDS WILL LINE-UP AGAINST FC PORTO",
+   "src": "Premier League",
+   "url": "https://www.premierleague.com/es/news/4631228/team-news-how-the-reds-will-line-up-against-fc-porto",
+   "iso": "2026-12-21T17:07:35.000Z",
+   "s": "!Image 22 Alonso explicó por qué Palmer no es titular contra el Aston Villa!Image 23 Emery hace dos cambios ante el Chelsea!Image 24 La alineación del Chelsea ante Aston VillaXabi Alonso brinda novedades sobre los lesionados del ChelseaJoão Pedro podría volver ante Aston Villa!Image 25 Emery confirmó dos ausencias para su visita al Chelsea!Image 26 Cunha, entre los tres jugadores clave que serán evaluadosArteta..."
   },
   {
    "h": "Liverpool: GAME OVER as winger has ‘decided to leave’ Anfield – Fabrizio Romano",
@@ -52,11 +59,11 @@
    "s": "Dermot Gallagher and the Ref Watch panel discuss whether Destiny Udogie should have had a penalty for Tottenham after a challenge from Liverpools Bradley Barcola."
   },
   {
-   "h": "Liverpool news: Gakpo does it again for Reds",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.com/sport/football/articles/c65yy8vy3dljo?xtor",
-   "iso": "2026-12-21T10:21:02.000Z",
-   "s": "BBC Homepage Skip to content Accessibility Help Your account Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live More menu More menu Search BBC Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live Close menu BBC Sport Menu Home Football Cricket Formula 1 Rugby U Tennis Golf Cycling Athletics More A-Z Sports American Football Athletics Basketball..."
+   "h": "Chelsea star aims dig at Liverpool fans who are ‘first to say bad things’ after 2023 ‘regret’",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/chelsea-takes-aim-liverpool-fans-regret-2023-decision-blame-klopp-for",
+   "iso": "2026-12-21T11:16:00.000Z",
+   "s": "Chelsea star Romeo Lavia has aimed a dig at Liverpool fans after they jeered him and Moises Caicedo during the Blues 3-0 win over the Reds. Xabi Alonso’s side put in their best performance of the…"
   },
   {
    "h": "Romano reveals Liverpool are ‘working on’ £58m signing in ‘realistic’ January transfer",
@@ -64,13 +71,6 @@
    "url": "https://www.football365.com/news/liverpool-romano-working-on-camara-monaco-realistic-january-transfer",
    "iso": "2026-12-21T09:30:52.000Z",
    "s": "😮\"I’m told the club working on the Lamine Camara topic is more Liverpool.\""
-  },
-  {
-   "h": "Liverpool transfer rumours: Bayern Munich eye Rio Ngumoha",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.com/sport/football/articles/c6rmmwlrmz4yo?xtor",
-   "iso": "2026-12-21T07:54:46.000Z",
-   "s": "BBC Homepage Skip to content Accessibility Help Your account Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live More menu More menu Search BBC Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live Close menu BBC Sport Menu Home Football Cricket Formula 1 Rugby U Tennis Golf Cycling Athletics More A-Z Sports American Football Athletics Basketball..."
   },
   {
    "h": "Liverpool make fresh approach to sign Real Madrid star Endrick on January loan",
@@ -111,14 +111,6 @@
    "tag": "TRUSTED"
   },
   {
-   "h": "Chelsea star aims dig at Liverpool fans who are ‘first to say bad things’ after 2023 ‘regret’",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/chelsea-takes-aim-liverpool-fans-regret-2023-decision-blame-klopp-for",
-   "iso": "2026-12-21T19:17:57.000Z",
-   "s": "Chelsea star Romeo Lavia has aimed a dig at Liverpool fans after they jeered him and Moises Caicedo during the Blues 3-0 win over the Reds. Xabi Alonso’s side put in their best performance of the…",
-   "tag": "RUMOUR"
-  },
-  {
    "h": "‘Ready to leave the club’: Fabrizio Romano confirms Liverpool fan favourite has made January transfer decision",
    "src": "LiveScore",
    "url": "https://www.livescore.com/en/news/football/premier-league/ready-to-leave-the-club-fabrizio-romano-confirms-liverpool-fan-favourite-has-made-january-transfer-decision-caughtoffside/",
@@ -141,6 +133,14 @@
    "iso": "2026-12-21T11:27:32.000Z",
    "s": "Dermot Gallagher and the Ref Watch panel discuss whether Destiny Udogie should have had a penalty for Tottenham after a challenge from Liverpools Bradley Barcola.",
    "tag": "TRUSTED"
+  },
+  {
+   "h": "Chelsea star aims dig at Liverpool fans who are ‘first to say bad things’ after 2023 ‘regret’",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/chelsea-takes-aim-liverpool-fans-regret-2023-decision-blame-klopp-for",
+   "iso": "2026-12-21T11:16:00.000Z",
+   "s": "Chelsea star Romeo Lavia has aimed a dig at Liverpool fans after they jeered him and Moises Caicedo during the Blues 3-0 win over the Reds. Xabi Alonso’s side put in their best performance of the…",
+   "tag": "RUMOUR"
   },
   {
    "h": "Liverpool were ready to move for Endrick during the summer transfer window",
@@ -204,8 +204,7 @@
    "h": "Chiesa and Gakpo fitness update",
    "src": "Premier League",
    "url": "https://www.premierleague.com/ar/news/4491462/chiesa-and-gakpo-fitness-update",
-   "iso": "2026-12-22T01:14:25.000Z",
-   "s": "!Image 23 ألونسو يوضح سبب عدم مشاركة بالمر أساسيًا أمام أستون فيلا!Image 24 إيمري يُجري تغييرين أمام تشيلسي.. شاهد تشكيلة أستون فيلا!Image 25 هل يشارك جواو بيدرو أساسيًا؟ شاهد تشكيلة تشيلسي!Image 26 ألونسو يكشف آخر مستجدات إصابات جيمس وجيتنز وهاتو!Image 27 هل يعود جواو بيدرو أمام أستون فيلا؟ ألونسو يقدّم تحديثًا!Image 28 غيابان في صفوف أستون فيلا قبل مواجهة تشيلسي.. وإيمري يؤكد!Image 29 أخبار فريق يونايتد: مشاركة..."
+   "iso": "2026-12-22T01:14:25.000Z"
   },
   {
    "h": "Gakpo does it again for Reds",
@@ -218,8 +217,7 @@
    "h": "Newcastle hit by triple injury setback after defeat to Liverpool",
    "src": "Premier League",
    "url": "https://www.premierleague.com/ar/news/4392109/newcastle-hit-by-triple-injury-setback-after-defeat-to-liverpool",
-   "iso": "2026-12-20T18:05:59.000Z",
-   "s": "!Image 23 ألونسو يوضح سبب عدم مشاركة بالمر أساسيًا أمام أستون فيلا!Image 24 إيمري يُجري تغييرين أمام تشيلسي.. شاهد تشكيلة أستون فيلا!Image 25 هل يشارك جواو بيدرو أساسيًا؟ شاهد تشكيلة تشيلسي!Image 26 ألونسو يكشف آخر مستجدات إصابات جيمس وجيتنز وهاتو!Image 27 هل يعود جواو بيدرو أمام أستون فيلا؟ ألونسو يقدّم تحديثًا!Image 28 غيابان في صفوف أستون فيلا قبل مواجهة تشيلسي.. وإيمري يؤكد!Image 29 أخبار فريق يونايتد: مشاركة..."
+   "iso": "2026-12-20T18:05:59.000Z"
   },
   {
    "h": "Transfer news: Federico Chiesa to leave Liverpool in January as Spurs outcast Richarlison nears move to Turkey - Paper Talk",
@@ -227,6 +225,24 @@
    "url": "https://www.skysports.com/football/news/13626330/transfer-news-federico-chiesa-to-leave-liverpool-in-january-as-spurs-outcast-richarlison-nears-move-to-turkey-paper-talk",
    "iso": "2026-12-20T15:01:00.000Z",
    "s": "Plus: Andoni Iraola says there is no doubt that Liverpool want to keep Rio Ngumoha; Man United star Bryan Mbeumo could be set for an injury lay-off; Bournemouth star Alex Scott remains on Chelseas radar; Arsenal discuss whether to pursue a move for Ollie Watkins in January"
+  },
+  {
+   "h": "Liverpool v Spurs: Team news, form guide, past meetings",
+   "src": "Premier League",
+   "url": "https://www.premierleague.com/en/news/4797377/liverpool-v-spurs-team-news-form-guide-past-meetings",
+   "iso": "2026-12-20T07:21:04.000Z"
+  },
+  {
+   "h": "Araujo suspended for Liverpool's match at Hull",
+   "src": "Premier League",
+   "url": "https://www.premierleague.com/en/news/4799246/araujo-suspended-for-liverpools-match-at-hull",
+   "iso": "2026-12-20T07:20:11.000Z"
+  },
+  {
+   "h": "Liverpool v Spurs: Team news, form guide, past meeetings",
+   "src": "Premier League",
+   "url": "https://www.premierleague.com/en/news/4797376/liverpool-v-spurs-team-news-form-guide-past-meeetings",
+   "iso": "2026-12-19T18:41:13.000Z"
   },
   {
    "h": "Brentford v Liverpool team news: Schade and Schuster injury update",

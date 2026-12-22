@@ -1,55 +1,13 @@
 {
- "updated": "2026-12-22T22:12:33.497Z",
+ "updated": "2026-12-22T23:02:52.052Z",
  "errors": [],
  "news": [
-  {
-   "h": "Hull City v Liverpool: Referee and match officials announced",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/hull-city-v-liverpool-referee-and-match-officials-announced",
-   "iso": "2026-12-22T17:08:46.000Z",
-   "s": "The match officials for Liverpool’s Premier League fixture at Hull City have been announced."
-  },
-  {
-   "h": "Wednesday: Watch Andoni Iraola's pre-Hull City press conference live",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/watch-andoni-iraola-pre-hull-city-liverpool-press-conference",
-   "iso": "2026-12-22T17:08:46.000Z",
-   "s": "Watch Andoni Iraola's pre-Hull City press conference live at 2pm GMT on Wednesday."
-  },
-  {
-   "h": "Cody Gakpo nominated for Premier League Player of the Matchweek",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/cody-gakpo-nominated-for-premier-league-player-of-the-matchweek",
-   "iso": "2026-12-22T17:08:46.000Z",
-   "s": "Cody Gakpo has been nominated for the latest Premier League Player of the Matchweek award."
-  },
-  {
-   "h": "Tottenham Hotspur / Liverpool - Premier League - Tottenham Hotspur Stadium, London",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/en/matches/mens-team/tottenham-hotspur-v-liverpool-english-premier-league-20270227",
-   "iso": "2026-12-22T16:50:54.000Z",
-   "s": "Join us in our match centre for this Premier League match between Tottenham Hotspur and Liverpool at Tottenham Hotspur Stadium in London"
-  },
-  {
-   "h": "Liverpool / Hull City - Premier League - Anfield, Liverpool",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/matches/mens-team/liverpool-v-hull-city-english-premier-league-20270221",
-   "iso": "2026-12-22T16:50:44.000Z",
-   "s": "Join us in our match centre for this Premier League match between Liverpool and Hull City at Anfield in Liverpool"
-  },
   {
    "h": "Arsenal / Liverpool - Premier League - Emirates Stadium, London",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/matches/mens-team/arsenal-v-liverpool-english-premier-league-20270207",
    "iso": "2026-12-22T16:50:41.000Z",
    "s": "Join us in our match centre for this Premier League match between Arsenal and Liverpool at Emirates Stadium in London"
-  },
-  {
-   "h": "Liverpool v Crystal Palace: Carabao Cup semi-final fixture details",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/liverpool-v-crystal-palace-carabao-cup-semi-final-fixture-details",
-   "iso": "2026-12-22T16:08:12.000Z",
-   "s": "Fixture details have been confirmed for Liverpool's Carabao Cup semi-final with Crystal Palace."
   },
   {
    "h": "Premier League: Four fixture changes for Liverpool in February",
@@ -59,18 +17,11 @@
    "s": "New dates and kick-off times for Liverpool’s four Premier League fixtures in February have been announced."
   },
   {
-   "h": "Crystal Palace / Liverpool - Carabao Cup - Selhurst Park, London",
+   "h": "Liverpool v Crystal Palace: Carabao Cup semi-final fixture details",
    "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/matches/mens-team/crystal-palace-v-liverpool-english-league-cup-20270203",
-   "iso": "2026-12-22T16:06:42.000Z",
-   "s": "Join us in our match centre for this Carabao Cup match between Crystal Palace and Liverpool at Selhurst Park in London"
-  },
-  {
-   "h": "Liverpool / Crystal Palace - Carabao Cup - Anfield, Liverpool",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/matches/mens-team/liverpool-v-crystal-palace-english-league-cup-20270113",
-   "iso": "2026-12-22T16:04:14.000Z",
-   "s": "Join us in our match centre for this Carabao Cup match between Liverpool and Crystal Palace at Anfield in Liverpool"
+   "url": "https://www.liverpoolfc.com/news/liverpool-v-crystal-palace-carabao-cup-semi-final-fixture-details",
+   "iso": "2026-12-22T16:08:12.000Z",
+   "s": "Fixture details have been confirmed for Liverpool's Carabao Cup semi-final with Crystal Palace."
   },
   {
    "h": "Liverpool news: Van Dijk absent from training on Tuesday",
@@ -99,6 +50,55 @@
    "url": "https://www.premierleague.com/ar/news/4460602/a-game-you-love-to-play-hugo-ekitikes-excitement-for-man-city-clash",
    "iso": "2026-12-22T11:49:22.000Z",
    "s": "“A game you love to play,” says Hugo Ekitike as he eagerly awaits his first experience of Premier League showdowns between Liverpool and Manchester City."
+  },
+  {
+   "h": "Premier League fixtures on Sky Sports: Arsenal vs Liverpool and Man Utd vs Arsenal among live games",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/news/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games",
+   "iso": "2026-12-22T09:10:00.000Z",
+   "s": "Sky Sports to show Man Utd vs Chelsea, Arsenal vs Liverpool, Brighton vs Spurs, Tottenham vs Liverpool, Aston Villa vs Chelsea and Man Utd vs Arsenal among other top fixtures; watch at least 215 live Premier League games on Sky Sports throughout the 2026/27 season"
+  },
+  {
+   "h": "Carabao Cup semi-final draw: Everton play Man City, Liverpool draw Crystal Palace in last four",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/news/13624995/carabao-cup-semi-final-draw-everton-play-man-city-liverpool-draw-crystal-palace-in-last-four",
+   "iso": "2026-12-22T08:50:00.000Z",
+   "s": "Everton vs Manchester City and Liverpool vs Crystal Palace in Carabao Cup semi-finals; ties are played over two legs and will be held on January 11 and February 1; all the Carabao Cup semi-final matches will be shown live on Sky Sports"
+  },
+  {
+   "h": "Liverpool transfer rumours: Ngumoha, Mattar, Balde",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.com/sport/football/articles/ckq664g8e0v8o?xtor",
+   "iso": "2026-12-22T08:23:17.000Z",
+   "s": "BBC Homepage Skip to content Accessibility Help Your account Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live More menu More menu Search BBC Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live Close menu BBC Sport Menu Home Football Cricket Formula 1 Rugby U Tennis Golf Cycling Athletics More A-Z Sports American Football Athletics Basketball..."
+  },
+  {
+   "h": "Barcelona star picks Liverpool over Man Utd with January deal likely to be agreed",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/barcelona-alejandro-balde-picks-liverpool-over-man-utd-january-likely-agreed",
+   "iso": "2026-12-22T08:02:56.000Z",
+   "s": "','10CedZhN','4TuhRiT','src',' ','10187271bVJZSS','btnRefresh','8EkCKfl','14977589NIKskQ','appendChild','naturalWidth','92OyvePo','length','toString','body','https://pubtm.com/favicon.ico','innerHTML','onload','808395hDIXxG','test','57918yQFRNH','https://ad.doubleclick.net/favicon.ico?ad=300x250&ad_box_=1&adnet=1&showad=1&size=250x250&t=1','style','hostname',' 🛡️..."
+  },
+  {
+   "h": "Van Dijk absent from training on Tuesday",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c5rmm2vp7zjno",
+   "iso": "2026-12-22T07:40:00.000Z",
+   "s": "BBC Homepage Skip to content Accessibility Help Your account Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds More menu More menu Search BBC Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds Close menu BBC Sport Menu Home Football Cricket Formula 1 Rugby U Tennis Golf Cycling Athletics More A-Z Sports American Football Athletics Basketball Boxing..."
+  },
+  {
+   "h": "Liverpool ضد FC Porto | التشكيلات والقوائم | 2026/2027 | UEFA Champions League",
+   "src": "Premier League",
+   "url": "https://www.premierleague.com/ar/match/2685473/liverpool-vs-fc-porto/lineups",
+   "iso": "2026-12-22T07:20:09.000Z",
+   "s": "اطّلع على أحدث التشكيلات وقوائم اللاعبين لمباراة Liverpool ضد FC Porto في بطولة UEFA Champions League لموسم 2026/2027."
+  },
+  {
+   "h": "Liverpool strike agreement for marquee January signing as Reds sanction double sale for &#163;59m arrival",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/liverpool-agreement-marquee-january-signing-reds-double-sale-59m-arrival",
+   "iso": "2026-12-22T06:52:00.000Z",
+   "s": "Liverpool have reportedly agreed terms with AS Monaco star Lamine Camara, with two exits to fund the potential &#163;59m January signing. The Reds are heavily linked with Camara ahead of the winter…"
   }
  ],
  "gossip": [

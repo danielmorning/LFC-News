@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:29:35.176Z",
+ "updated": "2026-12-22T22:12:33.497Z",
  "errors": [],
  "news": [
   {
@@ -29,6 +29,13 @@
    "url": "https://www.liverpoolfc.com/en/matches/mens-team/tottenham-hotspur-v-liverpool-english-premier-league-20270227",
    "iso": "2026-12-22T16:50:54.000Z",
    "s": "Join us in our match centre for this Premier League match between Tottenham Hotspur and Liverpool at Tottenham Hotspur Stadium in London"
+  },
+  {
+   "h": "Liverpool / Hull City - Premier League - Anfield, Liverpool",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/matches/mens-team/liverpool-v-hull-city-english-premier-league-20270221",
+   "iso": "2026-12-22T16:50:44.000Z",
+   "s": "Join us in our match centre for this Premier League match between Liverpool and Hull City at Anfield in Liverpool"
   },
   {
    "h": "Arsenal / Liverpool - Premier League - Emirates Stadium, London",
@@ -92,13 +99,6 @@
    "url": "https://www.premierleague.com/ar/news/4460602/a-game-you-love-to-play-hugo-ekitikes-excitement-for-man-city-clash",
    "iso": "2026-12-22T11:49:22.000Z",
    "s": "“A game you love to play,” says Hugo Ekitike as he eagerly awaits his first experience of Premier League showdowns between Liverpool and Manchester City."
-  },
-  {
-   "h": "Premier League fixtures on Sky Sports: Arsenal vs Liverpool and Man Utd vs Arsenal among live games",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games",
-   "iso": "2026-12-22T09:10:00.000Z",
-   "s": "Sky Sports to show Man Utd vs Chelsea, Arsenal vs Liverpool, Brighton vs Spurs, Tottenham vs Liverpool, Aston Villa vs Chelsea and Man Utd vs Arsenal among other top fixtures; watch at least 215 live Premier League games on Sky Sports throughout the 2026/27 season"
   }
  ],
  "gossip": [
@@ -116,14 +116,6 @@
    "url": "https://www.skysports.com/football/news/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games",
    "iso": "2026-12-22T16:23:03.000Z",
    "s": "Sky Sports to show Man Utd vs Chelsea, Arsenal vs Liverpool, Brighton vs Spurs, Tottenham vs Liverpool, Aston Villa vs Chelsea and Man Utd vs Arsenal among other top fixtures; watch at least 215 live Premier League games on Sky Sports throughout the 2026/27 season",
-   "tag": "TRUSTED"
-  },
-  {
-   "h": "David Ornstein’s The Athletic FC Q&A: Man Utd relegation clauses? Gibbs-White’s future? Liverpool ownership?",
-   "src": "The Athletic",
-   "url": "https://www.nytimes.com/athletic/7883242/2026/12/22/ornstein-transfers-man-utd-gibbs-white/",
-   "iso": "2026-12-22T16:20:09.000Z",
-   "s": "Our football correspondent answers readers' questions. This week's are on Old Trafford deals, an Anfield takeover and Forest's January plans…",
    "tag": "TRUSTED"
   },
   {
@@ -149,6 +141,14 @@
    "iso": "2026-12-22T08:58:06.000Z",
    "s": "Liverpool are to turn their attention to signing a midfielder and/or full-back after bolstering their attack this summer, and Camara increasingly looks a realistic option for the Reds. Now, Liverpool…",
    "tag": "RUMOUR"
+  },
+  {
+   "h": "David Ornstein’s The Athletic FC Q&A: Man Utd relegation clauses? Gibbs-White’s future? Liverpool ownership?",
+   "src": "The Athletic",
+   "url": "https://www.nytimes.com/athletic/7883242/2026/12/22/ornstein-transfers-man-utd-gibbs-white/",
+   "iso": "2026-12-22T08:20:00.000Z",
+   "s": "Our football correspondent answers readers' questions. This week's are on Old Trafford deals, an Anfield takeover and Forest's January plans…",
+   "tag": "TRUSTED"
   },
   {
    "h": "Liverpool strike agreement for marquee January signing as Reds sanction double sale for &#163;59m arrival",

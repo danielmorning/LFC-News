@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T18:41:01.140Z",
+ "updated": "2026-12-22T19:45:45.924Z",
  "errors": [],
  "news": [
+  {
+   "h": "Hull City v Liverpool: Referee and match officials announced",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/hull-city-v-liverpool-referee-and-match-officials-announced",
+   "iso": "2026-12-22T17:08:46.000Z",
+   "s": "The match officials for Liverpool’s Premier League fixture at Hull City have been announced."
+  },
   {
    "h": "Wednesday: Watch Andoni Iraola's pre-Hull City press conference live",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/watch-andoni-iraola-pre-hull-city-liverpool-press-conference",
    "iso": "2026-12-22T17:08:46.000Z",
    "s": "Watch Andoni Iraola's pre-Hull City press conference live at 2pm GMT on Wednesday."
-  },
-  {
-   "h": "Hull City v Liverpool: Referee and match officials announced",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/hull-city-v-liverpool-referee-and-match-officials-announced",
-   "iso": "2026-12-22T16:52:30.000Z",
-   "s": "The match officials for Liverpool’s Premier League fixture at Hull City have been announced."
   },
   {
    "h": "Tottenham Hotspur / Liverpool - Premier League - Tottenham Hotspur Stadium, London",
@@ -128,10 +128,10 @@
   },
   {
    "h": "Liverpool considering handing Iraola important puzzle piece in January – Fabrizio Romano",
-   "src": "The Empire of The Kop",
-   "url": "https://www.empireofthekop.com/2026/12/22/liverpool-considering-handing-iraola-important-puzzle-piece-in-january-fabrizio-romano/",
-   "iso": "2026-12-22T09:08:24.000Z",
-   "s": "Liverpool are now considered the &#8216;most concrete&#8217; club with regard to the possibility of signing Lamine Camara, according to Fabrizio Romano. Chelsea came incredibly close to sealing a d…",
+   "src": "Empire of the Kop on MSN",
+   "url": "https://www.msn.com/en-gb/sport/football/liverpool-considering-handing-iraola-important-puzzle-piece-in-january-fabrizio-romano/ar-AA2k875b",
+   "iso": "2026-12-22T08:44:33.000Z",
+   "s": "Liverpool are now considered the ‘most concrete’ club with regard to the possibility of signing Lamine Camara, according to Fabrizio Romano. Chelsea came incredibly close to sealing a deal for the…",
    "tag": "TRUSTED"
   },
   {
@@ -234,13 +234,6 @@
    "url": "https://www.premierleague.com/en/news/4799246/araujo-suspended-for-liverpools-match-at-hull",
    "iso": "2026-12-20T07:20:11.000Z",
    "s": "!Image 29 Alonso on why Palmer didn't start v Aston Villa!Image 30 Alonso provides injury update on James, Gittens and Hato!Image 31 Ipswich part company with manager Gary O'Neil!Image 32 Iraola explains why he took Szoboszlai off!Image 33 Le Bris injury update on FIVE Sunderland players"
-  },
-  {
-   "h": "Brentford v Liverpool team news: Schade and Schuster injury update",
-   "src": "Premier League",
-   "url": "https://www.premierleague.com/ar/news/4737588/brentford-v-liverpool-team-news-schade-and-schuster-injury-update",
-   "iso": "2026-12-19T07:34:47.000Z",
-   "s": "Keith Andrews provides injury update on Jannik Schuster and Kevin Schade ahead of Premier League game against Liverpool at Gtech Community Stadium; Bees' head coach also discusses Sepp van den Berg, Nathan Collins, Mikkel Damsgaard, Mamadou Sangaré and Dango Ouattara"
   }
  ],
  "fix": [

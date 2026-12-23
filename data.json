@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:43:48.732Z",
+ "updated": "2026-12-23T04:46:45.610Z",
  "errors": [],
  "news": [
   {
@@ -119,14 +119,6 @@
    "tag": "TRUSTED"
   },
   {
-   "h": "David Ornstein’s The Athletic FC Q&A: Man Utd relegation clauses? Gibbs-White’s future? Liverpool ownership?",
-   "src": "The Athletic",
-   "url": "https://www.nytimes.com/athletic/7883242/2026/12/22/ornstein-transfers-man-utd-gibbs-white/",
-   "iso": "2026-12-22T16:20:09.000Z",
-   "s": "Our football correspondent answers readers' questions. This week's are on Old Trafford deals, an Anfield takeover and Forest's January plans…",
-   "tag": "TRUSTED"
-  },
-  {
    "h": "Fabrizio Romano: Liverpool are ‘working on’ huge January signing",
    "src": "Yahoo Sports",
    "url": "https://sports.yahoo.com/soccer/articles/fabrizio-romano-liverpool-working-huge-145000269.html",
@@ -148,6 +140,14 @@
    "url": "https://www.msn.com/en-gb/sport/football/liverpool-considering-handing-iraola-important-puzzle-piece-in-january-fabrizio-romano/ar-AA2k875b",
    "iso": "2026-12-22T08:44:33.000Z",
    "s": "Liverpool are now considered the ‘most concrete’ club with regard to the possibility of signing Lamine Camara, according to Fabrizio Romano. Chelsea came incredibly close to sealing a deal for the…",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "David Ornstein’s The Athletic FC Q&A: Man Utd relegation clauses? Gibbs-White’s future? Liverpool ownership?",
+   "src": "The Athletic",
+   "url": "https://www.nytimes.com/athletic/7883242/2026/12/22/ornstein-transfers-man-utd-gibbs-white/",
+   "iso": "2026-12-22T08:20:00.000Z",
+   "s": "Our football correspondent answers readers' questions. This week's are on Old Trafford deals, an Anfield takeover and Forest's January plans…",
    "tag": "TRUSTED"
   },
   {
@@ -205,6 +205,12 @@
    "src": "Premier League",
    "url": "https://www.premierleague.com/ar/news/4630762/liverpool-v-psg-isak-starts-salah-and-ngumoha-subs",
    "iso": "2026-12-22T12:20:22.000Z"
+  },
+  {
+   "h": "Iraola provides injury update on Brooks and Christie",
+   "src": "Premier League",
+   "url": "https://www.premierleague.com/ar/news/4549155/iraola-provides-injury-update-on-brooks-and-christie",
+   "iso": "2026-12-22T05:04:38.000Z"
   },
   {
    "h": "Gakpo does it again for Reds",

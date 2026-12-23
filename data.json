@@ -1,7 +1,14 @@
 {
- "updated": "2026-12-23T01:40:51.624Z",
+ "updated": "2026-12-23T02:44:23.642Z",
  "errors": [],
  "news": [
+  {
+   "h": "Liverpool squad make Christmas visit to Alder Hey",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/video/liverpool-squad-make-christmas-visit-to-alder-hey",
+   "iso": "2026-12-23T02:08:10.000Z",
+   "s": "Following the visit by Liverpool FC Women earlier in December, the Liverpool men’s squad made their annual Christmas visit to Alder Hey Children’s Hospital on Tuesday to spread some festive magic. 🔴 Get closer to LFC with All Red Video! Spoiler-free full match replays on demand, exclusive interviews, live audio and much more available now with a 14 day free trial. - Full details can be found at..."
+  },
   {
    "h": "Hull City v Liverpool: Referee and match officials announced",
    "src": "Liverpool FC",
@@ -92,13 +99,6 @@
    "url": "https://www.football365.com/liverpool",
    "iso": "2026-12-22T15:08:41.000Z",
    "s": "Latest Liverpool news, transfer news, fixtures, results and features from Football365."
-  },
-  {
-   "h": "'A game you love to play' - Hugo Ekitike's excitement for Man City clash",
-   "src": "Premier League",
-   "url": "https://www.premierleague.com/ar/news/4460602/a-game-you-love-to-play-hugo-ekitikes-excitement-for-man-city-clash",
-   "iso": "2026-12-22T11:49:22.000Z",
-   "s": "“A game you love to play,” says Hugo Ekitike as he eagerly awaits his first experience of Premier League showdowns between Liverpool and Manchester City."
   }
  ],
  "gossip": [
@@ -127,14 +127,6 @@
    "tag": "TRUSTED"
   },
   {
-   "h": "Liverpool strike agreement for marquee January signing as Reds sanction double sale for £59m arrival",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-agreement-marquee-january-signing-reds-double-sale-59m-arrival",
-   "iso": "2026-12-22T12:25:34.000Z",
-   "s": "Liverpool have reportedly agreed terms with AS Monaco star Lamine Camara, with two exits to fund the potential &#163;59m January signing. The Reds are heavily linked with Camara ahead of the winter…",
-   "tag": "RUMOUR"
-  },
-  {
    "h": "Liverpool now 'clearly pushing' for £59m star as 'more realistic' January signing with Chelsea hijack off",
    "src": "Football365",
    "url": "https://www.football365.com/news/liverpool-clearly-pushing-59m-star-realistic-january-signing-chelsea-hijack-off",
@@ -157,6 +149,14 @@
    "iso": "2026-12-22T08:20:00.000Z",
    "s": "Our football correspondent answers readers' questions. This week's are on Old Trafford deals, an Anfield takeover and Forest's January plans…",
    "tag": "TRUSTED"
+  },
+  {
+   "h": "Liverpool strike agreement for marquee January signing as Reds sanction double sale for &#163;59m arrival",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/liverpool-agreement-marquee-january-signing-reds-double-sale-59m-arrival",
+   "iso": "2026-12-22T06:52:00.000Z",
+   "s": "Liverpool have reportedly agreed terms with AS Monaco star Lamine Camara, with two exits to fund the potential &#163;59m January signing. The Reds are heavily linked with Camara ahead of the winter…",
+   "tag": "RUMOUR"
   },
   {
    "h": "Ronald Araujo drops latest hint on Liverpool transfer in ‘what we needed’ claim",

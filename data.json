@@ -1,20 +1,13 @@
 {
- "updated": "2026-12-23T12:48:01.051Z",
+ "updated": "2026-12-23T13:54:30.086Z",
  "errors": [],
  "news": [
   {
-   "h": "Sergej Jakirovic press conference: Hull City vs Liverpool",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.com/sport/football/articles/c5wyyl39493lo",
-   "iso": "2026-12-23T08:37:52.000Z",
-   "s": "BBC Homepage Skip to content Accessibility Help Your account Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live More menu More menu Search BBC Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live Close menu BBC Sport Menu Home Football Cricket Formula 1 Rugby U Tennis Golf Cycling Athletics More A-Z Sports American Football Athletics Basketball..."
-  },
-  {
-   "h": "Liverpool transfer rumours: Giovanni Leoni",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.com/sport/football/articles/ck5yy803e6d7o?xtor",
-   "iso": "2026-12-23T08:00:40.000Z",
-   "s": "BBC Homepage Skip to content Accessibility Help Your account Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live More menu More menu Search BBC Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live Close menu BBC Sport Menu Home Football Cricket Formula 1 Rugby U Tennis Golf Cycling Athletics More A-Z Sports American Football Athletics Basketball..."
+   "h": "Cody Gakpo wins Premier League Player of the Matchweek prize",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/cody-gakpo-wins-premier-league-player-of-the-matchweek-prize",
+   "iso": "2026-12-23T13:03:17.000Z",
+   "s": "Cody Gakpo is the winner of the latest Premier League Player of the Matchweek prize."
   },
   {
    "h": "Emirates FA Cup Round 3 - Nottingham Forest v Liverpool",
@@ -38,18 +31,32 @@
    "s": "RB Leipzig standout Antonio Nusa is said to be a leading target, though Sky Sports say Arsenal ‘would have to break their own transfer record to prise the &#163;100m-plus forward away mid-season as the…"
   },
   {
-   "h": "Liverpool squad make Christmas visit to Alder Hey",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/video/liverpool-squad-make-christmas-visit-to-alder-hey",
-   "iso": "2026-12-23T02:08:10.000Z",
-   "s": "Following the visit by Liverpool FC Women earlier in December, the Liverpool men’s squad made their annual Christmas visit to Alder Hey Children’s Hospital on Tuesday to spread some festive magic. 🔴 Get closer to LFC with All Red Video! Spoiler-free full match replays on demand, exclusive interviews, live audio and much more available now with a 14 day free trial. - Full details can be found at..."
-  },
-  {
    "h": "Carabao Cup semi-final draw: Everton play Man City, Liverpool draw Crystal Palace in last four",
    "src": "Sky Sports",
    "url": "https://www.skysports.com/football/news/13624995/carabao-cup-semi-final-draw-everton-play-man-city-liverpool-draw-crystal-palace-in-last-four",
    "iso": "2026-12-23T00:59:54.000Z",
    "s": "Everton vs Manchester City and Liverpool vs Crystal Palace in Carabao Cup semi-finals; ties are played over two legs and will be held on January 11 and February 1; all the Carabao Cup semi-final matches will be shown live on Sky Sports"
+  },
+  {
+   "h": "Pochettino ‘pushing’ Man Utd to sign ex-Liverpool striker amid TWO reasons for potential shock transfer",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/pochettino-pushing-man-utd-sign-ex-liverpool-striker-shock-january-transfer",
+   "iso": "2026-12-22T23:33:00.000Z",
+   "s": "Mauricio Pochettino is reportedly ‘pushing’ Manchester United to sign former Liverpool striker Darwin Nunez in the January transfer window. The Red Devils need to be busy in the January transfer…"
+  },
+  {
+   "h": "Liverpool vs FC Porto Match Preview & Report | 2026/2027 | UEFA Champions League",
+   "src": "Premier League",
+   "url": "https://www.premierleague.com/en/match/2685473/liverpool-vs-fc-porto/overview",
+   "iso": "2026-12-22T22:51:25.000Z",
+   "s": "Read the match preview & report for Liverpool vs FC Porto in the UEFA Champions League 2026/2027 season, including match info, team form & any broadcast information, on the official website of the Premier League."
+  },
+  {
+   "h": "The best of Liverpool's Premier League Trophy celebrations",
+   "src": "Premier League",
+   "url": "https://www.premierleague.com/ar/news/4320914/in-photos-liverpool-lift-the-premier-league-trophy-at-anfield",
+   "iso": "2026-12-22T20:41:59.000Z",
+   "s": "See Liverpool's Trophy lift and all the best moments as the Reds are crowned champions at Anfield"
   },
   {
    "h": "Hull City v Liverpool: Referee and match officials announced",
@@ -80,13 +87,6 @@
    "s": "Join us in our match centre for this Premier League match between Tottenham Hotspur and Liverpool at Tottenham Hotspur Stadium in London"
   },
   {
-   "h": "Coventry City / Liverpool - Premier League - Coventry Building Society Arena, Coventry",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/matches/mens-team/coventry-city-v-liverpool-english-premier-league-20270210",
-   "iso": "2026-12-22T16:50:53.000Z",
-   "s": "Join us in our match centre for this Premier League match between Coventry City and Liverpool at Coventry Building Society Arena in Coventry"
-  },
-  {
    "h": "Liverpool / Hull City - Premier League - Anfield, Liverpool",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/matches/mens-team/liverpool-v-hull-city-english-premier-league-20270221",
@@ -102,14 +102,6 @@
   }
  ],
  "gossip": [
-  {
-   "h": "‘No chance’ – Fabrizio Romano claims one player absolutely won’t be leaving Liverpool in January",
-   "src": "Empire of the Kop",
-   "url": "https://www.empireofthekop.com/2026/12/23/romano-no-chance-leoni-liverpool-loan-exit-january/",
-   "iso": "2026-12-23T03:53:00.000Z",
-   "s": "Fabrizio Romano has reported that Liverpool will block any approaches regarding a prospective January loan move for one player at Anfield. The Reds&#8217; defensive options are soon set to be bolst…",
-   "tag": "TRUSTED"
-  },
   {
    "h": "Liverpool must sign Lamine Camara in January as Fabrizio Romano confirms transfer interest",
    "src": "Rousing The Kop",
@@ -191,11 +183,19 @@
    "tag": "TRUSTED"
   },
   {
-   "h": "Ronald Araujo drops latest hint on Liverpool transfer in ‘what we needed’ claim",
+   "h": "Liverpool considering handing Iraola important puzzle piece in January – Fabrizio Romano",
+   "src": "The Empire of The Kop",
+   "url": "https://www.empireofthekop.com/2026/12/22/liverpool-considering-handing-iraola-important-puzzle-piece-in-january-fabrizio-romano/",
+   "iso": "2026-12-22T09:08:24.000Z",
+   "s": "Liverpool are now considered the &#8216;most concrete&#8217; club with regard to the possibility of signing Lamine Camara, according to Fabrizio Romano. Chelsea came incredibly close to sealing a d…",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "Liverpool strike agreement for marquee January signing as Reds sanction double sale for &#163;59m arrival",
    "src": "Football365",
-   "url": "https://www.football365.com/news/ronald-araujo-hint-liverpool-transfer-barcelona",
-   "iso": "2026-12-22T14:46:19.000Z",
-   "s": "Ronald Araujo has revealed the latest on his time at Liverpool 👀",
+   "url": "https://www.football365.com/news/liverpool-agreement-marquee-january-signing-reds-double-sale-59m-arrival",
+   "iso": "2026-12-22T06:52:00.000Z",
+   "s": "Liverpool have reportedly agreed terms with AS Monaco star Lamine Camara, with two exits to fund the potential &#163;59m January signing. The Reds are heavily linked with Camara ahead of the winter…",
    "tag": "RUMOUR"
   }
  ],

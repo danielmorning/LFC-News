@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T13:54:30.153Z",
+ "updated": "2026-12-24T14:44:18.069Z",
  "errors": [],
  "news": [
   {
@@ -36,6 +36,20 @@
    "url": "https://www.bbc.com/sport/football/articles/cmpddv14l54wo?xtor",
    "iso": "2026-12-24T08:15:43.000Z",
    "s": "BBC Homepage Skip to content Accessibility Help Your account Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live More menu More menu Search BBC Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live Close menu BBC Sport Menu Home Football Cricket Formula 1 Rugby U Tennis Golf Cycling Athletics More A-Z Sports American Football Athletics Basketball..."
+  },
+  {
+   "h": "Liverpool team news, injury updates vs. Hull City",
+   "src": "ESPN UK",
+   "url": "https://www.espn.co.uk/football/story/_/id/50871507/liverpool-vs-hull-city-team-news-injury-updates",
+   "iso": "2026-12-24T06:11:00.000Z",
+   "s": "It's going to be an exciting encounter on Boxing Day as Hull City host Liverpool in their Premier League match at the MKM Stadium on Saturday with. The match kicks off at 5:30 p.m. GMT."
+  },
+  {
+   "h": "Chelsea pushing for former Liverpool star as ‘concerns’ over Blues defender revealed",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/chelsea-pushing-former-liverpool-defender-jarell-quansah-concerns-wesley-fofana",
+   "iso": "2026-12-24T06:09:00.000Z",
+   "s": "Chelsea are expected to continue pushing for former Liverpool defender Jarell Quansah in January, with ‘concerns’ over one Blues defender and another considering his future. Chelsea have conceded more…"
   },
   {
    "h": "Premier League Boxing Day games: Hull vs Liverpool, Newcastle vs Man City, Man Utd vs Nottingham Forest and Crystal Palace vs Arsenal talking points",
@@ -85,20 +99,6 @@
    "url": "https://www.football365.com/news/pochettino-and-iraola-should-get-same-patience-as-winning-bell-end",
    "iso": "2026-12-23T22:46:00.000Z",
    "s": "Mikel Arteta got patience from Arsenal and other clubs could learn the same, with Mauricio Pochettino already under the spotlight."
-  },
-  {
-   "h": "Liverpool ضد FC Porto - تقديم المباراة والتقرير | 2026/2027 | UEFA Champions League",
-   "src": "Premier League",
-   "url": "https://www.premierleague.com/ar/match/2685473/liverpool-vs-fc-porto/overview",
-   "iso": "2026-12-23T20:15:27.000Z",
-   "s": "اقرأ تقديم المباراة وتقريرها لمباراة Liverpool ضد FC Porto في بطولة UEFA Champions League لموسم 2026/2027، بما في ذلك معلومات المباراة وحالة الفريقين والبث."
-  },
-  {
-   "h": "Liverpool in pole position to beat Man Utd to Barcelona star in January transfer window",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/liverpool-in-pole-position-to-beat-man-utd-to-barcelona-star-in-january-transfer-window",
-   "iso": "2026-12-23T18:27:16.000Z",
-   "s": "Barcelona defender Alejandro Balde reportedly prefers a move to Liverpool over Manchester United as he assesses his options for the January transfer window."
   }
  ],
  "gossip": [
@@ -109,6 +109,14 @@
    "iso": "2026-12-24T13:32:33.000Z",
    "s": "Fabrizio Romano has compared a transfer situation Liverpool have found themselves in with that of Alejandro Garnacho",
    "tag": "TRUSTED"
+  },
+  {
+   "h": "Liverpool: Harvey Elliott makes decision on terminating his Valencia loan spell",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/liverpool-harvey-elliott-decision-terminate-valencia-loan",
+   "iso": "2026-12-24T11:44:01.000Z",
+   "s": "Harvey Elliott has decided that he wants to leave Valencia and return to Liverpool in the January transfer window, according to reports. The Reds loaned out Elliott to the Spanish outfit in the summer…",
+   "tag": "RUMOUR"
   },
   {
    "h": "Liverpool Transfer News: Lamine Camara Back on Radar as Fabrizio Romano Names Monaco Midfielder One to Watch",
@@ -141,14 +149,6 @@
    "iso": "2026-12-24T04:26:35.000Z",
    "s": "Fabrizio Romano has revealed \"the message coming out\" of Liverpool over Rio Ngumoha's future after Andoni Iraola's comments.",
    "tag": "TRUSTED"
-  },
-  {
-   "h": "Liverpool: Harvey Elliott makes decision on terminating his Valencia loan spell",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-harvey-elliott-decision-terminate-valencia-loan",
-   "iso": "2026-12-24T03:40:00.000Z",
-   "s": "Harvey Elliott has decided that he wants to leave Valencia and return to Liverpool in the January transfer window, according to reports. The Reds loaned out Elliott to the Spanish outfit in the summer…",
-   "tag": "RUMOUR"
   },
   {
    "h": "Julian Ward pushing for critical Liverpool summer signing with January switch off the table",
@@ -191,11 +191,11 @@
    "tag": "RUMOUR"
   },
   {
-   "h": "‘No chance’: Liverpool send clear message to interested clubs as Fabrizio Romano rules out January exit for defender",
-   "src": "CaughtOffside on MSN",
-   "url": "https://www.msn.com/en-gb/news/other/no-chance-liverpool-send-clear-message-to-interested-clubs-as-fabrizio-romano-rules-out-january-exit-for-defender/ar-AA2kf0Kk",
-   "iso": "2026-12-23T17:40:27.000Z",
-   "s": "Fabrizio Romano has confirmed that Liverpool have no intention of letting Giovanni Leoni leave during the January transfer window, amid growing interest in the young Italian defender from Serie A…",
+   "h": "Cody Gakpo divides opinion but he is an effective player for Liverpool",
+   "src": "The Guardian",
+   "url": "https://www.theguardian.com/football/2026/dec/23/cody-gakpo-liverpool-spurs-forward-player",
+   "iso": "2026-12-23T19:00:00.000Z",
+   "s": "H ow good is good enough? Cody Gakpo has scored 55 goals in 196 games for Liverpool since he joined from PSV in January 2023. That includes both goals in their hard-fought win over Tottenham at Anfield on Saturday. The Dutch forward slalomed his way through the Spurs defence and prodded in the opener before responding to James Maddison’s equaliser with a back-post header to win the game 2-1 for Andoni Iraola’s men....",
    "tag": "TRUSTED"
   }
  ],

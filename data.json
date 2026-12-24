@@ -1,7 +1,14 @@
 {
- "updated": "2026-12-24T21:30:16.192Z",
+ "updated": "2026-12-24T22:10:55.185Z",
  "errors": [],
  "news": [
+  {
+   "h": "Liverpool squad pose in Santa hats for annual Christmas photo",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/liverpool-squad-pose-in-santa-hats-for-annual-christmas-photo",
+   "iso": "2026-12-24T21:19:31.000Z",
+   "s": "Take a look at Liverpool's men's squad posing for their annual Christmas photo."
+  },
   {
    "h": "Liverpool 'still' want Brighton star Yankuba Minteh as Reds attacker looks to escape in January",
    "src": "Football365",
@@ -24,17 +31,10 @@
    "s": "Get the latest Liverpool news, transfer rumours, match reports and press conference updates from Football365."
   },
   {
-   "h": "Liverpool squad pose in Santa hats for annual Christmas photo",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/liverpool-squad-pose-in-santa-hats-for-annual-christmas-photo",
-   "iso": "2026-12-24T15:07:06.000Z",
-   "s": "Take a look at Liverpool's men's squad posing for their annual Christmas photo."
-  },
-  {
    "h": "Florian Wirtz interview | 'I'm really happy I can bring my football on the pitch'",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/florian-wirtz-interview-hull-city-premier-league-form",
-   "iso": "2026-12-24T14:01:46.000Z",
+   "iso": "2026-12-24T14:00:35.000Z",
    "s": "Florian Wirtz has been pleased by his form and impact so far this season – but knows Liverpool must remain focused if they are to get a positive result at Hull City."
   },
   {
@@ -55,7 +55,7 @@
    "h": "Hull City v Liverpool: Team news",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/hull-city-v-liverpool-team-news-boxing-day",
-   "iso": "2026-12-24T09:46:59.000Z",
+   "iso": "2026-12-24T09:13:21.000Z",
    "s": "Virgil van Dijk is being monitored ahead of Liverpool's Boxing Day visit to Hull City but Ryan Gravenberch is set to remain out."
   },
   {
@@ -111,14 +111,6 @@
    "tag": "RUMOUR"
   },
   {
-   "h": "“Liverpool are closing in” – Fabrizio Romano drops exciting Liverpool update ahead of the January transfer window",
-   "src": "CaughtOffside",
-   "url": "https://www.caughtoffside.com/2026/12/24/liverpool-manu-fajardo-technical-director-appointment-fabrizio-romano/",
-   "iso": "2026-12-24T14:42:11.000Z",
-   "s": "Fabrizio Romano has revealed Liverpool are closing in on appointing Real Betis sporting director Manu Fajardo as their new technical director from June 2027.",
-   "tag": "TRUSTED"
-  },
-  {
    "h": "Chelsea pushing for former Liverpool star as ‘concerns’ over Blues defender revealed",
    "src": "Football365",
    "url": "https://www.football365.com/news/chelsea-pushing-former-liverpool-defender-jarell-quansah-concerns-wesley-fofana",
@@ -127,12 +119,20 @@
    "tag": "RUMOUR"
   },
   {
-   "h": "Liverpool midfielder open to January switch to get more game time",
-   "src": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/soccer/articles/liverpool-midfielder-open-january-switch-204300148.html",
-   "iso": "2026-12-24T12:42:00.000Z",
-   "s": "Harvey Elliott is reportedly open to leaving Valencia to get more minutes, reports Fabrizio Romano.However, Liverpool would only be open to this eventuality if a similar loan arrangement could be stru...",
-   "tag": "RUMOUR"
+   "h": "'Liverpool are closing in' – Fabrizio Romano drops exciting Liverpool update ahead of the January transfer window",
+   "src": "Yardbarker on MSN",
+   "url": "https://www.msn.com/en-gb/sport/football/liverpool-are-closing-in-fabrizio-romano-drops-exciting-liverpool-update-ahead-of-the-january-transfer-window/ar-AA2kikIc",
+   "iso": "2026-12-24T13:47:47.000Z",
+   "s": "Liverpool are set to appoint Real Betis technical chief Manu Fajardo as the club’s new technical director, marking another major reshuffle inside the Anfield hierarchy ahead of the 2027/28 campaign.",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "Fabrizio Romano compares Liverpool transfer situation to Alejandro Garnacho",
+   "src": "DaveOCKOP",
+   "url": "https://www.daveockop.com/transfer-news/fabrizio-romano-compares-liverpool-transfer-situation-to-alejandro-garnacho/",
+   "iso": "2026-12-24T13:32:29.000Z",
+   "s": "Fabrizio Romano has compared a transfer situation Liverpool have found themselves in with that of Alejandro Garnacho",
+   "tag": "TRUSTED"
   },
   {
    "h": "Liverpool Transfer News: Lamine Camara Back on Radar as Fabrizio Romano Names Monaco Midfielder One to Watch",
@@ -148,6 +148,14 @@
    "url": "https://www.anfieldwatch.co.uk/liverpool-fc/news/fabrizio-romano-confirms-spanish-star-now-wants-to-join-liverpool/",
    "iso": "2026-12-24T07:30:00.000Z",
    "s": "Liverpool like to operate in the shadows when it comes to the January transfer window. It's something the Reds have done for years and something that has worked quite well for the club in the past.",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "“Only one team in his head” – Romano delivers blow to Liverpool’s January transfer hopes",
+   "src": "CaughtOffside",
+   "url": "https://www.caughtoffside.com/2026/12/24/romano-delivers-blow-to-liverpools-january-transfer-hopes/",
+   "iso": "2026-12-24T06:48:04.000Z",
+   "s": "Real Madrid attacker Endrick, who has been linked with Liverpool, is adamant on joining AC Milan as he looks for a move.",
    "tag": "TRUSTED"
   },
   {
@@ -189,14 +197,6 @@
    "iso": "2026-12-24T01:44:00.000Z",
    "s": "Liverpool and Man Utd are interested in signing Arsenal defender Ben White as the Gunners make a decision on a January exit, according to reports. Both the Reds and the Red Devils are looking for…",
    "tag": "RUMOUR"
-  },
-  {
-   "h": "'Only one team in his head' – Romano delivers blow to Liverpool’s January transfer hopes",
-   "src": "Yardbarker on MSN",
-   "url": "https://www.msn.com/en-gb/news/other/only-one-team-in-his-head-romano-delivers-blow-to-liverpool-s-january-transfer-hopes/ar-AA2kfPsQ",
-   "iso": "2026-12-24T00:20:43.000Z",
-   "s": "Liverpool could face a significant obstacle in their pursuit of Real Madrid forward Endrick, with the Brazilian reportedly prioritising a move to AC Milan ahead of the January transfer window.",
-   "tag": "TRUSTED"
   }
  ],
  "inj": [

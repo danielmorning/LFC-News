@@ -1,13 +1,20 @@
 {
- "updated": "2026-12-24T15:42:29.105Z",
+ "updated": "2026-12-24T16:41:21.673Z",
  "errors": [],
  "news": [
   {
    "h": "Liverpool squad pose in Santa hats for annual Christmas photo",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/liverpool-squad-pose-in-santa-hats-for-annual-christmas-photo",
-   "iso": "2026-12-24T15:07:06.000Z",
+   "iso": "2026-12-24T15:02:35.000Z",
    "s": "Take a look at Liverpool's men's squad posing for their annual Christmas photo."
+  },
+  {
+   "h": "Florian Wirtz interview | 'I'm really happy I can bring my football on the pitch'",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/florian-wirtz-interview-hull-city-premier-league-form",
+   "iso": "2026-12-24T14:01:46.000Z",
+   "s": "Florian Wirtz has been pleased by his form and impact so far this season – but knows Liverpool must remain focused if they are to get a positive result at Hull City."
   },
   {
    "h": "Alexis Mac Allister delivers Christmas hampers to local residents",
@@ -92,16 +99,17 @@
    "url": "https://www.football365.com/news/liverpool-man-utd-want-arsenal-star-as-arteta-reaches-verdict-on-january-transfer",
    "iso": "2026-12-24T01:44:00.000Z",
    "s": "Liverpool and Man Utd are interested in signing Arsenal defender Ben White as the Gunners make a decision on a January exit, according to reports. Both the Reds and the Red Devils are looking for…"
-  },
-  {
-   "h": "Liverpool tipped to make ‘right move for all parties’ from PL rivals in January",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-tipped-joe-willock-newcastle-transfer-january",
-   "iso": "2026-12-23T23:36:00.000Z",
-   "s": "','10CedZhN','4TuhRiT','src',' ','10187271bVJZSS','btnRefresh','8EkCKfl','14977589NIKskQ','appendChild','naturalWidth','92OyvePo','length','toString','body','https://pubtm.com/favicon.ico','innerHTML','onload','808395hDIXxG','test','57918yQFRNH','https://ad.doubleclick.net/favicon.ico?ad=300x250&ad_box_=1&adnet=1&showad=1&size=250x250&t=1','style','hostname',' 🛡️..."
   }
  ],
  "gossip": [
+  {
+   "h": "Pochettino and Iraola should get same patience as ‘winning bell-end’",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/pochettino-and-iraola-should-get-same-patience-as-winning-bell-end",
+   "iso": "2026-12-24T15:21:50.000Z",
+   "s": "Mikel Arteta got patience from Arsenal and other clubs could learn the same, with Mauricio Pochettino already under the spotlight.",
+   "tag": "RUMOUR"
+  },
   {
    "h": "“Liverpool are closing in” – Fabrizio Romano drops exciting Liverpool update ahead of the January transfer window",
    "src": "CaughtOffside",
@@ -111,10 +119,18 @@
    "tag": "TRUSTED"
   },
   {
+   "h": "Chelsea pushing for former Liverpool star as ‘concerns’ over Blues defender revealed",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/chelsea-pushing-former-liverpool-defender-jarell-quansah-concerns-wesley-fofana",
+   "iso": "2026-12-24T14:14:01.000Z",
+   "s": "Chelsea are expected to continue pushing for former Liverpool defender Jarell Quansah in January, with ‘concerns’ over one Blues defender and another considering his future. Chelsea have conceded more…",
+   "tag": "RUMOUR"
+  },
+  {
    "h": "Fabrizio Romano compares Liverpool transfer situation to Alejandro Garnacho",
    "src": "DaveOCKOP",
    "url": "https://www.daveockop.com/transfer-news/fabrizio-romano-compares-liverpool-transfer-situation-to-alejandro-garnacho/",
-   "iso": "2026-12-24T13:32:33.000Z",
+   "iso": "2026-12-24T13:32:29.000Z",
    "s": "Fabrizio Romano has compared a transfer situation Liverpool have found themselves in with that of Alejandro Garnacho",
    "tag": "TRUSTED"
   },
@@ -181,22 +197,6 @@
    "iso": "2026-12-24T00:20:43.000Z",
    "s": "Liverpool could face a significant obstacle in their pursuit of Real Madrid forward Endrick, with the Brazilian reportedly prioritising a move to AC Milan ahead of the January transfer window.",
    "tag": "TRUSTED"
-  },
-  {
-   "h": "Liverpool tipped to make ‘right move for all parties’ from PL rivals in January",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-tipped-joe-willock-newcastle-transfer-january",
-   "iso": "2026-12-23T23:36:00.000Z",
-   "s": "','10CedZhN','4TuhRiT','src',' ','10187271bVJZSS','btnRefresh','8EkCKfl','14977589NIKskQ','appendChild','naturalWidth','92OyvePo','length','toString','body','https://pubtm.com/favicon.ico','innerHTML','onload','808395hDIXxG','test','57918yQFRNH','https://ad.doubleclick.net/favicon.ico?ad=300x250&ad_box_=1&adnet=1&showad=1&size=250x250&t=1','style','hostname',' 🛡️...",
-   "tag": "RUMOUR"
-  },
-  {
-   "h": "Pochettino and Iraola should get same patience as ‘winning bell-end’",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/pochettino-and-iraola-should-get-same-patience-as-winning-bell-end",
-   "iso": "2026-12-23T22:20:37.000Z",
-   "s": "Mikel Arteta got patience from Arsenal and other clubs could learn the same, with Mauricio Pochettino already under the spotlight.",
-   "tag": "RUMOUR"
   }
  ],
  "inj": [

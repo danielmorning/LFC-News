@@ -1,13 +1,20 @@
 {
- "updated": "2026-12-24T08:56:18.429Z",
+ "updated": "2026-12-24T09:46:31.114Z",
  "errors": [],
  "news": [
   {
-   "h": "Liverpool transfer rumours: Lamine Camara",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.com/sport/football/articles/cmpddv14l54wo?xtor",
-   "iso": "2026-12-24T08:15:43.000Z",
-   "s": "BBC Homepage Skip to content Accessibility Help Your account Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live More menu More menu Search BBC Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live Close menu BBC Sport Menu Home Football Cricket Formula 1 Rugby U Tennis Golf Cycling Athletics More A-Z Sports American Football Athletics Basketball..."
+   "h": "Hull City v Liverpool: Team news",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/hull-city-v-liverpool-team-news-boxing-day",
+   "iso": "2026-12-24T09:13:58.000Z",
+   "s": "Virgil van Dijk is being monitored ahead of Liverpool's Boxing Day visit to Hull City but Ryan Gravenberch is set to remain out."
+  },
+  {
+   "h": "Revealed: Liverpool's kit for Premier League trip to Hull City",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/revealed-liverpool-kit-for-premier-league-trip-to-hull-city",
+   "iso": "2026-12-24T08:55:17.000Z",
+   "s": "Liverpool will be wearing their white away kit for Saturday’s Premier League clash with Hull City."
   },
   {
    "h": "Emirates FA Cup Round 3 - Nottingham Forest v Liverpool",
@@ -29,6 +36,20 @@
    "url": "https://www.football365.com/news/pochettino-and-iraola-should-get-same-patience-as-winning-bell-end",
    "iso": "2026-12-23T22:46:00.000Z",
    "s": "Mikel Arteta got patience from Arsenal and other clubs could learn the same, with Mauricio Pochettino already under the spotlight."
+  },
+  {
+   "h": "Liverpool ضد FC Porto - تقديم المباراة والتقرير | 2026/2027 | UEFA Champions League",
+   "src": "Premier League",
+   "url": "https://www.premierleague.com/ar/match/2685473/liverpool-vs-fc-porto/overview",
+   "iso": "2026-12-23T20:15:27.000Z",
+   "s": "اقرأ تقديم المباراة وتقريرها لمباراة Liverpool ضد FC Porto في بطولة UEFA Champions League لموسم 2026/2027، بما في ذلك معلومات المباراة وحالة الفريقين والبث."
+  },
+  {
+   "h": "Cody Gakpo divides opinion but he is an effective player for Liverpool",
+   "src": "The Guardian",
+   "url": "https://www.theguardian.com/football/2026/dec/23/cody-gakpo-liverpool-spurs-forward-player",
+   "iso": "2026-12-23T19:00:00.000Z",
+   "s": "H ow good is good enough? Cody Gakpo has scored 55 goals in 196 games for Liverpool since he joined from PSV in January 2023. That includes both goals in their hard-fought win over Tottenham at Anfield on Saturday. The Dutch forward slalomed his way through the Spurs defence and prodded in the opener before responding to James Maddison’s equaliser with a back-post header to win the game 2-1 for Andoni Iraola’s men...."
   },
   {
    "h": "Liverpool in pole position to beat Man Utd to Barcelona star in January transfer window",
@@ -78,27 +99,6 @@
    "url": "https://www.premierleague.com/en/news/4803769/liverpools-gakpo-voted-player-of-the-matchweek",
    "iso": "2026-12-23T14:09:00.000Z",
    "s": "!Image 2: Graphic announcing Cody Gakpo as the winner of the Premier League Player of the Matchweek accolade for Matchweek 16"
-  },
-  {
-   "h": "Liverpool working on first major January signing as new update revealed",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/liverpool-working-on-first-major-january-signing-as-new-update-revealed",
-   "iso": "2026-12-23T14:08:22.000Z",
-   "s": "Liverpool are reportedly working on a deal to sign Lamine Camara ahead of the January transfer window."
-  },
-  {
-   "h": "Cody Gakpo wins Premier League Player of the Matchweek prize",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/cody-gakpo-wins-premier-league-player-of-the-matchweek-prize",
-   "iso": "2026-12-23T13:03:17.000Z",
-   "s": "Cody Gakpo is the winner of the latest Premier League Player of the Matchweek prize."
-  },
-  {
-   "h": "Cody Gakpo divides opinion but he is a very effective player for Liverpool",
-   "src": "The Guardian",
-   "url": "https://www.theguardian.com/football/2026/dec/23/cody-gakpo-liverpool-spurs-forward-player",
-   "iso": "2026-12-23T10:59:00.000Z",
-   "s": "The forward has never felt like a main character but his display against Spurs was a reminder of what he can do…"
   }
  ],
  "gossip": [
@@ -119,11 +119,11 @@
    "tag": "TRUSTED"
   },
   {
-   "h": "'Only one team in his head' – Romano delivers blow to Liverpool’s January transfer hopes",
-   "src": "Yardbarker on MSN",
-   "url": "https://www.msn.com/en-gb/sport/football/only-one-team-in-his-head-romano-delivers-blow-to-liverpool-s-january-transfer-hopes/ar-AA2kfPsQ",
-   "iso": "2026-12-24T00:20:43.000Z",
-   "s": "Liverpool could face a significant obstacle in their pursuit of Real Madrid forward Endrick, with the Brazilian reportedly prioritising a move to AC Milan ahead of the January transfer window.",
+   "h": "“Only one team in his head” – Romano delivers blow to Liverpool’s January transfer hopes",
+   "src": "CaughtOffside",
+   "url": "https://www.caughtoffside.com/2026/12/24/romano-delivers-blow-to-liverpools-january-transfer-hopes/",
+   "iso": "2026-12-24T06:48:04.000Z",
+   "s": "Real Madrid attacker Endrick, who has been linked with Liverpool, is adamant on joining AC Milan as he looks for a move.",
    "tag": "TRUSTED"
   },
   {
@@ -136,11 +136,27 @@
   },
   {
    "h": "‘No chance’: Liverpool send clear message to interested clubs as Fabrizio Romano rules out January exit for defender",
-   "src": "CaughtOffside on MSN",
-   "url": "https://www.msn.com/en-gb/news/other/no-chance-liverpool-send-clear-message-to-interested-clubs-as-fabrizio-romano-rules-out-january-exit-for-defender/ar-AA2kf0Kk",
-   "iso": "2026-12-23T17:40:27.000Z",
-   "s": "Fabrizio Romano has confirmed that Liverpool have no intention of letting Giovanni Leoni leave during the January transfer window, amid growing interest in the young Italian defender from Serie A…",
+   "src": "CaughtOffside",
+   "url": "https://www.caughtoffside.com/2026/12/23/giovanni-leoni-liverpool-january-transfer-fabrizio-romano/",
+   "iso": "2026-12-23T21:10:45.000Z",
+   "s": "Fabrizio Romano has revealed Liverpool will not entertain a January exit for Giovanni Leoni despite reported loan interest from Juventus and Napoli.",
    "tag": "TRUSTED"
+  },
+  {
+   "h": "Fabrizio Romano confirms Liverpool are \"seriously interested\" in signing £59m star",
+   "src": "Football FanCast",
+   "url": "https://www.footballfancast.com/fabrizio-romano-confirms-liverpool-lamine-camara-transfer-news/",
+   "iso": "2026-12-23T17:10:13.000Z",
+   "s": "Liverpool are interested in signing AS Monaco midfielder Lamine Camara in 2027.",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "Pochettino and Iraola should get same patience as ‘winning bell-end’",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/pochettino-and-iraola-should-get-same-patience-as-winning-bell-end",
+   "iso": "2026-12-23T17:10:03.000Z",
+   "s": "Mikel Arteta got patience from Arsenal and other clubs could learn the same, with Mauricio Pochettino already under the spotlight.",
+   "tag": "RUMOUR"
   },
   {
    "h": "Premier League news: Iraola dismisses Ngumoha Bayern links; Arteta wary of rushing Saka",
@@ -148,6 +164,14 @@
    "url": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
    "iso": "2026-12-23T17:08:00.000Z",
    "s": "Mikel Arteta has said Arsenal are determined not to rush Bukayo Saka back from a thigh injury but admitted his side has been missing the England forward in recent weeks.",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "‘One to watch’: Fabrizio Romano drops exciting Liverpool transfer update",
+   "src": "CaughtOffside",
+   "url": "https://www.caughtoffside.com/2026/12/23/fabrizio-romano-names-lamine-camara-as-liverpool-target-for-2027/",
+   "iso": "2026-12-23T14:28:00.000Z",
+   "s": "Fabrizio Romano has named Lamine Camara as one to watch for Liverpool in 2027 after the Monaco midfielder&#039;s £47m move to Chelsea collapsed last summer.",
    "tag": "TRUSTED"
   },
   {
@@ -159,59 +183,36 @@
    "tag": "TRUSTED"
   },
   {
+   "h": "Liverpool must sign Lamine Camara in January as Fabrizio Romano confirms transfer interest",
+   "src": "Rousing The Kop",
+   "url": "https://www.rousingthekop.com/2026/12/23/liverpool-must-sign-lamine-camara-in-january-as-fabrizio-romano-confirms-transfer-interest/",
+   "iso": "2026-12-23T11:30:00.000Z",
+   "s": "Not since 2023 have Liverpool made first-team changes in midfield. Jurgen Klopp signed Alexis Mac Allister, Dominik Szoboszlai, Ryan Gravenberch and Wataru Endo to reshape his engine room, which had…",
+   "tag": "TRUSTED"
+  },
+  {
    "h": "Arsenal now willing to make huge sacrifice to sign £100m star ahead of Liverpool, Chelsea in January",
    "src": "Football365",
    "url": "https://www.football365.com/news/arsenal-now-willing-huge-sacrifice-sign-100m-star-ahead-liverpool-chelsea",
    "iso": "2026-12-23T10:13:39.000Z",
    "s": "RB Leipzig standout Antonio Nusa is said to be a leading target, though Sky Sports say Arsenal ‘would have to break their own transfer record to prise the &#163;100m-plus forward away mid-season as the…",
    "tag": "RUMOUR"
-  },
-  {
-   "h": "Fabrizio Romano drops massive Liverpool morning transfer update",
-   "src": "The Empire of The Kop",
-   "url": "https://www.empireofthekop.com/2026/12/23/fabrizio-romano-drops-massive-liverpool-morning-transfer-update/",
-   "iso": "2026-12-23T09:13:25.000Z",
-   "s": "Chelsea are reportedly more keen on Bournemouth&#8217;s Alex Scott compared to Liverpool transfer target Lamine Camara, reports Fabrizio Romano. The Blues were close to signing the Monaco midfielde…",
-   "tag": "TRUSTED"
-  },
-  {
-   "h": "Fabrizio Romano drops notable Liverpool morning transfer update",
-   "src": "Empire of the Kop on MSN",
-   "url": "https://www.msn.com/en-gb/sport/football/fabrizio-romano-drops-notable-liverpool-morning-transfer-update/ar-AA2kcBZp",
-   "iso": "2026-12-23T06:35:00.000Z",
-   "s": "Chelsea are reportedly more keen on Bournemouth’s Alex Scott compared to Liverpool transfer target Lamine Camara, reports Fabrizio Romano. The Blues were close to signing the Monaco midfielder in the…",
-   "tag": "TRUSTED"
-  },
-  {
-   "h": "Liverpool must sign Lamine Camara in January as Fabrizio Romano confirms transfer interest",
-   "src": "Rousing The Kop",
-   "url": "https://www.rousingthekop.com/2026/12/23/liverpool-must-sign-lamine-camara-in-january-as-fabrizio-romano-confirms-transfer-interest/",
-   "iso": "2026-12-23T03:30:00.000Z",
-   "s": "Not since 2023 have Liverpool made first-team changes in midfield. Jurgen Klopp signed Alexis Mac Allister, Dominik Szoboszlai, Ryan Gravenberch and Wataru Endo to reshape his engine room, which had…",
-   "tag": "TRUSTED"
-  },
-  {
-   "h": "Liverpool choose FOUR top priority signings as &#163;59m January arrival set to ‘advance’ on one condition",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-choose-four-top-priority-signings-59m-january-arrival-advance-one-condition",
-   "iso": "2026-12-23T02:54:00.000Z",
-   "s": "Liverpool are reportedly prioritising four signings in 2027, and their move for AS Monaco star Lamine Camara is to ‘advance’ in January on one condition. The Reds have invested heavily in the transfer…",
-   "tag": "RUMOUR"
   }
  ],
  "inj": [
+  {
+   "h": "Hull City v Liverpool: Team news",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/hull-city-v-liverpool-team-news-boxing-day",
+   "iso": "2026-12-24T09:13:58.000Z",
+   "s": "Virgil van Dijk is being monitored ahead of Liverpool's Boxing Day visit to Hull City but Ryan Gravenberch is set to remain out."
+  },
   {
    "h": "Liverpool's injury list, suspensions and availability",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/en-us/news/liverpools-injury-list-suspensions-and-availability",
    "iso": "2026-12-23T19:49:27.000Z",
    "s": "Read the latest information on injuries, suspensions and availability in the Liverpool men's squad. ​​​​​​Last updated on December 11."
-  },
-  {
-   "h": "Slot confirms Konate injury",
-   "src": "Premier League",
-   "url": "https://www.premierleague.com/ar/news/4434827/slot-confirms-konate-injury",
-   "iso": "2026-12-23T17:07:54.000Z"
   },
   {
    "h": "Liverpool team news: Hugo Ekitike, Conor Bradley recovery 'slower than expected', says Andoni Iraola",
@@ -226,24 +227,6 @@
    "url": "https://www.liverpoolfc.com/news/lfc-injury-update-van-dijk-gravenberch-leoni-bradley-and-ekitike",
    "iso": "2026-12-23T14:47:11.000Z",
    "s": "Andoni Iraola has offered a comprehensive update on the status of Liverpool's players currently sidelined with injury."
-  },
-  {
-   "h": "Ekitike injured against PSG - Slot provides update",
-   "src": "Premier League",
-   "url": "https://www.premierleague.com/ar/news/4630762/liverpool-v-psg-isak-starts-salah-and-ngumoha-subs",
-   "iso": "2026-12-22T12:20:22.000Z"
-  },
-  {
-   "h": "Iraola provides injury update on Brooks and Christie",
-   "src": "Premier League",
-   "url": "https://www.premierleague.com/ar/news/4549155/iraola-provides-injury-update-on-brooks-and-christie",
-   "iso": "2026-12-22T05:04:38.000Z"
-  },
-  {
-   "h": "Chiesa and Gakpo fitness update",
-   "src": "Premier League",
-   "url": "https://www.premierleague.com/ar/news/4491462/chiesa-and-gakpo-fitness-update",
-   "iso": "2026-12-22T01:14:25.000Z"
   }
  ],
  "fix": [

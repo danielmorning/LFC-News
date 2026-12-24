@@ -1,12 +1,19 @@
 {
- "updated": "2026-12-24T14:44:18.069Z",
+ "updated": "2026-12-24T15:42:29.105Z",
  "errors": [],
  "news": [
+  {
+   "h": "Liverpool squad pose in Santa hats for annual Christmas photo",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/liverpool-squad-pose-in-santa-hats-for-annual-christmas-photo",
+   "iso": "2026-12-24T15:07:06.000Z",
+   "s": "Take a look at Liverpool's men's squad posing for their annual Christmas photo."
+  },
   {
    "h": "Alexis Mac Allister delivers Christmas hampers to local residents",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/alexis-mac-allister-delivers-christmas-hampers-to-local-residents",
-   "iso": "2026-12-24T12:34:01.000Z",
+   "iso": "2026-12-24T12:44:52.000Z",
    "s": "Alexis Mac Allister joined LFC Foundation to hand-deliver Christmas food hampers to local residents in the Anfield area, as a record-breaking festive campaign came to a close."
   },
   {
@@ -92,16 +99,17 @@
    "url": "https://www.football365.com/news/liverpool-tipped-joe-willock-newcastle-transfer-january",
    "iso": "2026-12-23T23:36:00.000Z",
    "s": "','10CedZhN','4TuhRiT','src',' ','10187271bVJZSS','btnRefresh','8EkCKfl','14977589NIKskQ','appendChild','naturalWidth','92OyvePo','length','toString','body','https://pubtm.com/favicon.ico','innerHTML','onload','808395hDIXxG','test','57918yQFRNH','https://ad.doubleclick.net/favicon.ico?ad=300x250&ad_box_=1&adnet=1&showad=1&size=250x250&t=1','style','hostname',' 🛡️..."
-  },
-  {
-   "h": "Pochettino and Iraola should get same patience as ‘winning bell-end’",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/pochettino-and-iraola-should-get-same-patience-as-winning-bell-end",
-   "iso": "2026-12-23T22:46:00.000Z",
-   "s": "Mikel Arteta got patience from Arsenal and other clubs could learn the same, with Mauricio Pochettino already under the spotlight."
   }
  ],
  "gossip": [
+  {
+   "h": "“Liverpool are closing in” – Fabrizio Romano drops exciting Liverpool update ahead of the January transfer window",
+   "src": "CaughtOffside",
+   "url": "https://www.caughtoffside.com/2026/12/24/liverpool-manu-fajardo-technical-director-appointment-fabrizio-romano/",
+   "iso": "2026-12-24T14:42:11.000Z",
+   "s": "Fabrizio Romano has revealed Liverpool are closing in on appointing Real Betis sporting director Manu Fajardo as their new technical director from June 2027.",
+   "tag": "TRUSTED"
+  },
   {
    "h": "Fabrizio Romano compares Liverpool transfer situation to Alejandro Garnacho",
    "src": "DaveOCKOP",
@@ -109,14 +117,6 @@
    "iso": "2026-12-24T13:32:33.000Z",
    "s": "Fabrizio Romano has compared a transfer situation Liverpool have found themselves in with that of Alejandro Garnacho",
    "tag": "TRUSTED"
-  },
-  {
-   "h": "Liverpool: Harvey Elliott makes decision on terminating his Valencia loan spell",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-harvey-elliott-decision-terminate-valencia-loan",
-   "iso": "2026-12-24T11:44:01.000Z",
-   "s": "Harvey Elliott has decided that he wants to leave Valencia and return to Liverpool in the January transfer window, according to reports. The Reds loaned out Elliott to the Spanish outfit in the summer…",
-   "tag": "RUMOUR"
   },
   {
    "h": "Liverpool Transfer News: Lamine Camara Back on Radar as Fabrizio Romano Names Monaco Midfielder One to Watch",
@@ -149,6 +149,14 @@
    "iso": "2026-12-24T04:26:35.000Z",
    "s": "Fabrizio Romano has revealed \"the message coming out\" of Liverpool over Rio Ngumoha's future after Andoni Iraola's comments.",
    "tag": "TRUSTED"
+  },
+  {
+   "h": "Liverpool: Harvey Elliott makes decision on terminating his Valencia loan spell",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/liverpool-harvey-elliott-decision-terminate-valencia-loan",
+   "iso": "2026-12-24T03:40:00.000Z",
+   "s": "Harvey Elliott has decided that he wants to leave Valencia and return to Liverpool in the January transfer window, according to reports. The Reds loaned out Elliott to the Spanish outfit in the summer…",
+   "tag": "RUMOUR"
   },
   {
    "h": "Julian Ward pushing for critical Liverpool summer signing with January switch off the table",
@@ -189,14 +197,6 @@
    "iso": "2026-12-23T22:20:37.000Z",
    "s": "Mikel Arteta got patience from Arsenal and other clubs could learn the same, with Mauricio Pochettino already under the spotlight.",
    "tag": "RUMOUR"
-  },
-  {
-   "h": "Cody Gakpo divides opinion but he is an effective player for Liverpool",
-   "src": "The Guardian",
-   "url": "https://www.theguardian.com/football/2026/dec/23/cody-gakpo-liverpool-spurs-forward-player",
-   "iso": "2026-12-23T19:00:00.000Z",
-   "s": "H ow good is good enough? Cody Gakpo has scored 55 goals in 196 games for Liverpool since he joined from PSV in January 2023. That includes both goals in their hard-fought win over Tottenham at Anfield on Saturday. The Dutch forward slalomed his way through the Spurs defence and prodded in the opener before responding to James Maddison’s equaliser with a back-post header to win the game 2-1 for Andoni Iraola’s men....",
-   "tag": "TRUSTED"
   }
  ],
  "inj": [
@@ -225,7 +225,7 @@
    "h": "LFC injury update: Van Dijk, Gravenberch, Leoni, Bradley and Ekitike",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/lfc-injury-update-van-dijk-gravenberch-leoni-bradley-and-ekitike",
-   "iso": "2026-12-23T14:47:11.000Z",
+   "iso": "2026-12-23T14:44:32.000Z",
    "s": "Andoni Iraola has offered a comprehensive update on the status of Liverpool's players currently sidelined with injury."
   }
  ],

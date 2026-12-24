@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T18:38:12.533Z",
+ "updated": "2026-12-24T19:39:59.932Z",
  "errors": [],
  "news": [
   {
@@ -43,6 +43,13 @@
    "url": "https://www.liverpoolfc.com/news/alexis-mac-allister-delivers-christmas-hampers-to-local-residents",
    "iso": "2026-12-24T12:44:52.000Z",
    "s": "Alexis Mac Allister joined LFC Foundation to hand-deliver Christmas food hampers to local residents in the Anfield area, as a record-breaking festive campaign came to a close."
+  },
+  {
+   "h": "Liverpool: Harvey Elliott makes decision on terminating his Valencia loan spell",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/liverpool-harvey-elliott-decision-terminate-valencia-loan",
+   "iso": "2026-12-24T11:44:01.000Z",
+   "s": "Harvey Elliott has decided that he wants to leave Valencia and return to Liverpool in the January transfer window, according to reports. The Reds loaned out Elliott to the Spanish outfit in the summer…"
   },
   {
    "h": "Hull City v Liverpool: Key stats and talking points",
@@ -92,13 +99,6 @@
    "url": "https://www.football365.com/news/chelsea-pushing-former-liverpool-defender-jarell-quansah-concerns-wesley-fofana",
    "iso": "2026-12-24T06:09:00.000Z",
    "s": "Chelsea are expected to continue pushing for former Liverpool defender Jarell Quansah in January, with ‘concerns’ over one Blues defender and another considering his future. Chelsea have conceded more…"
-  },
-  {
-   "h": "Premier League Boxing Day games: Hull vs Liverpool, Newcastle vs Man City, Man Utd vs Nottingham Forest and Crystal Palace vs Arsenal talking points",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/13626705/premier-league-boxing-day-games-hull-vs-liverpool-newcastle-vs-man-city-man-utd-vs-nottingham-forest-and-crystal-palace-vs-arsenal-talking-points",
-   "iso": "2026-12-24T04:46:00.000Z",
-   "s": "Boxing Day football is here in the Premier League; Cody Gakpo has become key for Liverpool in attack, Elliot Anderson is back on familiar ground at Newcastle and form teams Aston Villa and Leeds meet; watch five Premier League games live on Sky Sports on December 26 and 27"
   }
  ],
  "gossip": [
@@ -125,14 +125,6 @@
    "iso": "2026-12-24T14:14:01.000Z",
    "s": "Chelsea are expected to continue pushing for former Liverpool defender Jarell Quansah in January, with ‘concerns’ over one Blues defender and another considering his future. Chelsea have conceded more…",
    "tag": "RUMOUR"
-  },
-  {
-   "h": "Fabrizio Romano compares Liverpool transfer situation to Alejandro Garnacho",
-   "src": "DaveOCKOP",
-   "url": "https://www.daveockop.com/transfer-news/fabrizio-romano-compares-liverpool-transfer-situation-to-alejandro-garnacho/",
-   "iso": "2026-12-24T13:32:29.000Z",
-   "s": "Fabrizio Romano has compared a transfer situation Liverpool have found themselves in with that of Alejandro Garnacho",
-   "tag": "TRUSTED"
   },
   {
    "h": "Liverpool Transfer News: Lamine Camara Back on Radar as Fabrizio Romano Names Monaco Midfielder One to Watch",
@@ -197,6 +189,14 @@
    "iso": "2026-12-24T00:20:43.000Z",
    "s": "Liverpool could face a significant obstacle in their pursuit of Real Madrid forward Endrick, with the Brazilian reportedly prioritising a move to AC Milan ahead of the January transfer window.",
    "tag": "TRUSTED"
+  },
+  {
+   "h": "Liverpool tipped to make ‘right move for all parties’ from PL rivals in January",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/liverpool-tipped-joe-willock-newcastle-transfer-january",
+   "iso": "2026-12-23T23:36:00.000Z",
+   "s": "','10CedZhN','4TuhRiT','src',' ','10187271bVJZSS','btnRefresh','8EkCKfl','14977589NIKskQ','appendChild','naturalWidth','92OyvePo','length','toString','body','https://pubtm.com/favicon.ico','innerHTML','onload','808395hDIXxG','test','57918yQFRNH','https://ad.doubleclick.net/favicon.ico?ad=300x250&ad_box_=1&adnet=1&showad=1&size=250x250&t=1','style','hostname',' 🛡️...",
+   "tag": "RUMOUR"
   }
  ],
  "inj": [
@@ -227,6 +227,13 @@
    "url": "https://www.liverpoolfc.com/news/lfc-injury-update-van-dijk-gravenberch-leoni-bradley-and-ekitike",
    "iso": "2026-12-23T14:44:32.000Z",
    "s": "Andoni Iraola has offered a comprehensive update on the status of Liverpool's players currently sidelined with injury."
+  },
+  {
+   "h": "Iraola on Van Dijk's fitness and Ngumoha's future",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmy88034lg3xo?googsrc=ai-uk",
+   "iso": "2026-12-23T09:30:00.000Z",
+   "s": "BBC Homepage Skip to content Accessibility Help Your account Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds More menu More menu Search BBC Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds Close menu BBC Sport Menu Home Football Cricket Formula 1 Rugby U Tennis Golf Cycling Athletics More A-Z Sports American Football Athletics Basketball Boxing..."
   }
  ],
  "fix": [

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:11:49.885Z",
+ "updated": "2026-12-25T00:01:24.720Z",
  "errors": [],
  "news": [
   {
@@ -34,7 +34,7 @@
    "h": "Florian Wirtz interview | 'I'm really happy I can bring my football on the pitch'",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/florian-wirtz-interview-hull-city-premier-league-form",
-   "iso": "2026-12-24T14:00:35.000Z",
+   "iso": "2026-12-24T14:01:46.000Z",
    "s": "Florian Wirtz has been pleased by his form and impact so far this season – but knows Liverpool must remain focused if they are to get a positive result at Hull City."
   },
   {
@@ -128,7 +128,7 @@
   },
   {
    "h": "'Liverpool are closing in' – Fabrizio Romano drops exciting Liverpool update ahead of the January transfer window",
-   "src": "CaughtOffside on MSN",
+   "src": "Yardbarker on MSN",
    "url": "https://www.msn.com/en-gb/news/other/liverpool-are-closing-in-fabrizio-romano-drops-exciting-liverpool-update-ahead-of-the-january-transfer-window/ar-AA2kikIc",
    "iso": "2026-12-24T13:47:47.000Z",
    "s": "Liverpool are set to appoint Real Betis technical chief Manu Fajardo as the club’s new technical director, marking another major reshuffle inside the Anfield hierarchy ahead of the 2027/28 campaign.",
@@ -201,18 +201,10 @@
  ],
  "inj": [
   {
-   "h": "Hull City v Liverpool: Team news",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/hull-city-v-liverpool-team-news-boxing-day",
-   "iso": "2026-12-24T09:46:59.000Z",
-   "s": "Virgil van Dijk is being monitored ahead of Liverpool's Boxing Day visit to Hull City but Ryan Gravenberch is set to remain out."
-  },
-  {
-   "h": "Liverpool's injury list, suspensions and availability",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/en-us/news/liverpools-injury-list-suspensions-and-availability",
-   "iso": "2026-12-23T19:49:27.000Z",
-   "s": "Read the latest information on injuries, suspensions and availability in the Liverpool men's squad. ​​​​​​Last updated on December 11."
+   "h": "Slot confirms Konate injury",
+   "src": "Premier League",
+   "url": "https://www.premierleague.com/ar/news/4434827/slot-confirms-konate-injury",
+   "iso": "2026-12-23T17:07:54.000Z"
   },
   {
    "h": "Liverpool team news: Hugo Ekitike, Conor Bradley recovery 'slower than expected', says Andoni Iraola",
@@ -234,6 +226,24 @@
    "url": "https://www.bbc.co.uk/sport/football/articles/cmy88034lg3xo?googsrc=ai-uk",
    "iso": "2026-12-23T09:30:00.000Z",
    "s": "BBC Homepage Skip to content Accessibility Help Your account Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds More menu More menu Search BBC Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds Close menu BBC Sport Menu Home Football Cricket Formula 1 Rugby U Tennis Golf Cycling Athletics More A-Z Sports American Football Athletics Basketball Boxing..."
+  },
+  {
+   "h": "Ekitike injured against PSG - Slot provides update",
+   "src": "Premier League",
+   "url": "https://www.premierleague.com/ar/news/4630762/liverpool-v-psg-isak-starts-salah-and-ngumoha-subs",
+   "iso": "2026-12-22T12:20:22.000Z"
+  },
+  {
+   "h": "Iraola provides injury update on Brooks and Christie",
+   "src": "Premier League",
+   "url": "https://www.premierleague.com/ar/news/4549155/iraola-provides-injury-update-on-brooks-and-christie",
+   "iso": "2026-12-22T05:04:38.000Z"
+  },
+  {
+   "h": "Chiesa and Gakpo fitness update",
+   "src": "Premier League",
+   "url": "https://www.premierleague.com/ar/news/4491462/chiesa-and-gakpo-fitness-update",
+   "iso": "2026-12-22T01:14:25.000Z"
   }
  ],
  "fix": [
@@ -984,7 +994,7 @@
   }
  ],
  "alerts": {
-  "day": "2026-12-24",
+  "day": "2026-12-25",
   "count": 0,
   "sent": [
    "res:2026-12-12T15:00:00.000ZLiverpool 0-0 Leeds United",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T22:34:31.909Z",
+ "updated": "2026-12-26T23:26:02.680Z",
  "errors": [],
  "news": [
   {
@@ -66,6 +66,13 @@
    "s": "Milos Kerkez will be suspended for Liverpool’s Premier League fixture at Aston Villa on Wednesday."
   },
   {
+   "h": "Liverpool: Fuming Carragher blames Reds star for Hull draw after 'absolute nonsense'",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/carragher-blames-liverpool-star-hull-draw-absolute-nonsense",
+   "iso": "2026-12-26T19:33:01.000Z",
+   "s": "','10CedZhN','4TuhRiT','src',' ','10187271bVJZSS','btnRefresh','8EkCKfl','14977589NIKskQ','appendChild','naturalWidth','92OyvePo','length','toString','body','https://pubtm.com/favicon.ico','innerHTML','onload','808395hDIXxG','test','57918yQFRNH','https://ad.doubleclick.net/favicon.ico?ad=300x250&ad_box_=1&adnet=1&showad=1&size=250x250&t=1','style','hostname',' 🛡️..."
+  },
+  {
    "h": "Match report: Liverpool held to draw at Hull City on Boxing Day",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/match-report-liverpool-held-to-draw-at-hull-city-on-boxing-day",
@@ -92,30 +99,23 @@
    "url": "https://www.liverpoolfc.com/news/andoni-iraola-explains-barcola-gakpo-and-van-dijk-absences-at-hull-city",
    "iso": "2026-12-26T16:59:24.000Z",
    "s": "Andoni Iraola has provided details behind player absences and his team selection for Liverpool’s Premier League clash with Hull City."
-  },
-  {
-   "h": "Team news: Confirmed Liverpool line-up v Hull City",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-hull-city",
-   "iso": "2026-12-26T16:16:09.000Z",
-   "s": "Liverpool make four changes for the Boxing Day encounter at Hull City."
   }
  ],
  "gossip": [
+  {
+   "h": "Premier League highlights: Hull City 1-1 Liverpool",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo",
+   "iso": "2026-12-26T22:37:30.000Z",
+   "s": "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul on Joe Gomez.",
+   "tag": "TRUSTED"
+  },
   {
    "h": "Hull 1-1 Liverpool: Joe Gomez and Andoni Iraola criticise referee 'mistakes' after controversial injury incident proves costly",
    "src": "Sky Sports",
    "url": "https://www.skysports.com/football/news/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
    "iso": "2026-12-26T22:10:55.000Z",
    "s": "Liverpool were furious after Hulls equaliser in a 1-1 draw on Boxing Day; Joe Gomez had to leave the pitch for one minute after the referee had blown for a foul - despite the defender not asking for…",
-   "tag": "TRUSTED"
-  },
-  {
-   "h": "Premier League Boxing Day games: Hull vs Liverpool, Newcastle vs Man City, Man Utd vs Nottingham Forest and Crystal Palace vs Arsenal talking points",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/13626705/premier-league-boxing-day-games-hull-vs-liverpool-newcastle-vs-man-city-man-utd-vs-nottingham-forest-and-crystal-palace-vs-arsenal-talking-points",
-   "iso": "2026-12-26T21:59:20.000Z",
-   "s": "Boxing Day football is here in the Premier League; Cody Gakpo has become key for Liverpool in attack, Elliot Anderson is back on familiar ground at Newcastle and form teams Aston Villa and Leeds meet; watch five Premier League games live on Sky Sports on December 26 and 27",
    "tag": "TRUSTED"
   },
   {
@@ -132,6 +132,14 @@
    "url": "https://www.bbc.co.uk/sport/football/videos/cqr77vdypyx1o",
    "iso": "2026-12-26T21:33:27.000Z",
    "s": "Liverpool's Joe Gomez expresses his confusion at being told to leave the pitch after play was stopped over an injury concern - resulting in his team being down to 10 players when Hull scored their equalising goal.",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "Liverpool boss Andoni Iraola blasts referee 'mistake' leading to Hull equaliser",
+   "src": "ESPN UK",
+   "url": "https://www.espn.co.uk/football/story/_/id/50886374/liverpool-andoni-iraola-hull-city",
+   "iso": "2026-12-26T21:11:00.000Z",
+   "s": "Liverpool manager Andoni Iraola felt the refereeing decision surrounding Joe Gomez that led to Hull's equaliser in a 1-1 Boxing Day draw was a \"mistake.\"",
    "tag": "TRUSTED"
   },
   {
@@ -189,14 +197,6 @@
    "iso": "2026-12-26T13:16:00.000Z",
    "s": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool.",
    "tag": "TRUSTED"
-  },
-  {
-   "h": "Romano reveals Man Utd decision reached on signing ex-Liverpool striker Darwin Nunez in January",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/romano-reveals-man-utd-decision-reached-signing-ex-liverpool-striker-darwin-nunez-january",
-   "iso": "2026-12-26T11:44:59.000Z",
-   "s": "Fabrizio Romano insists Man Utd will NOT sign Darwin Nunez in January... 🤔",
-   "tag": "TRUSTED"
   }
  ],
  "inj": [
@@ -222,18 +222,10 @@
    "s": "Virgil van Dijk is being monitored ahead of Liverpool's Boxing Day visit to Hull City but Ryan Gravenberch is set to remain out."
   },
   {
-   "h": "Liverpool team news: Hugo Ekitike, Conor Bradley recovery 'slower than expected', says Andoni Iraola",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.com/sport/football/articles/cqm22yl2gp78o",
-   "iso": "2026-12-23T15:34:40.000Z",
-   "s": "Andoni Iraola confirms Giovanni Leoni is set to return for Liverpool but both Conor Bradley and Hugo Ekitike have suffered minor setbacks."
-  },
-  {
-   "h": "LFC injury update: Van Dijk, Gravenberch, Leoni, Bradley and Ekitike",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/lfc-injury-update-van-dijk-gravenberch-leoni-bradley-and-ekitike",
-   "iso": "2026-12-23T14:44:32.000Z",
-   "s": "Andoni Iraola has offered a comprehensive update on the status of Liverpool's players currently sidelined with injury."
+   "h": "Slot confirms Konate injury",
+   "src": "Premier League",
+   "url": "https://www.premierleague.com/ar/news/4434827/slot-confirms-konate-injury",
+   "iso": "2026-12-23T17:07:54.000Z"
   }
  ],
  "fix": [

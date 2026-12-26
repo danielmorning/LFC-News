@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T03:39:23.530Z",
+ "updated": "2026-12-26T04:41:12.798Z",
  "errors": [],
  "news": [
   {
@@ -73,6 +73,13 @@
    "s": "Alexis Mac Allister joined LFC Foundation to hand-deliver Christmas food hampers to local residents in the Anfield area, as a record-breaking festive campaign came to a close."
   },
   {
+   "h": "Liverpool: Harvey Elliott makes decision on terminating his Valencia loan spell",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/liverpool-harvey-elliott-decision-terminate-valencia-loan",
+   "iso": "2026-12-24T11:44:01.000Z",
+   "s": "Harvey Elliott has decided that he wants to leave Valencia and return to Liverpool in the January transfer window, according to reports. The Reds loaned out Elliott to the Spanish outfit in the summer…"
+  },
+  {
    "h": "Hull City v Liverpool: Team news",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/hull-city-v-liverpool-team-news-boxing-day",
@@ -92,13 +99,6 @@
    "url": "https://www.liverpoolfc.com/news/revealed-liverpool-kit-for-premier-league-trip-to-hull-city",
    "iso": "2026-12-24T08:55:17.000Z",
    "s": "Liverpool will be wearing their white away kit for Saturday’s Premier League clash with Hull City."
-  },
-  {
-   "h": "Liverpool transfer rumours: Lamine Camara",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.com/sport/football/articles/cmpddv14l54wo",
-   "iso": "2026-12-24T08:15:43.000Z",
-   "s": "BBC Homepage Skip to content Accessibility Help Your account Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live More menu More menu Search BBC Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live Close menu BBC Sport Menu Home Football Cricket Formula 1 Rugby U Tennis Golf Cycling Athletics More A-Z Sports American Football Athletics Basketball..."
   }
  ],
  "gossip": [
@@ -159,6 +159,14 @@
    "tag": "TRUSTED"
   },
   {
+   "h": "Liverpool: Harvey Elliott makes decision on terminating his Valencia loan spell",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/liverpool-harvey-elliott-decision-terminate-valencia-loan",
+   "iso": "2026-12-24T11:44:01.000Z",
+   "s": "Harvey Elliott has decided that he wants to leave Valencia and return to Liverpool in the January transfer window, according to reports. The Reds loaned out Elliott to the Spanish outfit in the summer…",
+   "tag": "RUMOUR"
+  },
+  {
    "h": "Liverpool Transfer News: Lamine Camara Back on Radar as Fabrizio Romano Names Monaco Midfielder One to Watch",
    "src": "Dave.Sport",
    "url": "https://dave.sport/news/liverpool-transfer-news-lamine-camara-monaco/",
@@ -183,14 +191,6 @@
    "tag": "TRUSTED"
   },
   {
-   "h": "Liverpool: Harvey Elliott makes decision on terminating his Valencia loan spell",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-harvey-elliott-decision-terminate-valencia-loan",
-   "iso": "2026-12-24T03:40:00.000Z",
-   "s": "Harvey Elliott has decided that he wants to leave Valencia and return to Liverpool in the January transfer window, according to reports. The Reds loaned out Elliott to the Spanish outfit in the summer…",
-   "tag": "RUMOUR"
-  },
-  {
    "h": "Julian Ward pushing for critical Liverpool summer signing with January switch off the table",
    "src": "Empire of the Kop",
    "url": "https://www.empireofthekop.com/2026/12/24/julian-ward-pushing-for-critical-liverpool-summer-signing-with-january-switch-off-the-table/",
@@ -208,11 +208,11 @@
    "s": "Virgil van Dijk is being monitored ahead of Liverpool's Boxing Day visit to Hull City but Ryan Gravenberch is set to remain out."
   },
   {
-   "h": "Liverpool team news: Hugo Ekitike, Conor Bradley recovery 'slower than expected', says Andoni Iraola",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.com/sport/football/articles/cqm22yl2gp78o",
-   "iso": "2026-12-23T15:34:40.000Z",
-   "s": "Andoni Iraola confirms Giovanni Leoni is set to return for Liverpool but both Conor Bradley and Hugo Ekitike have suffered minor setbacks."
+   "h": "Liverpool's injury list, suspensions and availability",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/en-us/news/liverpools-injury-list-suspensions-and-availability",
+   "iso": "2026-12-23T19:49:27.000Z",
+   "s": "Read the latest information on injuries, suspensions and availability in the Liverpool men's squad. ​​​​​​Last updated on December 11."
   },
   {
    "h": "LFC injury update: Van Dijk, Gravenberch, Leoni, Bradley and Ekitike",
@@ -224,16 +224,9 @@
   {
    "h": "Iraola on Van Dijk's fitness and Ngumoha's future",
    "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmy88034lg3xo?googsrc=ai-uk",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmy88034lg3xo",
    "iso": "2026-12-23T09:30:00.000Z",
    "s": "BBC Homepage Skip to content Accessibility Help Your account Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds More menu More menu Search BBC Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds Close menu BBC Sport Menu Home Football Cricket Formula 1 Rugby U Tennis Golf Cycling Athletics More A-Z Sports American Football Athletics Basketball Boxing..."
-  },
-  {
-   "h": "Liverpool's injury list, suspensions and availability",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/liverpools-injury-list-suspensions-and-availability",
-   "iso": "2026-12-23T08:00:00.000Z",
-   "s": "Read the latest information on injuries, suspensions and availability in the Liverpool men's squad. ​​​​​​Last updated on December 11."
   }
  ],
  "fix": [

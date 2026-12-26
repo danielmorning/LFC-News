@@ -1,7 +1,14 @@
 {
- "updated": "2026-12-26T05:34:48.632Z",
+ "updated": "2026-12-26T06:43:05.431Z",
  "errors": [],
  "news": [
+  {
+   "h": "The reasons behind Liverpool's curious running stats",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no",
+   "iso": "2026-12-25T16:01:00.000Z",
+   "s": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?"
+  },
   {
    "h": "‘No doubt’: Iraola insists Szoboszlai still has a place in Liverpool’s midfield",
    "src": "The Guardian",
@@ -50,6 +57,34 @@
    "url": "https://www.football365.com/news/liverpool-man-utd-want-arsenal-star-as-arteta-reaches-verdict-on-january-transfer",
    "iso": "2026-12-24T01:44:00.000Z",
    "s": "Liverpool and Man Utd are interested in signing Arsenal defender Ben White as the Gunners make a decision on a January exit, according to reports. Both the Reds and the Red Devils are looking for…"
+  },
+  {
+   "h": "Premier League news: Iraola dismisses Ngumoha Bayern links; Arteta wary of rushing Saka",
+   "src": "The Guardian",
+   "url": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
+   "iso": "2026-12-23T09:08:00.000Z",
+   "s": "The Arsenal manager wants to ‘minimise every risk’ with Bukayo Saka’s return, which he feels can be ‘decisive’…"
+  },
+  {
+   "h": "Recap of Premier League news conferences: Maresca considers resting Haaland & Iraola on Ngumoha contract",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/live/cky88xe4gx0xt",
+   "iso": "2026-12-23T07:40:00.000Z",
+   "s": "All the latest from the Premier League as managers speak before the festive fixtures and provide team news and January transfer updates."
+  },
+  {
+   "h": "Cody Gakpo divides opinion but he is an effective player for Liverpool",
+   "src": "The Guardian",
+   "url": "https://www.theguardian.com/football/2026/dec/23/cody-gakpo-liverpool-spurs-forward-player",
+   "iso": "2026-12-23T07:23:00.000Z",
+   "s": "The forward has never felt like a main character but his display against Spurs was a reminder of what he can do"
+  },
+  {
+   "h": "Liverpool's Iraola hails Ngumoha impact, sidesteps questions over future",
+   "src": "ESPN UK",
+   "url": "https://www.espn.co.uk/football/story/_/id/50866878/andoni-iraola-rio-ngumoha-liverpool",
+   "iso": "2026-12-23T07:14:00.000Z",
+   "s": "Liverpool boss Andoni Iraola believes forward Rio Ngumoha is already adding \"a lot of value\" to his side but says he won't be drawn into conversations over the teenager's future."
   }
  ],
  "gossip": [
@@ -70,14 +105,6 @@
    "tag": "TRUSTED"
   },
   {
-   "h": "Liverpool: Harvey Elliott makes decision on terminating his Valencia loan spell",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-harvey-elliott-decision-terminate-valencia-loan",
-   "iso": "2026-12-24T03:40:00.000Z",
-   "s": "Harvey Elliott has decided that he wants to leave Valencia and return to Liverpool in the January transfer window, according to reports. The Reds loaned out Elliott to the Spanish outfit in the summer…",
-   "tag": "RUMOUR"
-  },
-  {
    "h": "Julian Ward pushing for critical Liverpool summer signing with January switch off the table",
    "src": "Empire of the Kop",
    "url": "https://www.empireofthekop.com/2026/12/24/julian-ward-pushing-for-critical-liverpool-summer-signing-with-january-switch-off-the-table/",
@@ -94,12 +121,12 @@
    "tag": "RUMOUR"
   },
   {
-   "h": "Liverpool tipped to make ‘right move for all parties’ from PL rivals in January",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-tipped-joe-willock-newcastle-transfer-january",
-   "iso": "2026-12-23T23:36:00.000Z",
-   "s": "','10CedZhN','4TuhRiT','src',' ','10187271bVJZSS','btnRefresh','8EkCKfl','14977589NIKskQ','appendChild','naturalWidth','92OyvePo','length','toString','body','https://pubtm.com/favicon.ico','innerHTML','onload','808395hDIXxG','test','57918yQFRNH','https://ad.doubleclick.net/favicon.ico?ad=300x250&ad_box_=1&adnet=1&showad=1&size=250x250&t=1','style','hostname',' 🛡️...",
-   "tag": "RUMOUR"
+   "h": "‘No chance’: Liverpool send clear message to interested clubs as Fabrizio Romano rules out January exit for defender",
+   "src": "CaughtOffside on MSN",
+   "url": "https://www.msn.com/en-gb/news/other/no-chance-liverpool-send-clear-message-to-interested-clubs-as-fabrizio-romano-rules-out-january-exit-for-defender/ar-AA2kf0Kk",
+   "iso": "2026-12-23T17:40:27.000Z",
+   "s": "Fabrizio Romano has confirmed that Liverpool have no intention of letting Giovanni Leoni leave during the January transfer window, amid growing interest in the young Italian defender from Serie A…",
+   "tag": "TRUSTED"
   },
   {
    "h": "Transfer rumors, news: Liverpool eye Camara for January move to bolster midfield",
@@ -110,51 +137,61 @@
    "tag": "TRUSTED"
   },
   {
-   "h": "Fabrizio Romano drops notable Liverpool morning transfer update",
+   "h": "‘No chance’ – Fabrizio Romano claims one player won’t be leaving Liverpool in January",
    "src": "Empire of the Kop on MSN",
+   "url": "https://www.msn.com/en-gb/news/other/no-chance-fabrizio-romano-claims-one-player-wont-be-leaving-liverpool-in-january/ar-AA2kcwBX",
+   "iso": "2026-12-23T06:37:09.000Z",
+   "s": "Fabrizio Romano has reported that Liverpool will block any approaches regarding a prospective January loan move for one player at Anfield. The Reds’ defensive options are soon set to be bolstered by…",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "Fabrizio Romano drops notable Liverpool morning transfer update",
+   "src": "Yardbarker on MSN",
    "url": "https://www.msn.com/en-gb/sport/football/fabrizio-romano-drops-notable-liverpool-morning-transfer-update/ar-AA2kcBZp",
-   "iso": "2026-12-23T11:18:00.000Z",
+   "iso": "2026-12-23T06:35:00.000Z",
    "s": "Chelsea are reportedly more keen on Bournemouth’s Alex Scott compared to Liverpool transfer target Lamine Camara, reports Fabrizio Romano. The Blues were close to signing the Monaco midfielder in the…",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "Liverpool must sign Lamine Camara in January as Fabrizio Romano confirms transfer interest",
+   "src": "Rousing The Kop",
+   "url": "https://www.rousingthekop.com/2026/12/23/liverpool-must-sign-lamine-camara-in-january-as-fabrizio-romano-confirms-transfer-interest/",
+   "iso": "2026-12-23T03:30:00.000Z",
+   "s": "Not since 2023 have Liverpool made first-team changes in midfield. Jurgen Klopp signed Alexis Mac Allister, Dominik Szoboszlai, Ryan Gravenberch and Wataru Endo to reshape his engine room, which had…",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "Liverpool choose FOUR top priority signings as &#163;59m January arrival set to ‘advance’ on one condition",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/liverpool-choose-four-top-priority-signings-59m-january-arrival-advance-one-condition",
+   "iso": "2026-12-23T02:54:00.000Z",
+   "s": "Liverpool are reportedly prioritising four signings in 2027, and their move for AS Monaco star Lamine Camara is to ‘advance’ in January on one condition. The Reds have invested heavily in the transfer…",
+   "tag": "RUMOUR"
+  },
+  {
+   "h": "Pochettino ‘pushing’ Man Utd to sign ex-Liverpool striker amid TWO reasons for potential shock transfer",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/pochettino-pushing-man-utd-sign-ex-liverpool-striker-shock-january-transfer",
+   "iso": "2026-12-22T23:33:00.000Z",
+   "s": "Mauricio Pochettino is reportedly ‘pushing’ Manchester United to sign former Liverpool striker Darwin Nunez in the January transfer window. The Red Devils need to be busy in the January transfer…",
+   "tag": "RUMOUR"
+  },
+  {
+   "h": "'One to watch for 2027': Fabrizio Romano drops fresh Liverpool transfer update on midfielder",
+   "src": "CaughtOffside",
+   "url": "https://www.caughtoffside.com/2026/12/23/fabrizio-romano-names-lamine-camara-as-liverpool-target-for-2027/",
+   "iso": "2026-12-22T22:27:00.000Z",
+   "s": "Fabrizio Romano has named Lamine Camara as one to watch for Liverpool in 2027 after the Monaco midfielder&#039;s £47m move to Chelsea collapsed last summer.",
    "tag": "TRUSTED"
   }
  ],
  "inj": [
   {
-   "h": "Hull City v Liverpool: Team news",
-   "src": "Liverpool FC",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONUs0R1hMS2l0RFREaExURk82cTR6LUVDQlgzMF8xUVJ4X3hxek1pLVpqdnJqS0Ric2ZxdkdHNy1LUm4wOVdkNEk3LTBOc0ZMT0NzS0RLcVJlU1ZncjFleHotMW1HOXIxdURCd2t4eDFEZWw5SkJtU2taN3d1UHl1Ng?oc=5",
-   "iso": "2026-12-24T09:46:59.000Z"
-  },
-  {
-   "h": "Slot confirms Konate injury",
-   "src": "Premier League",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1KcXQwN3BuLWZYQ3huSWkyWnRlSExvTDlUYjZiMXJMVXd1U3l3UTdobUZ5d2xKSjdrOEZmTEMtTE1hTW1OODM0eVRzZ1MxYklCakxHTkpacWg5RXlYTEx6clZVTXlYdlBVbzlYczBwbFZXLU9xODcwVW90Ri1VZw?oc=5",
-   "iso": "2026-12-23T17:07:54.000Z"
-  },
-  {
-   "h": "Liverpool team news: Hugo Ekitike, Conor Bradley recovery 'slower than expected', says Andoni Iraola",
-   "src": "BBC",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54enNORlNtNkt3NVU0YjREblhiV3VCOWw3Tl8yNjBKUzh0bHA2QkozbnBteTVKSV9yR255MFlQRXdNTjdrSUlvcjVIOVlnUUJXZTVGcVR6cURjUG95ZnFCdzJrR0hpZS1G?oc=5",
-   "iso": "2026-12-23T15:34:40.000Z"
-  },
-  {
-   "h": "LFC injury update: Van Dijk, Gravenberch, Leoni, Bradley and Ekitike",
-   "src": "Liverpool FC",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWFpPUnZ4dk5lOU8xQng0amRva2VIWXRrTy1URzVSNndsRGtEc05oSFI2Nk5zak5rYmNOU0p5OEdndVc1NXUzOUtJT3N4dm1tMTRxZ0NjTHdlZVg0c0lrOHp2Mk4yS25CQW1ONUZGYWdtSm56OU9YZXE0dzdfVDZyc3pfdGs1YmR4ZWFpV0hBT3pxdGsycC1WYndDV1Y4QQ?oc=5",
-   "iso": "2026-12-23T14:44:32.000Z"
-  },
-  {
    "h": "Iraola on Van Dijk's fitness and Ngumoha's future",
    "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmy88034lg3xo",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmy88034lg3xo?googsrc=ai-uk",
    "iso": "2026-12-23T09:30:00.000Z",
    "s": "BBC Homepage Skip to content Accessibility Help Your account Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds More menu More menu Search BBC Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds Close menu BBC Sport Menu Home Football Cricket Formula 1 Rugby U Tennis Golf Cycling Athletics More A-Z Sports American Football Athletics Basketball Boxing..."
-  },
-  {
-   "h": "Liverpool's injury list, suspensions and availability",
-   "src": "Liverpool FC",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSEU1YUg0TlhLcGhlWVFsZVBCSGJfTG9xRjFXZVFhRHp4X1IxcUFsemdGaWtjR19YbEpTdTJDU192TFk3NVBqUThjUlRGbFI2VThWd2xBUTJlU2tvLWRmbGZfQkpUeERTUWRhVk40bUNOTWQ4R1pUNDdzQnRIeTRsRmtGMHhtal9nbWo1TA?oc=5",
-   "iso": "2026-12-23T08:00:00.000Z"
   }
  ],
  "fix": [

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T23:26:02.680Z",
+ "updated": "2026-12-26T23:57:36.723Z",
  "errors": [],
  "news": [
   {
@@ -31,18 +31,25 @@
    "s": "Read every word from Andoni Iraola’s post-match press conference after Liverpool’s 1-1 draw with Hull City on Boxing Day."
   },
   {
+   "h": "Andoni Iraola: Momentum changed after Hull's controversial equaliser",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/video/13627722/andoni-iraola-momentum-changed-after-hulls-controversial-equaliser",
+   "iso": "2026-12-26T20:23:52.000Z",
+   "s": "Andoni Iraola feels its difficult to accept after losing Joe Gomez off the pitch in the build up to Hull Citys equaliser against Liverpool."
+  },
+  {
+   "h": "Hull City 1-1 Liverpool: Andoni Iraola post-match interview",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/videos/c3ewwx9d49nlo",
+   "iso": "2026-12-26T20:22:07.000Z",
+   "s": "Andoni Iraola expresses his unhappiness with referee Darren England's decision to force Joe Gomez off the pitch after having to stop play when the Liverpool defender was fouled, which led to the visitors being down to ten men when Hull City scored their equaliser in the 1-1 draw at the MKM Stadium in the Premier League."
+  },
+  {
    "h": "Hull City 1-1 Liverpool: Joe Gomez post-match interview",
    "src": "BBC Sport",
    "url": "https://www.bbc.com/sport/football/videos/c6dxx90npvvdo",
    "iso": "2026-12-26T20:19:36.000Z",
    "s": "Joe Gomez says he was confused as to why told to leave the pitch after play was stopped over an injury concern, which resulted in Liverpool being without him when Hull scored their equalising goal."
-  },
-  {
-   "h": "Andoni Iraola: Momentum changed after Hull's controversial equaliser",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/video/13627722/andoni-iraola-momentum-changed-after-hulls-controversial-equaliser",
-   "iso": "2026-12-26T20:16:44.000Z",
-   "s": "Andoni Iraola feels its difficult to accept after losing Joe Gomez off the pitch in the build up to Hull Citys equaliser against Liverpool."
   },
   {
    "h": "'Frustrating' - Joe Gomez's verdict on Liverpool's draw at Hull City",
@@ -92,22 +99,15 @@
    "url": "https://www.skysports.com/watch/video/sports/13627681/goal-a-mac-allister-hull-0-1-liverpool",
    "iso": "2026-12-26T18:26:15.000Z",
    "s": "Football F1 Cricket Rugby Union Rugby League Golf Boxing NFL Tennis NBA Racing Darts Netball MMA More Sports Scores Football F1 Cricket Rugby Union Rugby League Golf NFL Tennis Watch Sky Bet More Podcasts Upcoming on Sky Get Sky Sports Sky Sports App Sky Sports with no contract Kick It Out British South Asians in Football Watch Sky Sports Football"
-  },
-  {
-   "h": "Andoni Iraola explains Barcola, Gakpo and Van Dijk absences at Hull City",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/andoni-iraola-explains-barcola-gakpo-and-van-dijk-absences-at-hull-city",
-   "iso": "2026-12-26T16:59:24.000Z",
-   "s": "Andoni Iraola has provided details behind player absences and his team selection for Liverpool’s Premier League clash with Hull City."
   }
  ],
  "gossip": [
   {
-   "h": "Premier League highlights: Hull City 1-1 Liverpool",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo",
-   "iso": "2026-12-26T22:37:30.000Z",
-   "s": "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul on Joe Gomez.",
+   "h": "Premier League Boxing Day games: Hull vs Liverpool, Newcastle vs Man City, Man Utd vs Nottingham Forest and Crystal Palace vs Arsenal talking points",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/news/13626705/premier-league-boxing-day-games-hull-vs-liverpool-newcastle-vs-man-city-man-utd-vs-nottingham-forest-and-crystal-palace-vs-arsenal-talking-points",
+   "iso": "2026-12-26T23:29:20.000Z",
+   "s": "Boxing Day football is here in the Premier League; Cody Gakpo has become key for Liverpool in attack, Elliot Anderson is back on familiar ground at Newcastle and form teams Aston Villa and Leeds meet; watch five Premier League games live on Sky Sports on December 26 and 27",
    "tag": "TRUSTED"
   },
   {
@@ -178,8 +178,16 @@
    "h": "The Transfer DealSheet: Latest on January window plans for Man Utd, Arsenal, Liverpool, Real Madrid and more",
    "src": "The Athletic",
    "url": "https://www.nytimes.com/athletic/7875033/2026/12/26/transfer-latest-man-utd-premier-league-arsenal-liverpool-updates-january-window-2027/",
-   "iso": "2026-12-26T17:41:00.000Z",
+   "iso": "2026-12-26T17:41:51.000Z",
    "s": "Our team of dedicated writers have gathered information to take you inside the market before it opens, explaining the deals being targeted and what clubs are planning. This includes the players who could arrive and the ones on their way out across the Premier League.",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "Hull City vs Liverpool. Premier League.",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/hull-city-vs-liverpool/teams/8435814897537915232",
+   "iso": "2026-12-26T16:32:16.000Z",
+   "s": "Get the latest news, results, fixtures, videos and more from the Premier League with Sky Sports",
    "tag": "TRUSTED"
   },
   {
@@ -188,14 +196,6 @@
    "url": "https://www.espn.co.uk/football/story/_/id/50886428/joe-gomez-liverpool-hull",
    "iso": "2026-12-26T13:38:00.000Z",
    "s": "Joe Gomez has expressed his frustration with the controversial decision to make him wait for a minute on the touchline in Liverpool's 1-1 draw at Hull City, during which time the hosts equalised.",
-   "tag": "TRUSTED"
-  },
-  {
-   "h": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo",
-   "iso": "2026-12-26T13:16:00.000Z",
-   "s": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool.",
    "tag": "TRUSTED"
   }
  ],
@@ -222,10 +222,11 @@
    "s": "Virgil van Dijk is being monitored ahead of Liverpool's Boxing Day visit to Hull City but Ryan Gravenberch is set to remain out."
   },
   {
-   "h": "Slot confirms Konate injury",
-   "src": "Premier League",
-   "url": "https://www.premierleague.com/ar/news/4434827/slot-confirms-konate-injury",
-   "iso": "2026-12-23T17:07:54.000Z"
+   "h": "Liverpool team news: Hugo Ekitike, Conor Bradley recovery 'slower than expected', says Andoni Iraola",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.com/sport/football/articles/cqm22yl2gp78o",
+   "iso": "2026-12-23T15:34:40.000Z",
+   "s": "Andoni Iraola confirms Giovanni Leoni is set to return for Liverpool but both Conor Bradley and Hugo Ekitike have suffered minor setbacks."
   }
  ],
  "fix": [

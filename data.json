@@ -1,7 +1,14 @@
 {
- "updated": "2026-12-26T17:59:22.684Z",
+ "updated": "2026-12-26T18:38:43.250Z",
  "errors": [],
  "news": [
+  {
+   "h": "Alexis Mac Allister scores Liverpool opener at Hull.",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/video/13627681/alexis-mac-allister-scores-liverpool-opener-at-hull",
+   "iso": "2026-12-26T18:26:03.000Z",
+   "s": "Football F1 Cricket Rugby Union Rugby League Golf Boxing NFL Tennis NBA Racing Darts Netball MMA More Sports Scores Football F1 Cricket Rugby Union Rugby League Golf NFL Tennis Watch Sky Bet More Podcasts Upcoming on Sky Get Sky Sports Sky Sports App Sky Sports with no contract Kick It Out British South Asians in Football Watch Sky Sports Football"
+  },
   {
    "h": "Vote: Liverpool's Carlsberg Player of the Match against Hull City",
    "src": "Liverpool FC",
@@ -31,17 +38,17 @@
    "s": "Liverpool make four changes for the Boxing Day encounter at Hull City."
   },
   {
-   "h": "Premier League: Isak misses early sitter as Liverpool under way at Hull",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.com/sport/football/live/cw33gzx0yv51t?page=19",
-   "iso": "2026-12-26T09:30:00.000Z",
-   "s": "Follow live text commentary and listen on 5 Live to Saturday's Boxing Day Premier league action after Aston Villa beat Leeds."
+   "h": "Hull City v Liverpool: Premier League – live",
+   "src": "The Guardian",
+   "url": "https://www.theguardian.com/football/live/2026/dec/26/hull-city-v-liverpool-premier-league-live",
+   "iso": "2026-12-26T10:34:00.000Z",
+   "s": "This season’s surprise package are seeking another statement result with Andoni Iraola’s side in town. Join Rob Smyth…"
   },
   {
    "h": "Hull City vs. Liverpool LIVE: Premier League score, updates and commentary",
    "src": "ESPN UK",
    "url": "https://www.espn.co.uk/football/story/_/id/50884644/hull-liverpool-live-premier-league-updates",
-   "iso": "2026-12-26T09:28:00.000Z",
+   "iso": "2026-12-26T10:08:00.000Z",
    "s": "Andoni Iraola has opted for today to be the day that Florian Wirtz finally gets a rest, as he drops to the bench. Jeremie Frimpong is his replacement as the Liverpool lineup is shifted around from the…"
   },
   {
@@ -92,38 +99,23 @@
    "url": "https://www.football365.com/news/liverpool-receive-immediate-response-signing-man-utd-target-barcelona-double-deal",
    "iso": "2026-12-26T00:14:00.000Z",
    "s": "Liverpool are reportedly working on a double deal to sign two FC Barcelona players, with the Reds receiving a response to an ‘offer’. The Reds have invested heavily in recent transfer windows, but…"
-  },
-  {
-   "h": "The reasons behind Liverpool's curious running stats",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no",
-   "iso": "2026-12-25T22:25:00.000Z",
-   "s": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?"
   }
  ],
  "gossip": [
+  {
+   "h": "The Transfer DealSheet: Latest on January window plans for Man Utd, Arsenal, Liverpool, Real Madrid and more",
+   "src": "The Athletic",
+   "url": "https://www.nytimes.com/athletic/7875033/2026/12/26/transfer-latest-man-utd-premier-league-arsenal-liverpool-updates-january-window-2027/",
+   "iso": "2026-12-26T17:41:51.000Z",
+   "s": "Our team of dedicated writers have gathered information to take you inside the market before it opens, explaining the deals being targeted and what clubs are planning. This includes the players who could arrive and the ones on their way out across the Premier League.",
+   "tag": "TRUSTED"
+  },
   {
    "h": "Premier League Boxing Day games: Hull vs Liverpool, Newcastle vs Man City, Man Utd vs Nottingham Forest and Crystal Palace vs Arsenal talking points",
    "src": "Sky Sports",
    "url": "https://www.skysports.com/football/news/13626705/premier-league-boxing-day-games-hull-vs-liverpool-newcastle-vs-man-city-man-utd-vs-nottingham-forest-and-crystal-palace-vs-arsenal-talking-points",
    "iso": "2026-12-26T17:29:20.000Z",
    "s": "Boxing Day football is here in the Premier League; Cody Gakpo has become key for Liverpool in attack, Elliot Anderson is back on familiar ground at Newcastle and form teams Aston Villa and Leeds meet; watch five Premier League games live on Sky Sports on December 26 and 27",
-   "tag": "TRUSTED"
-  },
-  {
-   "h": "Hull City vs. Liverpool LIVE: Premier League score, updates and commentary",
-   "src": "ESPN UK",
-   "url": "https://www.espn.co.uk/football/story/_/id/50884644/hull-liverpool-live-premier-league-updates",
-   "iso": "2026-12-26T16:34:00.000Z",
-   "s": "Andoni Iraola has opted for today to be the day that Florian Wirtz finally gets a rest, as he drops to the bench. Jeremie Frimpong is his replacement as the Liverpool lineup is shifted around from the…",
-   "tag": "TRUSTED"
-  },
-  {
-   "h": "The Transfer DealSheet: Latest on January window plans for Man Utd, Arsenal, Liverpool, Real Madrid and more",
-   "src": "The Athletic",
-   "url": "https://www.nytimes.com/athletic/7875033/2026/12/26/transfer-latest-man-utd-premier-league-arsenal-liverpool-updates-january-window-2027/",
-   "iso": "2026-12-26T07:54:26.000Z",
-   "s": "Our team of dedicated writers have gathered information to take you inside the market before it opens, explaining the deals being targeted and what clubs are planning. This includes the players who could arrive and the ones on their way out across the Premier League.",
    "tag": "TRUSTED"
   },
   {
@@ -196,6 +188,14 @@
    "url": "https://www.football365.com/news/pochettino-and-iraola-should-get-same-patience-as-winning-bell-end",
    "iso": "2026-12-24T17:31:20.000Z",
    "s": "Mikel Arteta got patience from Arsenal and other clubs could learn the same, with Mauricio Pochettino already under the spotlight.",
+   "tag": "RUMOUR"
+  },
+  {
+   "h": "Liverpool 'still' want Brighton star Yankuba Minteh as Reds attacker looks to escape in January",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/liverpool-brighton-star-yankuba-minteh",
+   "iso": "2026-12-24T17:16:57.000Z",
+   "s": "🔴Liverpool are still interested in signing Yankuba Minteh from Brighton",
    "tag": "RUMOUR"
   }
  ],

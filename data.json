@@ -1,13 +1,34 @@
 {
- "updated": "2026-12-26T15:59:57.805Z",
+ "updated": "2026-12-26T16:37:21.183Z",
  "errors": [],
  "news": [
   {
    "h": "Hull City / Liverpool - Premier League - MKM Stadium, Hull",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/matches/mens-team/hull-city-v-liverpool-english-premier-league-20261226",
-   "iso": "2026-12-26T13:22:50.000Z",
+   "iso": "2026-12-26T16:23:32.000Z",
    "s": "Join us in our match centre for this Premier League match between Hull City and Liverpool at MKM Stadium in Hull"
+  },
+  {
+   "h": "Team news: Confirmed Liverpool line-up v Hull City",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-hull-city",
+   "iso": "2026-12-26T16:16:09.000Z",
+   "s": "Liverpool make four changes for the Boxing Day encounter at Hull City."
+  },
+  {
+   "h": "Hull City v Liverpool: Premier League – live",
+   "src": "The Guardian",
+   "url": "https://www.theguardian.com/football/live/2026/dec/26/hull-city-v-liverpool-premier-league-live",
+   "iso": "2026-12-26T08:22:00.000Z",
+   "s": "Story so farI’m absolutely ecstatic! I don’t think any City fan would have predicted being in the top 10 at Christmas. Konstantinos Tzolakis, Regan Slater and Oli McBurnie have been key to our success and long may it continue. Starting the season with a win against Manchester United at home was perfect, and the fantastic victories against Brighton and Bournemouth have shown we can compete against anyone."
+  },
+  {
+   "h": "Hull City vs. Liverpool LIVE: Premier League score, updates and commentary",
+   "src": "ESPN UK",
+   "url": "https://www.espn.co.uk/football/story/_/id/50884644/hull-liverpool-live-premier-league-updates",
+   "iso": "2026-12-26T08:22:00.000Z",
+   "s": "Andoni Iraola has opted for today to be the day that Florian Wirtz finally gets a rest, as he drops to the bench. Jeremie Frimpong is his replacement as the Liverpool lineup is shifted around from the…"
   },
   {
    "h": "Premier League Boxing Day games: Hull vs Liverpool, Newcastle vs Man City, Man Utd vs Nottingham Forest and Crystal Palace vs Arsenal talking points",
@@ -33,7 +54,7 @@
   {
    "h": "Why Iraola will be hoping for more running as Liverpool improve",
    "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cq777433mze2o",
+   "url": "https://www.bbc.com/sport/football/articles/cq777433mze2o",
    "iso": "2026-12-26T03:46:00.000Z",
    "s": "And there is credence to this, with Liverpool sitting in third despite Iraola's desire to for his side to run more. Where there certainly appears to be room to be more mobile is in their in-possession…"
   },
@@ -78,27 +99,6 @@
    "url": "https://www.liverpoolfc.com/news/florian-wirtz-interview-hull-city-premier-league-form",
    "iso": "2026-12-25T11:20:11.000Z",
    "s": "Florian Wirtz has been pleased by his form and impact so far this season – but knows Liverpool must remain focused if they are to get a positive result at Hull City."
-  },
-  {
-   "h": "Chelsea vs Liverpool | Season 2026/2027 | Premier League",
-   "src": "Premier League",
-   "url": "https://www.premierleague.com/en/match/2645328/chelsea-v-liverpool",
-   "iso": "2026-12-25T10:46:49.000Z",
-   "s": "Read the match preview & report for Chelsea vs Liverpool in the Premier League 2026/2027 season, including match info, team form & any broadcast information, on the official website of the Premier League."
-  },
-  {
-   "h": "Fantasy Premier League: Why you should add Cody Gakpo to your line-up",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/fpl-why-you-should-add-cody-gakpo-to-your-line-up",
-   "iso": "2026-12-25T09:02:24.000Z",
-   "s": "Liverpoolfc.com has teamed up with Fantasy Football Scout to help bring you hints, tips and advice during the 2026-27 Fantasy Premier League (FPL) season."
-  },
-  {
-   "h": "Premier League goals of 2026: Rayan Cherki, Dominik Szoboszlai and more!",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/video/13622399/sensational-the-best-premier-league-goals-of-2026-rayan-cherki-dominik-szoboszlai-and-more",
-   "iso": "2026-12-25T06:01:56.000Z",
-   "s": "Take a look at our picks of the best Premier League goals of 2026, including strikes from Rayan Cherki, Dominik Szoboszlai and more."
   }
  ],
  "gossip": [
@@ -117,6 +117,14 @@
    "iso": "2026-12-26T07:39:00.000Z",
    "s": "Boxing Day football is here in the Premier League; Cody Gakpo has become key for Liverpool in attack, Elliot Anderson is back on familiar ground at Newcastle and form teams Aston Villa and Leeds meet; watch five Premier League games live on Sky Sports on December 26 and 27",
    "tag": "TRUSTED"
+  },
+  {
+   "h": "Liverpool reach decision on signing Joe Willock from Newcastle in January",
+   "src": "TEAMtalk on MSN",
+   "url": "https://www.msn.com/en-us/news/other/liverpool-reach-decision-on-signing-joe-willock-from-newcastle-in-january/ar-AA2kn8mP",
+   "iso": "2026-12-26T06:43:42.000Z",
+   "s": "Fabrizio Romano reveals whether the Merseyside club want to sign the 27-year-old English midfielder…",
+   "tag": "RUMOUR"
   },
   {
    "h": "Transfer rumors, news: Liverpool make move for Barcelona's Alejandro Balde",
@@ -189,29 +197,22 @@
    "iso": "2026-12-24T17:16:57.000Z",
    "s": "🔴Liverpool are still interested in signing Yankuba Minteh from Brighton",
    "tag": "RUMOUR"
-  },
-  {
-   "h": "Chelsea pushing for former Liverpool star as ‘concerns’ over Blues defender revealed",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/chelsea-pushing-former-liverpool-defender-jarell-quansah-concerns-wesley-fofana",
-   "iso": "2026-12-24T14:14:01.000Z",
-   "s": "🔵Chelsea will continue their push for a former Liverpool star in January",
-   "tag": "RUMOUR"
   }
  ],
  "inj": [
+  {
+   "h": "Team news: Confirmed Liverpool line-up v Hull City",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-hull-city",
+   "iso": "2026-12-26T16:16:09.000Z",
+   "s": "Liverpool make four changes for the Boxing Day encounter at Hull City."
+  },
   {
    "h": "Hull City v Liverpool: Team news",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/hull-city-v-liverpool-team-news-boxing-day",
    "iso": "2026-12-24T09:46:59.000Z",
    "s": "Virgil van Dijk is being monitored ahead of Liverpool's Boxing Day visit to Hull City but Ryan Gravenberch is set to remain out."
-  },
-  {
-   "h": "Slot confirms Konate injury",
-   "src": "Premier League",
-   "url": "https://www.premierleague.com/ar/news/4434827/slot-confirms-konate-injury",
-   "iso": "2026-12-23T17:07:54.000Z"
   },
   {
    "h": "Liverpool team news: Hugo Ekitike, Conor Bradley recovery 'slower than expected', says Andoni Iraola",

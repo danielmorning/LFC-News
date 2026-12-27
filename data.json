@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:00:17.053Z",
+ "updated": "2026-12-27T18:42:16.012Z",
  "errors": [],
  "news": [
   {
@@ -10,6 +10,13 @@
    "s": "Liverpool have been linked with signing a former Arsenal midfielder in the January transfer window."
   },
   {
+   "h": "Liverpool: Barcelona star Balde makes U-turn on Reds transfer amid Man Utd interest",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/liverpool-barcelona-balde-u-turn-january-transfer-man-utd",
+   "iso": "2026-12-27T14:33:08.000Z",
+   "s": "Barcelona defender Alejandro Balde is ready to remain at the Camp Nou in January and reject interest from Liverpool, according to reports. The Reds paid &#163;40m in the summer of 2025 to bring Milos…"
+  },
+  {
    "h": "Listen now: 'The Reaction' podcast after Liverpool's draw at Hull City",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/listen-now-the-reaction-podcast-after-liverpool-draw-at-hull-city",
@@ -17,18 +24,18 @@
    "s": "Listen to interviews and analysis following Liverpool's 1-1 draw at Hull City in our official post-match podcast."
   },
   {
+   "h": "Mohamed Salah reaches milestone of 250 goals for Liverpool",
+   "src": "Premier League",
+   "url": "https://www.premierleague.com/ar/news/4454858/mohamed-salah-reaches-milestone-of-250-goals-for-liverpool",
+   "iso": "2026-12-27T12:10:23.000Z",
+   "s": "Mohamed Salah has reached the landmark of 250 goals for Liverpool FC."
+  },
+  {
    "h": "Dominik Szoboszlai assesses Hull draw and targets response at Aston Villa",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/dominik-szoboszlai-assesses-hull-draw-and-targets-response-at-aston-villa",
    "iso": "2026-12-27T12:02:24.000Z",
    "s": "Dominik Szoboszlai was left frustrated that Liverpool's dominance at Hull City did not result in victory."
-  },
-  {
-   "h": "Hull City / Liverpool - Premier League - MKM Stadium, Hull",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/matches/mens-team/hull-city-v-liverpool-english-premier-league-20261226",
-   "iso": "2026-12-27T11:32:18.000Z",
-   "s": "Relive all the action from the Premier League match between Hull City and Liverpool that took place at MKM Stadium in Hull"
   },
   {
    "h": "Liverpool F.C news, transfers, fixtures and results",
@@ -45,25 +52,11 @@
    "s": "Buy the LFC Signed 26/27 Szoboszlai Boxed Cap from the Official Liverpool FC store. Get fast worldwide delivery on all orders."
   },
   {
-   "h": "LFC Signed 26/27 Mac Allister Boxed Cap",
-   "src": "Liverpool FC",
-   "url": "https://store.liverpoolfc.com/dk/lfc-signed-2627-mac-allister-boxed-cap-2627",
-   "iso": "2026-12-27T09:43:19.000Z",
-   "s": "Buy the LFC Signed 26/27 Mac Allister Boxed Cap from the Official Liverpool FC store. Get fast worldwide delivery on all orders."
-  },
-  {
    "h": "Fabrizio Romano reveals Man Utd ‘in love’ with &#163;54m ex-Liverpool star",
    "src": "Football365",
    "url": "https://www.football365.com/news/man-utd-transfer-news-jarell-quansah-fabrizio-romano-ex-liverpool-star",
    "iso": "2026-12-27T08:00:00.000Z",
    "s": "Manchester United head of recruitment Christopher Vivell is leading the club’s pursuit of former Liverpool defender Jarell Quansah, according to Fabrizio Romano."
-  },
-  {
-   "h": "Liverpool: Barcelona star Balde makes U-turn on Reds transfer amid Man Utd interest",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-barcelona-balde-u-turn-january-transfer-man-utd",
-   "iso": "2026-12-27T06:30:00.000Z",
-   "s": "Barcelona defender Alejandro Balde is ready to remain at the Camp Nou in January and reject interest from Liverpool, according to reports. The Reds paid &#163;40m in the summer of 2025 to bring Milos…"
   },
   {
    "h": "Andoni Iraola's post-Hull press conference",
@@ -89,16 +82,23 @@
   {
    "h": "Hull 1-1 Liverpool: Joe Gomez and Andoni Iraola criticise referee 'mistakes' after controversial injury incident proves costly",
    "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
+   "url": "https://www.skysports.com/football/news/13627721/hull-1-1-liverpool-joe-gomez-and-iraola-frustrated-at-injury-incident-that-cost-reds-win",
    "iso": "2026-12-26T23:06:00.000Z",
-   "s": "Liverpool were furious after Hulls equaliser in a 1-1 draw on Boxing Day; Joe Gomez had to leave the pitch for one minute after the referee had blown for a foul - despite the defender not asking for…"
+   "s": "Liverpool were furious after Hulls equaliser in a 1-1 draw on Boxing Day; Joe Gomez had to leave the pitch for one minute after the referee had blown for a foul - despite the defender not asking for or needing treatment; John Egan equalised with the Reds temporarily down to 10 players"
   },
   {
-   "h": "Premier League highlights: Hull City 1-1 Liverpool",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.com/sport/football/videos/cxr5g111v2dlo",
-   "iso": "2026-12-26T22:37:30.000Z",
-   "s": "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul on Joe Gomez."
+   "h": "Hull 1-1 Liverpool: Watch Andoni Iraola's post-match press conference",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/hull-liverpool-watch-andoni-iraola-post-match-press-conference",
+   "iso": "2026-12-26T21:07:10.000Z",
+   "s": "View Andoni Iraola’s press conference after Liverpool drew 1-1 against Hull City in the Premier League."
+  },
+  {
+   "h": "Andoni Iraola press conference | Every word after Hull City 1-1 Liverpool",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-every-word-hull-city-1-1-liverpool",
+   "iso": "2026-12-26T20:41:54.000Z",
+   "s": "Read every word from Andoni Iraola’s press conference after Liverpool’s 1-1 draw with Hull City on Boxing Day."
   }
  ],
  "gossip": [
@@ -120,10 +120,10 @@
   },
   {
    "h": "Fabrizio Romano: Liverpool may face imminent January exit",
-   "src": "Yardbarker",
-   "url": "https://www.yardbarker.com/soccer/articles/fabrizio_romano_liverpool_may_face_imminent_january_exit/s1_15959_44765614",
+   "src": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/soccer/articles/fabrizio-romano-liverpool-may-face-165500566.html",
    "iso": "2026-12-27T08:55:00.000Z",
-   "s": "Liverpool are prepared to let Wataru Endo’s contract run down this summer. The Japanese international will leave at the end of his current deal unless the Reds receive a proposal in January, Fabrizio Romano reports.",
+   "s": "Liverpool are prepared to let Wataru Endo’s contract run down this summer.The Japanese international will leave at the end of his current deal unless the Reds receive a proposal in January, Fabrizio...",
    "tag": "TRUSTED"
   },
   {
@@ -152,7 +152,7 @@
   },
   {
    "h": "Fabrizio Romano delivers fresh update on Liverpool’s transfer plans over midfielder",
-   "src": "Yardbarker on MSN",
+   "src": "CaughtOffside on MSN",
    "url": "https://www.msn.com/en-gb/news/other/fabrizio-romano-delivers-fresh-update-on-liverpool-s-transfer-plans-over-midfielder/ar-AA2kp1AR",
    "iso": "2026-12-27T00:46:09.000Z",
    "s": "Liverpool are not currently pursuing an advanced deal for Newcastle United midfielder Joe Willock, according to transfer expert Fabrizio Romano. The English midfielder has attracted speculation…",
@@ -204,7 +204,7 @@
    "h": "Hull 1-1 Liverpool: Joe Gomez and Andoni Iraola criticise referee 'mistakes' after controversial injury incident proves costly",
    "src": "Sky Sports",
    "url": "https://www.skysports.com/football/news/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
-   "iso": "2026-12-26T22:10:55.000Z",
+   "iso": "2026-12-26T23:06:00.000Z",
    "s": "Liverpool were furious after Hulls equaliser in a 1-1 draw on Boxing Day; Joe Gomez had to leave the pitch for one minute after the referee had blown for a foul - despite the defender not asking for…"
   },
   {
@@ -402,11 +402,11 @@
   },
   {
    "team": "Nottm Forest",
-   "p": 16,
+   "p": 17,
    "w": 4,
    "d": 6,
-   "l": 6,
-   "gd": -4,
+   "l": 7,
+   "gd": -6,
    "pts": 18
   },
   {
@@ -437,6 +437,15 @@
    "pts": 16
   },
   {
+   "team": "Man Utd",
+   "p": 17,
+   "w": 3,
+   "d": 5,
+   "l": 9,
+   "gd": -12,
+   "pts": 14
+  },
+  {
    "team": "Fulham",
    "p": 17,
    "w": 2,
@@ -462,15 +471,6 @@
    "l": 10,
    "gd": -16,
    "pts": 12
-  },
-  {
-   "team": "Man Utd",
-   "p": 16,
-   "w": 2,
-   "d": 5,
-   "l": 9,
-   "gd": -14,
-   "pts": 11
   }
  ],
  "cl": [

@@ -1,13 +1,34 @@
 {
- "updated": "2026-12-27T22:01:19.870Z",
+ "updated": "2026-12-27T22:38:18.298Z",
  "errors": [],
  "news": [
+  {
+   "h": "Liverpool news, transfer rumours and match reports",
+   "src": "Football365",
+   "url": "https://www.football365.com/liverpool/news-liverpool",
+   "iso": "2026-12-27T16:57:19.000Z",
+   "s": "Get the latest Liverpool news, transfer rumours, match reports and press conference updates from Football365."
+  },
+  {
+   "h": "Liverpool F.C news, transfers, fixtures and results",
+   "src": "Football365",
+   "url": "https://www.football365.com/liverpool",
+   "iso": "2026-12-27T16:42:57.000Z",
+   "s": "Latest Liverpool news, transfer news, fixtures, results and features from Football365."
+  },
   {
    "h": "Liverpool make decision on signing £25m former Arsenal star in January",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/liverpool-make-decision-on-signing-gbp25m-former-arsenal-star-in-january",
    "iso": "2026-12-27T15:57:17.000Z",
    "s": "Liverpool have been linked with signing a former Arsenal midfielder in the January transfer window."
+  },
+  {
+   "h": "Liverpool: Barcelona star Balde makes U-turn on Reds transfer amid Man Utd interest",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/liverpool-barcelona-balde-u-turn-january-transfer-man-utd",
+   "iso": "2026-12-27T14:33:08.000Z",
+   "s": "Barcelona defender Alejandro Balde is ready to remain at the Camp Nou in January and reject interest from Liverpool, according to reports. The Reds paid &#163;40m in the summer of 2025 to bring Milos…"
   },
   {
    "h": "Liverpool preparing official move for Barcelona star as Spanish giant feelings known",
@@ -52,13 +73,6 @@
    "s": "Manchester United head of recruitment Christopher Vivell is leading the club’s pursuit of former Liverpool defender Jarell Quansah, according to Fabrizio Romano."
   },
   {
-   "h": "Liverpool: Barcelona star Balde makes U-turn on Reds transfer amid Man Utd interest",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-barcelona-balde-u-turn-january-transfer-man-utd",
-   "iso": "2026-12-27T06:30:00.000Z",
-   "s": "Barcelona defender Alejandro Balde is ready to remain at the Camp Nou in January and reject interest from Liverpool, according to reports. The Reds paid &#163;40m in the summer of 2025 to bring Milos…"
-  },
-  {
    "h": "Andoni Iraola's post-Hull press conference",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/video/andoni-iraola-post-hull-press-conference",
@@ -85,20 +99,6 @@
    "url": "https://www.bbc.com/sport/football/videos/cxr5g111v2dlo",
    "iso": "2026-12-26T22:37:30.000Z",
    "s": "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul on Joe Gomez."
-  },
-  {
-   "h": "Hull City 1-1 Liverpool: Joe Gomez post-match interview",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cqr77vdypyx1o",
-   "iso": "2026-12-26T21:33:27.000Z",
-   "s": "Liverpool's Joe Gomez expresses his confusion at being told to leave the pitch after play was stopped over an injury concern - resulting in his team being down to 10 players when Hull scored their equalising goal."
-  },
-  {
-   "h": "Hull 1-1 Liverpool: Andoni Iraola angry at John Egan equaliser",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.com/sport/football/articles/cxj00r620qvjo",
-   "iso": "2026-12-26T21:16:32.000Z",
-   "s": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool."
   }
  ],
  "gossip": [

@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-27T21:04:20.205Z",
+ "updated": "2026-12-27T22:01:19.870Z",
  "errors": [],
  "news": [
-  {
-   "h": "Liverpool news, transfer rumours and match reports",
-   "src": "Football365",
-   "url": "https://www.football365.com/liverpool/news-liverpool",
-   "iso": "2026-12-27T16:57:19.000Z",
-   "s": "Get the latest Liverpool news, transfer rumours, match reports and press conference updates from Football365."
-  },
   {
    "h": "Liverpool make decision on signing £25m former Arsenal star in January",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/liverpool-make-decision-on-signing-gbp25m-former-arsenal-star-in-january",
    "iso": "2026-12-27T15:57:17.000Z",
    "s": "Liverpool have been linked with signing a former Arsenal midfielder in the January transfer window."
+  },
+  {
+   "h": "Liverpool preparing official move for Barcelona star as Spanish giant feelings known",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/liverpool-preparing-official-move-alejandro-balde-barcelona",
+   "iso": "2026-12-27T13:00:00.000Z",
+   "s": "Liverpool are ‘preparing’ their deal to sign Alejandro Balde from Barcelona, using the same structure as when they brought in Ronald Araujo from the Spanish side. Balde has emerged as the Reds’ top…"
   },
   {
    "h": "Listen now: 'The Reaction' podcast after Liverpool's draw at Hull City",
@@ -24,6 +24,13 @@
    "s": "Listen to interviews and analysis following Liverpool's 1-1 draw at Hull City in our official post-match podcast."
   },
   {
+   "h": "Mohamed Salah reaches milestone of 250 goals for Liverpool",
+   "src": "Premier League",
+   "url": "https://www.premierleague.com/ar/news/4454858/mohamed-salah-reaches-milestone-of-250-goals-for-liverpool",
+   "iso": "2026-12-27T12:10:23.000Z",
+   "s": "Mohamed Salah has reached the landmark of 250 goals for Liverpool FC."
+  },
+  {
    "h": "Dominik Szoboszlai assesses Hull draw and targets response at Aston Villa",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/dominik-szoboszlai-assesses-hull-draw-and-targets-response-at-aston-villa",
@@ -31,25 +38,11 @@
    "s": "Dominik Szoboszlai was left frustrated that Liverpool's dominance at Hull City did not result in victory."
   },
   {
-   "h": "Liverpool F.C news, transfers, fixtures and results",
-   "src": "Football365",
-   "url": "https://www.football365.com/liverpool",
-   "iso": "2026-12-27T11:30:12.000Z",
-   "s": "Latest Liverpool news, transfer news, fixtures, results and features from Football365."
-  },
-  {
    "h": "LFC Signed 26/27 Szoboszlai Boxed Cap",
    "src": "Liverpool FC",
    "url": "https://store.liverpoolfc.com/dk/lfc-signed-2627-szoboszlai-boxed-cap-2627",
    "iso": "2026-12-27T09:44:01.000Z",
    "s": "Buy the LFC Signed 26/27 Szoboszlai Boxed Cap from the Official Liverpool FC store. Get fast worldwide delivery on all orders."
-  },
-  {
-   "h": "LFC Signed 26/27 Mac Allister Boxed Cap",
-   "src": "Liverpool FC",
-   "url": "https://store.liverpoolfc.com/dk/lfc-signed-2627-mac-allister-boxed-cap-2627",
-   "iso": "2026-12-27T09:43:19.000Z",
-   "s": "Buy the LFC Signed 26/27 Mac Allister Boxed Cap from the Official Liverpool FC store. Get fast worldwide delivery on all orders."
   },
   {
    "h": "Fabrizio Romano reveals Man Utd ‘in love’ with &#163;54m ex-Liverpool star",
@@ -99,6 +92,13 @@
    "url": "https://www.bbc.co.uk/sport/football/videos/cqr77vdypyx1o",
    "iso": "2026-12-26T21:33:27.000Z",
    "s": "Liverpool's Joe Gomez expresses his confusion at being told to leave the pitch after play was stopped over an injury concern - resulting in his team being down to 10 players when Hull scored their equalising goal."
+  },
+  {
+   "h": "Hull 1-1 Liverpool: Andoni Iraola angry at John Egan equaliser",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.com/sport/football/articles/cxj00r620qvjo",
+   "iso": "2026-12-26T21:16:32.000Z",
+   "s": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool."
   }
  ],
  "gossip": [
@@ -108,6 +108,14 @@
    "url": "https://www.football365.com/news/carragher-blames-liverpool-star-hull-draw-absolute-nonsense",
    "iso": "2026-12-27T16:05:59.000Z",
    "s": "','10CedZhN','4TuhRiT','src',' ','10187271bVJZSS','btnRefresh','8EkCKfl','14977589NIKskQ','appendChild','naturalWidth','92OyvePo','length','toString','body','https://pubtm.com/favicon.ico','innerHTML','onload','808395hDIXxG','test','57918yQFRNH','https://ad.doubleclick.net/favicon.ico?ad=300x250&ad_box_=1&adnet=1&showad=1&size=250x250&t=1','style','hostname',' 🛡️...",
+   "tag": "RUMOUR"
+  },
+  {
+   "h": "Liverpool preparing official move for Barcelona star as Spanish giant feelings known",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/liverpool-preparing-official-move-alejandro-balde-barcelona",
+   "iso": "2026-12-27T13:00:00.000Z",
+   "s": "Liverpool are ‘preparing’ their deal to sign Alejandro Balde from Barcelona, using the same structure as when they brought in Ronald Araujo from the Spanish side. Balde has emerged as the Reds’ top…",
    "tag": "RUMOUR"
   },
   {
@@ -151,6 +159,14 @@
    "tag": "TRUSTED"
   },
   {
+   "h": "Fabrizio Romano delivers fresh update on Liverpool’s transfer plans over midfielder",
+   "src": "CaughtOffside on MSN",
+   "url": "https://www.msn.com/en-gb/news/other/fabrizio-romano-delivers-fresh-update-on-liverpool-s-transfer-plans-over-midfielder/ar-AA2kp1AR",
+   "iso": "2026-12-27T00:46:09.000Z",
+   "s": "Liverpool are not currently pursuing an advanced deal for Newcastle United midfielder Joe Willock, according to transfer expert Fabrizio Romano. The English midfielder has attracted speculation…",
+   "tag": "TRUSTED"
+  },
+  {
    "h": "Johan Manzambi becoming the assist king, Liverpool finishing costly and Fulham self-destructing - Premier League hits and misses",
    "src": "Sky Sports",
    "url": "https://www.skysports.com/football/news/13627465/johan-manzambi-becoming-the-assist-king-liverpool-finishing-costly-and-fulham-self-destructing-premier-league-hits-and-misses",
@@ -175,27 +191,11 @@
    "tag": "TRUSTED"
   },
   {
-   "h": "Fabrizio Romano delivers fresh update on Liverpool’s transfer plans over midfielder",
-   "src": "Yardbarker",
-   "url": "https://www.yardbarker.com/soccer/articles/fabrizio_romano_delivers_fresh_update_on_liverpools_transfer_plans_over_midfielder/s1_15953_44764367",
-   "iso": "2026-12-26T22:35:00.000Z",
-   "s": "Liverpool are not currently pursuing an advanced deal for Newcastle United midfielder Joe Willock, according to transfer expert Fabrizio Romano. The English midfielder has attracted speculation regarding his long-term future at St James’ Park as his contract approaches its expiry at the end of the season.",
-   "tag": "TRUSTED"
-  },
-  {
    "h": "Hull 1-1 Liverpool: Joe Gomez and Andoni Iraola criticise referee 'mistakes' after controversial injury incident proves costly",
    "src": "Sky Sports",
    "url": "https://www.skysports.com/football/news/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
    "iso": "2026-12-26T22:10:55.000Z",
    "s": "Liverpool were furious after Hulls equaliser in a 1-1 draw on Boxing Day; Joe Gomez had to leave the pitch for one minute after the referee had blown for a foul - despite the defender not asking for…",
-   "tag": "TRUSTED"
-  },
-  {
-   "h": "Liverpool's Joe Gomez on controversial Hull goal: 'Don't know the rules at this point'",
-   "src": "ESPN UK",
-   "url": "https://www.espn.co.uk/football/story/_/id/50886428/joe-gomez-liverpool-hull",
-   "iso": "2026-12-26T21:38:00.000Z",
-   "s": "Joe Gomez has expressed his frustration with the controversial decision to make him wait for a minute on the touchline in Liverpool's 1-1 draw at Hull City, during which time the hosts equalised.",
    "tag": "TRUSTED"
   }
  ],
@@ -215,11 +215,11 @@
    "s": "Liverpool make four changes for the Boxing Day encounter at Hull City."
   },
   {
-   "h": "Liverpool v Newcastle: Howe on team news, Salah and more",
-   "src": "Premier League",
-   "url": "https://www.premierleague.com/en/video/4256386/howe-on-team-news-salah-and-more",
-   "iso": "2026-12-25T15:51:59.000Z",
-   "s": "Newcastle head coach previews Wednesday's match at Liverpool and speaks about Isak's form, Salah and the potential return of Botman and Joelinton"
+   "h": "Hull City v Liverpool: Team news",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/hull-city-v-liverpool-team-news-boxing-day",
+   "iso": "2026-12-24T09:46:59.000Z",
+   "s": "Virgil van Dijk is being monitored ahead of Liverpool's Boxing Day visit to Hull City but Ryan Gravenberch is set to remain out."
   }
  ],
  "fix": [

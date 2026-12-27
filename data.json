@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T12:50:50.854Z",
+ "updated": "2026-12-27T13:42:29.110Z",
  "errors": [],
  "news": [
   {
@@ -15,6 +15,13 @@
    "url": "https://www.liverpoolfc.com/matches/mens-team/hull-city-v-liverpool-english-premier-league-20261226",
    "iso": "2026-12-27T11:32:18.000Z",
    "s": "Relive all the action from the Premier League match between Hull City and Liverpool that took place at MKM Stadium in Hull"
+  },
+  {
+   "h": "LFC Signed 26/27 Szoboszlai Boxed Cap",
+   "src": "Liverpool FC",
+   "url": "https://store.liverpoolfc.com/dk/lfc-signed-2627-szoboszlai-boxed-cap-2627",
+   "iso": "2026-12-27T09:44:01.000Z",
+   "s": "Buy the LFC Signed 26/27 Szoboszlai Boxed Cap from the Official Liverpool FC store. Get fast worldwide delivery on all orders."
   },
   {
    "h": "Listen now: 'The Reaction' podcast after Liverpool's draw at Hull City",
@@ -40,9 +47,9 @@
   {
    "h": "Hull 1-1 Liverpool: Joe Gomez and Andoni Iraola criticise referee 'mistakes' after controversial injury incident proves costly",
    "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/13627721/hull-1-1-liverpool-joe-gomez-and-iraola-frustrated-at-injury-incident-that-cost-reds-win",
+   "url": "https://www.skysports.com/football/news/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
    "iso": "2026-12-26T23:06:00.000Z",
-   "s": "Liverpool were furious after Hulls equaliser in a 1-1 draw on Boxing Day; Joe Gomez had to leave the pitch for one minute after the referee had blown for a foul - despite the defender not asking for or needing treatment; John Egan equalised with the Reds temporarily down to 10 players"
+   "s": "Liverpool were furious after Hulls equaliser in a 1-1 draw on Boxing Day; Joe Gomez had to leave the pitch for one minute after the referee had blown for a foul - despite the defender not asking for…"
   },
   {
    "h": "Hull City 1-1 Liverpool: Joe Gomez post-match interview",
@@ -57,13 +64,6 @@
    "url": "https://www.bbc.com/sport/football/articles/cxj00r620qvjo",
    "iso": "2026-12-26T21:16:32.000Z",
    "s": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool."
-  },
-  {
-   "h": "Liverpool boss Andoni Iraola blasts referee 'mistake' leading to Hull equaliser",
-   "src": "ESPN UK",
-   "url": "https://www.espn.co.uk/football/story/_/id/50886374/liverpool-andoni-iraola-hull-city",
-   "iso": "2026-12-26T21:11:00.000Z",
-   "s": "Liverpool manager Andoni Iraola felt the refereeing decision surrounding Joe Gomez that led to Hull's equaliser in a 1-1 Boxing Day draw was a \"mistake.\""
   },
   {
    "h": "Hull 1-1 Liverpool: Watch Andoni Iraola's post-match press conference",
@@ -120,7 +120,7 @@
   },
   {
    "h": "Fabrizio Romano delivers fresh update on Liverpool’s transfer plans over midfielder",
-   "src": "Yardbarker on MSN",
+   "src": "CaughtOffside on MSN",
    "url": "https://www.msn.com/en-gb/news/other/fabrizio-romano-delivers-fresh-update-on-liverpool-s-transfer-plans-over-midfielder/ar-AA2kp1AR",
    "iso": "2026-12-27T00:46:09.000Z",
    "s": "Liverpool are not currently pursuing an advanced deal for Newcastle United midfielder Joe Willock, according to transfer expert Fabrizio Romano. The English midfielder has attracted speculation…",
@@ -175,6 +175,14 @@
    "tag": "TRUSTED"
   },
   {
+   "h": "Andoni Iraola: Momentum changed after Hull's controversial equaliser",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/video/13627722/andoni-iraola-momentum-changed-after-hulls-controversial-equaliser",
+   "iso": "2026-12-26T20:23:52.000Z",
+   "s": "Andoni Iraola feels its difficult to accept after losing Joe Gomez off the pitch in the build up to Hull Citys equaliser against Liverpool.",
+   "tag": "TRUSTED"
+  },
+  {
    "h": "Hull City 1-1 Liverpool: Andoni Iraola post-match interview",
    "src": "BBC Sport",
    "url": "https://www.bbc.co.uk/sport/football/videos/c3ewwx9d49nlo",
@@ -189,14 +197,6 @@
    "iso": "2026-12-26T19:43:27.000Z",
    "s": "Highlights of the Premier League match between Hull and Liverpool.",
    "tag": "TRUSTED"
-  },
-  {
-   "h": "Liverpool: Fuming Carragher blames Reds star for Hull draw after 'absolute nonsense'",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/carragher-blames-liverpool-star-hull-draw-absolute-nonsense",
-   "iso": "2026-12-26T19:33:01.000Z",
-   "s": "','10CedZhN','4TuhRiT','src',' ','10187271bVJZSS','btnRefresh','8EkCKfl','14977589NIKskQ','appendChild','naturalWidth','92OyvePo','length','toString','body','https://pubtm.com/favicon.ico','innerHTML','onload','808395hDIXxG','test','57918yQFRNH','https://ad.doubleclick.net/favicon.ico?ad=300x250&ad_box_=1&adnet=1&showad=1&size=250x250&t=1','style','hostname',' 🛡️...",
-   "tag": "RUMOUR"
   }
  ],
  "inj": [

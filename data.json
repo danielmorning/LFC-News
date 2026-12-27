@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T02:43:36.354Z",
+ "updated": "2026-12-27T03:44:57.416Z",
  "errors": [],
  "news": [
   {
@@ -175,14 +175,6 @@
    "tag": "RUMOUR"
   },
   {
-   "h": "The Transfer DealSheet: Latest on January window plans for Man Utd, Arsenal, Liverpool, Real Madrid and more",
-   "src": "The Athletic",
-   "url": "https://www.nytimes.com/athletic/7875033/2026/12/26/transfer-latest-man-utd-premier-league-arsenal-liverpool-updates-january-window-2027/",
-   "iso": "2026-12-26T17:41:00.000Z",
-   "s": "The Athletic has live coverage of Newcastle vs. Manchester City from Saturday’s Premier League action.",
-   "tag": "TRUSTED"
-  },
-  {
    "h": "Hull City vs Liverpool. Premier League.",
    "src": "Sky Sports",
    "url": "https://www.skysports.com/football/hull-city-vs-liverpool/teams/8435814897537915232",
@@ -196,6 +188,14 @@
    "url": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo",
    "iso": "2026-12-26T13:16:00.000Z",
    "s": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool.",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "Transfer rumors, news: Liverpool, Man Utd, Bar&#231;a monitoring Arsenal's Ben White",
+   "src": "ESPN UK",
+   "url": "https://www.espn.co.uk/football/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde",
+   "iso": "2026-12-26T12:27:00.000Z",
+   "s": "Liverpool are looking to Barcelona again in an effort to boost their back line, with left back Alejandro Balde the next target. Transfer Talk has the latest.",
    "tag": "TRUSTED"
   }
  ],
@@ -227,13 +227,6 @@
    "url": "https://www.bbc.com/sport/football/articles/cqm22yl2gp78o",
    "iso": "2026-12-23T15:34:40.000Z",
    "s": "Andoni Iraola confirms Giovanni Leoni is set to return for Liverpool but both Conor Bradley and Hugo Ekitike have suffered minor setbacks."
-  },
-  {
-   "h": "LFC injury update: Van Dijk, Gravenberch, Leoni, Bradley and Ekitike",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/lfc-injury-update-van-dijk-gravenberch-leoni-bradley-and-ekitike",
-   "iso": "2026-12-23T14:44:32.000Z",
-   "s": "Andoni Iraola has offered a comprehensive update on the status of Liverpool's players currently sidelined with injury."
   }
  ],
  "fix": [

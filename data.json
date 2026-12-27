@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-27T20:28:27.745Z",
+ "updated": "2026-12-27T21:04:20.205Z",
  "errors": [],
  "news": [
+  {
+   "h": "Liverpool news, transfer rumours and match reports",
+   "src": "Football365",
+   "url": "https://www.football365.com/liverpool/news-liverpool",
+   "iso": "2026-12-27T16:57:19.000Z",
+   "s": "Get the latest Liverpool news, transfer rumours, match reports and press conference updates from Football365."
+  },
   {
    "h": "Liverpool make decision on signing £25m former Arsenal star in January",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/liverpool-make-decision-on-signing-gbp25m-former-arsenal-star-in-january",
    "iso": "2026-12-27T15:57:17.000Z",
    "s": "Liverpool have been linked with signing a former Arsenal midfielder in the January transfer window."
-  },
-  {
-   "h": "Liverpool: Barcelona star Balde makes U-turn on Reds transfer amid Man Utd interest",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-barcelona-balde-u-turn-january-transfer-man-utd",
-   "iso": "2026-12-27T14:33:08.000Z",
-   "s": "Barcelona defender Alejandro Balde is ready to remain at the Camp Nou in January and reject interest from Liverpool, according to reports. The Reds paid &#163;40m in the summer of 2025 to bring Milos…"
   },
   {
    "h": "Listen now: 'The Reaction' podcast after Liverpool's draw at Hull City",
@@ -38,11 +38,32 @@
    "s": "Latest Liverpool news, transfer news, fixtures, results and features from Football365."
   },
   {
+   "h": "LFC Signed 26/27 Szoboszlai Boxed Cap",
+   "src": "Liverpool FC",
+   "url": "https://store.liverpoolfc.com/dk/lfc-signed-2627-szoboszlai-boxed-cap-2627",
+   "iso": "2026-12-27T09:44:01.000Z",
+   "s": "Buy the LFC Signed 26/27 Szoboszlai Boxed Cap from the Official Liverpool FC store. Get fast worldwide delivery on all orders."
+  },
+  {
+   "h": "LFC Signed 26/27 Mac Allister Boxed Cap",
+   "src": "Liverpool FC",
+   "url": "https://store.liverpoolfc.com/dk/lfc-signed-2627-mac-allister-boxed-cap-2627",
+   "iso": "2026-12-27T09:43:19.000Z",
+   "s": "Buy the LFC Signed 26/27 Mac Allister Boxed Cap from the Official Liverpool FC store. Get fast worldwide delivery on all orders."
+  },
+  {
    "h": "Fabrizio Romano reveals Man Utd ‘in love’ with &#163;54m ex-Liverpool star",
    "src": "Football365",
    "url": "https://www.football365.com/news/man-utd-transfer-news-jarell-quansah-fabrizio-romano-ex-liverpool-star",
    "iso": "2026-12-27T08:00:00.000Z",
    "s": "Manchester United head of recruitment Christopher Vivell is leading the club’s pursuit of former Liverpool defender Jarell Quansah, according to Fabrizio Romano."
+  },
+  {
+   "h": "Liverpool: Barcelona star Balde makes U-turn on Reds transfer amid Man Utd interest",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/liverpool-barcelona-balde-u-turn-january-transfer-man-utd",
+   "iso": "2026-12-27T06:30:00.000Z",
+   "s": "Barcelona defender Alejandro Balde is ready to remain at the Camp Nou in January and reject interest from Liverpool, according to reports. The Reds paid &#163;40m in the summer of 2025 to bring Milos…"
   },
   {
    "h": "Andoni Iraola's post-Hull press conference",
@@ -78,27 +99,6 @@
    "url": "https://www.bbc.co.uk/sport/football/videos/cqr77vdypyx1o",
    "iso": "2026-12-26T21:33:27.000Z",
    "s": "Liverpool's Joe Gomez expresses his confusion at being told to leave the pitch after play was stopped over an injury concern - resulting in his team being down to 10 players when Hull scored their equalising goal."
-  },
-  {
-   "h": "Hull 1-1 Liverpool: Andoni Iraola angry at John Egan equaliser",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.com/sport/football/articles/cxj00r620qvjo",
-   "iso": "2026-12-26T21:16:32.000Z",
-   "s": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool."
-  },
-  {
-   "h": "Hull 1-1 Liverpool: Watch Andoni Iraola's post-match press conference",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/hull-liverpool-watch-andoni-iraola-post-match-press-conference",
-   "iso": "2026-12-26T21:07:10.000Z",
-   "s": "View Andoni Iraola’s press conference after Liverpool drew 1-1 against Hull City in the Premier League."
-  },
-  {
-   "h": "Premier League: Hull City 1-1 Liverpool - Dean Holden post-match interview",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/videos/c6lyygm9drw9o",
-   "iso": "2026-12-26T20:47:53.000Z",
-   "s": "Hull City's Assistant Head-Coach Dean Holden says he understand why Liverpool are unhappy with the referee's decision to force Joe Gomez off the pitch for a minute after being fouled, which led to Hull scoring their equaliser against ten men in the 1-1 draw at the MKM Stadium in the Premier League."
   }
  ],
  "gossip": [
@@ -108,14 +108,6 @@
    "url": "https://www.football365.com/news/carragher-blames-liverpool-star-hull-draw-absolute-nonsense",
    "iso": "2026-12-27T16:05:59.000Z",
    "s": "','10CedZhN','4TuhRiT','src',' ','10187271bVJZSS','btnRefresh','8EkCKfl','14977589NIKskQ','appendChild','naturalWidth','92OyvePo','length','toString','body','https://pubtm.com/favicon.ico','innerHTML','onload','808395hDIXxG','test','57918yQFRNH','https://ad.doubleclick.net/favicon.ico?ad=300x250&ad_box_=1&adnet=1&showad=1&size=250x250&t=1','style','hostname',' 🛡️...",
-   "tag": "RUMOUR"
-  },
-  {
-   "h": "Liverpool: Barcelona star Balde makes U-turn on Reds transfer amid Man Utd interest",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-barcelona-balde-u-turn-january-transfer-man-utd",
-   "iso": "2026-12-27T14:33:08.000Z",
-   "s": "Barcelona defender Alejandro Balde is ready to remain at the Camp Nou in January and reject interest from Liverpool, according to reports. The Reds paid &#163;40m in the summer of 2025 to bring Milos…",
    "tag": "RUMOUR"
   },
   {
@@ -141,6 +133,14 @@
    "iso": "2026-12-27T08:00:00.000Z",
    "s": "Manchester United head of recruitment Christopher Vivell is leading the club’s pursuit of former Liverpool defender Jarell Quansah, according to Fabrizio Romano.",
    "tag": "TRUSTED"
+  },
+  {
+   "h": "Liverpool: Barcelona star Balde makes U-turn on Reds transfer amid Man Utd interest",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/liverpool-barcelona-balde-u-turn-january-transfer-man-utd",
+   "iso": "2026-12-27T06:30:00.000Z",
+   "s": "Barcelona defender Alejandro Balde is ready to remain at the Camp Nou in January and reject interest from Liverpool, according to reports. The Reds paid &#163;40m in the summer of 2025 to bring Milos…",
+   "tag": "RUMOUR"
   },
   {
    "h": "Fabrizio Romano confirms Liverpool have held talks over signing Alejandro Balde",
@@ -203,9 +203,9 @@
   {
    "h": "Hull 1-1 Liverpool: Joe Gomez and Andoni Iraola criticise referee 'mistakes' after controversial injury incident proves costly",
    "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
+   "url": "https://www.skysports.com/football/news/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-criticise-referee-mistakes-after-controversial-injury-incident-proves-costly",
    "iso": "2026-12-26T23:06:00.000Z",
-   "s": "Liverpool were furious after Hulls equaliser in a 1-1 draw on Boxing Day; Joe Gomez had to leave the pitch for one minute after the referee had blown for a foul - despite the defender not asking for…"
+   "s": "Liverpool were furious after Hulls equaliser in a 1-1 draw on Boxing Day; Joe Gomez had to leave the pitch for one minute after the referee had blown for a foul - despite the defender not asking for or needing treatment; John Egan equalised with the Reds temporarily down to 10 players"
   },
   {
    "h": "Team news: Confirmed Liverpool line-up v Hull City",
@@ -213,6 +213,13 @@
    "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-hull-city",
    "iso": "2026-12-26T16:16:09.000Z",
    "s": "Liverpool make four changes for the Boxing Day encounter at Hull City."
+  },
+  {
+   "h": "Liverpool v Newcastle: Howe on team news, Salah and more",
+   "src": "Premier League",
+   "url": "https://www.premierleague.com/en/video/4256386/howe-on-team-news-salah-and-more",
+   "iso": "2026-12-25T15:51:59.000Z",
+   "s": "Newcastle head coach previews Wednesday's match at Liverpool and speaks about Isak's form, Salah and the potential return of Botman and Joelinton"
   }
  ],
  "fix": [
@@ -280,12 +287,12 @@
  "pl": [
   {
    "team": "Arsenal",
-   "p": 16,
+   "p": 17,
    "w": 11,
-   "d": 4,
+   "d": 5,
    "l": 1,
    "gd": 14,
-   "pts": 37
+   "pts": 38
   },
   {
    "team": "Man City",
@@ -441,6 +448,15 @@
    "pts": 13
   },
   {
+   "team": "C Palace",
+   "p": 17,
+   "w": 3,
+   "d": 4,
+   "l": 10,
+   "gd": -16,
+   "pts": 13
+  },
+  {
    "team": "Ipswich",
    "p": 17,
    "w": 3,
@@ -448,15 +464,6 @@
    "l": 10,
    "gd": -17,
    "pts": 13
-  },
-  {
-   "team": "C Palace",
-   "p": 16,
-   "w": 3,
-   "d": 3,
-   "l": 10,
-   "gd": -16,
-   "pts": 12
   }
  ],
  "cl": [

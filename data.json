@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-27T15:05:42.547Z",
+ "updated": "2026-12-27T16:00:57.797Z",
  "errors": [],
  "news": [
+  {
+   "h": "Liverpool make decision on signing £25m former Arsenal star in January",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/liverpool-make-decision-on-signing-gbp25m-former-arsenal-star-in-january",
+   "iso": "2026-12-27T15:57:17.000Z",
+   "s": "Liverpool have been linked with signing a former Arsenal midfielder in the January transfer window."
+  },
+  {
+   "h": "Liverpool: Barcelona star Balde makes U-turn on Reds transfer amid Man Utd interest",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/liverpool-barcelona-balde-u-turn-january-transfer-man-utd",
+   "iso": "2026-12-27T14:33:08.000Z",
+   "s": "Barcelona defender Alejandro Balde is ready to remain at the Camp Nou in January and reject interest from Liverpool, according to reports. The Reds paid &#163;40m in the summer of 2025 to bring Milos…"
+  },
   {
    "h": "Listen now: 'The Reaction' podcast after Liverpool's draw at Hull City",
    "src": "Liverpool FC",
@@ -22,27 +36,6 @@
    "url": "https://www.liverpoolfc.com/matches/mens-team/hull-city-v-liverpool-english-premier-league-20261226",
    "iso": "2026-12-27T11:32:18.000Z",
    "s": "Relive all the action from the Premier League match between Hull City and Liverpool that took place at MKM Stadium in Hull"
-  },
-  {
-   "h": "LFC Signed 26/27 Szoboszlai Boxed Cap",
-   "src": "Liverpool FC",
-   "url": "https://store.liverpoolfc.com/dk/lfc-signed-2627-szoboszlai-boxed-cap-2627",
-   "iso": "2026-12-27T09:44:01.000Z",
-   "s": "Buy the LFC Signed 26/27 Szoboszlai Boxed Cap from the Official Liverpool FC store. Get fast worldwide delivery on all orders."
-  },
-  {
-   "h": "LFC Signed 26/27 Mac Allister Boxed Cap",
-   "src": "Liverpool FC",
-   "url": "https://store.liverpoolfc.com/dk/lfc-signed-2627-mac-allister-boxed-cap-2627",
-   "iso": "2026-12-27T09:43:19.000Z",
-   "s": "Buy the LFC Signed 26/27 Mac Allister Boxed Cap from the Official Liverpool FC store. Get fast worldwide delivery on all orders."
-  },
-  {
-   "h": "Liverpool: Barcelona star Balde makes U-turn on Reds transfer amid Man Utd interest",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-barcelona-balde-u-turn-january-transfer-man-utd",
-   "iso": "2026-12-27T06:30:00.000Z",
-   "s": "Barcelona defender Alejandro Balde is ready to remain at the Camp Nou in January and reject interest from Liverpool, according to reports. The Reds paid &#163;40m in the summer of 2025 to bring Milos…"
   },
   {
    "h": "Andoni Iraola's post-Hull press conference",
@@ -68,9 +61,9 @@
   {
    "h": "Hull 1-1 Liverpool: Joe Gomez and Andoni Iraola criticise referee 'mistakes' after controversial injury incident proves costly",
    "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
+   "url": "https://www.skysports.com/football/news/13627721/hull-1-1-liverpool-joe-gomez-and-iraola-frustrated-at-injury-incident-that-cost-reds-win",
    "iso": "2026-12-26T23:06:00.000Z",
-   "s": "Liverpool were furious after Hulls equaliser in a 1-1 draw on Boxing Day; Joe Gomez had to leave the pitch for one minute after the referee had blown for a foul - despite the defender not asking for…"
+   "s": "Liverpool were furious after Hulls equaliser in a 1-1 draw on Boxing Day; Joe Gomez had to leave the pitch for one minute after the referee had blown for a foul - despite the defender not asking for or needing treatment; John Egan equalised with the Reds temporarily down to 10 players"
   },
   {
    "h": "Premier League highlights: Hull City 1-1 Liverpool",
@@ -99,9 +92,24 @@
    "url": "https://www.espn.co.uk/football/story/_/id/50886374/liverpool-andoni-iraola-hull-city",
    "iso": "2026-12-26T21:11:00.000Z",
    "s": "Liverpool manager Andoni Iraola felt the refereeing decision surrounding Joe Gomez that led to Hull's equaliser in a 1-1 Boxing Day draw was a \"mistake.\""
+  },
+  {
+   "h": "Hull 1-1 Liverpool: Watch Andoni Iraola's post-match press conference",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/hull-liverpool-watch-andoni-iraola-post-match-press-conference",
+   "iso": "2026-12-26T21:07:10.000Z",
+   "s": "View Andoni Iraola’s press conference after Liverpool drew 1-1 against Hull City in the Premier League."
   }
  ],
  "gossip": [
+  {
+   "h": "Liverpool: Barcelona star Balde makes U-turn on Reds transfer amid Man Utd interest",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/liverpool-barcelona-balde-u-turn-january-transfer-man-utd",
+   "iso": "2026-12-27T14:33:08.000Z",
+   "s": "Barcelona defender Alejandro Balde is ready to remain at the Camp Nou in January and reject interest from Liverpool, according to reports. The Reds paid &#163;40m in the summer of 2025 to bring Milos…",
+   "tag": "RUMOUR"
+  },
   {
    "h": "Premier League Boxing Day games: Hull vs Liverpool, Newcastle vs Man City, Man Utd vs Nottingham Forest and Crystal Palace vs Arsenal talking points",
    "src": "Sky Sports",
@@ -109,14 +117,6 @@
    "iso": "2026-12-27T11:07:16.000Z",
    "s": "Boxing Day football is here in the Premier League; Cody Gakpo has become key for Liverpool in attack, Elliot Anderson is back on familiar ground at Newcastle and form teams Aston Villa and Leeds meet; watch five Premier League games live on Sky Sports on December 26 and 27",
    "tag": "TRUSTED"
-  },
-  {
-   "h": "Liverpool: Barcelona star Balde makes U-turn on Reds transfer amid Man Utd interest",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-barcelona-balde-u-turn-january-transfer-man-utd",
-   "iso": "2026-12-27T06:30:00.000Z",
-   "s": "Barcelona defender Alejandro Balde is ready to remain at the Camp Nou in January and reject interest from Liverpool, according to reports. The Reds paid &#163;40m in the summer of 2025 to bring Milos…",
-   "tag": "RUMOUR"
   },
   {
    "h": "Fabrizio Romano confirms Liverpool have held talks over signing Alejandro Balde",
@@ -208,25 +208,10 @@
    "s": "Liverpool were furious after Hulls equaliser in a 1-1 draw on Boxing Day; Joe Gomez had to leave the pitch for one minute after the referee had blown for a foul - despite the defender not asking for…"
   },
   {
-   "h": "Team news: Confirmed Liverpool line-up v Hull City",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-hull-city",
-   "iso": "2026-12-26T16:16:09.000Z",
-   "s": "Liverpool make four changes for the Boxing Day encounter at Hull City."
-  },
-  {
-   "h": "Hull City v Liverpool: Team news",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/hull-city-v-liverpool-team-news-boxing-day",
-   "iso": "2026-12-24T09:46:59.000Z",
-   "s": "Virgil van Dijk is being monitored ahead of Liverpool's Boxing Day visit to Hull City but Ryan Gravenberch is set to remain out."
-  },
-  {
-   "h": "Liverpool's injury list, suspensions and availability",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/en-us/news/liverpools-injury-list-suspensions-and-availability",
-   "iso": "2026-12-23T19:49:27.000Z",
-   "s": "Read the latest information on injuries, suspensions and availability in the Liverpool men's squad. ​​​​​​Last updated on December 11."
+   "h": "Slot confirms Konate injury",
+   "src": "Premier League",
+   "url": "https://www.premierleague.com/ar/news/4434827/slot-confirms-konate-injury",
+   "iso": "2026-12-23T17:07:54.000Z"
   }
  ],
  "fix": [
@@ -356,6 +341,15 @@
    "pts": 26
   },
   {
+   "team": "Chelsea",
+   "p": 17,
+   "w": 8,
+   "d": 2,
+   "l": 7,
+   "gd": 3,
+   "pts": 26
+  },
+  {
    "team": "Hull",
    "p": 17,
    "w": 6,
@@ -372,15 +366,6 @@
    "l": 6,
    "gd": 3,
    "pts": 25
-  },
-  {
-   "team": "Chelsea",
-   "p": 16,
-   "w": 7,
-   "d": 2,
-   "l": 7,
-   "gd": 1,
-   "pts": 23
   },
   {
    "team": "Spurs",
@@ -429,11 +414,11 @@
   },
   {
    "team": "Coventry",
-   "p": 16,
+   "p": 17,
    "w": 5,
    "d": 1,
-   "l": 10,
-   "gd": -17,
+   "l": 11,
+   "gd": -19,
    "pts": 16
   },
   {

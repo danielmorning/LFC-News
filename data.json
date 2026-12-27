@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T10:30:11.020Z",
+ "updated": "2026-12-27T11:05:22.923Z",
  "errors": [],
  "news": [
   {
@@ -24,6 +24,13 @@
    "s": "Andoni Iraola's post-match press conference following a 1-1 draw with Hull. Alexis Mac Allister opened the scoring with a header in first-half stoppage time at MKM Stadium, but the hosts claimed a share of the spoils through John Egan’s equaliser on the hour. 🔴 Get closer to LFC with All Red Video! Spoiler-free full match replays on demand, exclusive interviews, live audio and much more available now with a 14..."
   },
   {
+   "h": "Johan Manzambi becoming the assist king, Liverpool finishing costly and Fulham self-destructing - Premier League hits and misses",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/news/13627465/johan-manzambi-becoming-the-assist-king-liverpool-finishing-costly-and-fulham-self-destructing-premier-league-hits-and-misses",
+   "iso": "2026-12-26T23:08:00.000Z",
+   "s": "Sky Sports football writers analyse all the Boxing Day action as Johan Manzambi steals the show yet again for Aston Villa; Liverpool are left to rue missed chances in Hull draw; Fulhams self-destruction drags them deeper into relegation fight"
+  },
+  {
    "h": "Hull 1-1 Liverpool: Joe Gomez and Andoni Iraola criticise referee 'mistakes' after controversial injury incident proves costly",
    "src": "Sky Sports",
    "url": "https://www.skysports.com/football/news/13627721/hull-1-1-liverpool-joe-gomez-and-iraola-frustrated-at-injury-incident-that-cost-reds-win",
@@ -31,11 +38,11 @@
    "s": "Liverpool were furious after Hulls equaliser in a 1-1 draw on Boxing Day; Joe Gomez had to leave the pitch for one minute after the referee had blown for a foul - despite the defender not asking for or needing treatment; John Egan equalised with the Reds temporarily down to 10 players"
   },
   {
-   "h": "Hull City 1-1 Liverpool: Joe Gomez post-match interview",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cqr77vdypyx1o",
-   "iso": "2026-12-26T21:33:27.000Z",
-   "s": "Liverpool's Joe Gomez expresses his confusion at being told to leave the pitch after play was stopped over an injury concern - resulting in his team being down to 10 players when Hull scored their equalising goal."
+   "h": "Liverpool boss Andoni Iraola blasts referee 'mistake' leading to Hull equaliser",
+   "src": "ESPN UK",
+   "url": "https://www.espn.co.uk/football/story/_/id/50886374/liverpool-andoni-iraola-hull-city",
+   "iso": "2026-12-26T21:11:00.000Z",
+   "s": "Liverpool manager Andoni Iraola felt the refereeing decision surrounding Joe Gomez that led to Hull's equaliser in a 1-1 Boxing Day draw was a \"mistake.\""
   },
   {
    "h": "Hull 1-1 Liverpool: Watch Andoni Iraola's post-match press conference",
@@ -57,13 +64,6 @@
    "url": "https://www.skysports.com/football/video/13627722/andoni-iraola-momentum-changed-after-hulls-controversial-equaliser",
    "iso": "2026-12-26T20:23:52.000Z",
    "s": "Andoni Iraola feels its difficult to accept after losing Joe Gomez off the pitch in the build up to Hull Citys equaliser against Liverpool."
-  },
-  {
-   "h": "Hull City 1-1 Liverpool: Andoni Iraola post-match interview",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/videos/c3ewwx9d49nlo",
-   "iso": "2026-12-26T20:22:07.000Z",
-   "s": "Andoni Iraola expresses his unhappiness with referee Darren England's decision to force Joe Gomez off the pitch after having to stop play when the Liverpool defender was fouled, which led to the visitors being down to ten men when Hull City scored their equaliser in the 1-1 draw at the MKM Stadium in the Premier League."
   },
   {
    "h": "'Frustrating' - Joe Gomez's verdict on Liverpool's draw at Hull City",
@@ -94,11 +94,11 @@
    "s": "Liverpool were held to a 1-1 draw by Hull City on Boxing Day."
   },
   {
-   "h": "Transfer rumors, news: Liverpool, Man Utd, Barça monitoring Arsenal's Ben White",
-   "src": "ESPN UK",
-   "url": "https://www.espn.co.uk/football/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde",
-   "iso": "2026-12-26T18:38:24.000Z",
-   "s": "Liverpool are looking to Barcelona again in an effort to boost their back line, with left back Alejandro Balde the next target. Transfer Talk has the latest."
+   "h": "Alexis Mac Allister scores Liverpool opener at Hull.",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/watch/video/sports/13627681/goal-a-mac-allister-hull-0-1-liverpool",
+   "iso": "2026-12-26T18:26:15.000Z",
+   "s": "Football F1 Cricket Rugby Union Rugby League Golf Boxing NFL Tennis NBA Racing Darts Netball MMA More Sports Scores Football F1 Cricket Rugby Union Rugby League Golf NFL Tennis Watch Sky Bet More Podcasts Upcoming on Sky Get Sky Sports Sky Sports App Sky Sports with no contract Kick It Out British South Asians in Football Watch Sky Sports Football"
   }
  ],
  "gossip": [
@@ -108,6 +108,14 @@
    "url": "https://www.skysports.com/football/news/13626705/premier-league-boxing-day-games-hull-vs-liverpool-newcastle-vs-man-city-man-utd-vs-nottingham-forest-and-crystal-palace-vs-arsenal-talking-points",
    "iso": "2026-12-27T07:44:47.000Z",
    "s": "Boxing Day football is here in the Premier League; Cody Gakpo has become key for Liverpool in attack, Elliot Anderson is back on familiar ground at Newcastle and form teams Aston Villa and Leeds meet; watch five Premier League games live on Sky Sports on December 26 and 27",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "Andoni Iraola: Momentum changed after Hull's controversial equaliser",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/video/13627722/andoni-iraola-momentum-changed-after-hulls-controversial-equaliser",
+   "iso": "2026-12-27T07:39:34.000Z",
+   "s": "Andoni Iraola feels its difficult to accept after losing Joe Gomez off the pitch in the build up to Hull Citys equaliser against Liverpool.",
    "tag": "TRUSTED"
   },
   {
@@ -151,6 +159,14 @@
    "tag": "TRUSTED"
   },
   {
+   "h": "Liverpool's Joe Gomez on controversial Hull goal: 'Don't know the rules at this point'",
+   "src": "ESPN UK",
+   "url": "https://www.espn.co.uk/football/story/_/id/50886428/joe-gomez-liverpool-hull",
+   "iso": "2026-12-26T21:38:00.000Z",
+   "s": "Joe Gomez has expressed his frustration with the controversial decision to make him wait for a minute on the touchline in Liverpool's 1-1 draw at Hull City, during which time the hosts equalised.",
+   "tag": "TRUSTED"
+  },
+  {
    "h": "Hull City 1-1 Liverpool: Joe Gomez post-match interview",
    "src": "BBC Sport",
    "url": "https://www.bbc.co.uk/sport/football/videos/cqr77vdypyx1o",
@@ -164,14 +180,6 @@
    "url": "https://www.bbc.co.uk/sport/football/videos/c6lyygm9drw9o",
    "iso": "2026-12-26T20:47:53.000Z",
    "s": "Hull City's Assistant Head-Coach Dean Holden says he understand why Liverpool are unhappy with the referee's decision to force Joe Gomez off the pitch for a minute after being fouled, which led to Hull scoring their equaliser against ten men in the 1-1 draw at the MKM Stadium in the Premier League.",
-   "tag": "TRUSTED"
-  },
-  {
-   "h": "Andoni Iraola: Momentum changed after Hull's controversial equaliser",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/video/13627722/andoni-iraola-momentum-changed-after-hulls-controversial-equaliser",
-   "iso": "2026-12-26T20:23:52.000Z",
-   "s": "Andoni Iraola feels its difficult to accept after losing Joe Gomez off the pitch in the build up to Hull Citys equaliser against Liverpool.",
    "tag": "TRUSTED"
   },
   {
@@ -189,23 +197,15 @@
    "iso": "2026-12-26T19:43:27.000Z",
    "s": "Highlights of the Premier League match between Hull and Liverpool.",
    "tag": "TRUSTED"
-  },
-  {
-   "h": "The Transfer DealSheet: Latest on January window plans for Man Utd, Arsenal, Liverpool, Real Madrid and more",
-   "src": "The Athletic",
-   "url": "https://www.nytimes.com/athletic/7875033/2026/12/26/transfer-latest-man-utd-premier-league-arsenal-liverpool-updates-january-window-2027/",
-   "iso": "2026-12-26T17:41:00.000Z",
-   "s": "The Athletic has live coverage of Newcastle vs. Manchester City from Saturday’s Premier League action.",
-   "tag": "TRUSTED"
   }
  ],
  "inj": [
   {
    "h": "Hull 1-1 Liverpool: Joe Gomez and Andoni Iraola criticise referee 'mistakes' after controversial injury incident proves costly",
    "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-criticise-referee-mistakes-after-controversial-injury-incident-proves-costly",
+   "url": "https://www.skysports.com/football/news/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
    "iso": "2026-12-26T23:06:00.000Z",
-   "s": "Liverpool were furious after Hulls equaliser in a 1-1 draw on Boxing Day; Joe Gomez had to leave the pitch for one minute after the referee had blown for a foul - despite the defender not asking for or needing treatment; John Egan equalised with the Reds temporarily down to 10 players"
+   "s": "Liverpool were furious after Hulls equaliser in a 1-1 draw on Boxing Day; Joe Gomez had to leave the pitch for one minute after the referee had blown for a foul - despite the defender not asking for…"
   },
   {
    "h": "Team news: Confirmed Liverpool line-up v Hull City",

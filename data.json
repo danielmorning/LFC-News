@@ -1,7 +1,14 @@
 {
- "updated": "2026-12-27T13:42:29.110Z",
+ "updated": "2026-12-27T14:28:34.633Z",
  "errors": [],
  "news": [
+  {
+   "h": "Listen now: 'The Reaction' podcast after Liverpool's draw at Hull City",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/listen-now-the-reaction-podcast-after-liverpool-draw-at-hull-city",
+   "iso": "2026-12-27T12:45:47.000Z",
+   "s": "Listen to interviews and analysis following Liverpool's 1-1 draw at Hull City in our official post-match podcast."
+  },
   {
    "h": "Dominik Szoboszlai assesses Hull draw and targets response at Aston Villa",
    "src": "Liverpool FC",
@@ -19,16 +26,9 @@
   {
    "h": "LFC Signed 26/27 Szoboszlai Boxed Cap",
    "src": "Liverpool FC",
-   "url": "https://store.liverpoolfc.com/dk/lfc-signed-2627-szoboszlai-boxed-cap-2627",
-   "iso": "2026-12-27T09:44:01.000Z",
+   "url": "https://store.liverpoolfc.com/fr/lfc-signed-2627-szoboszlai-boxed-cap-2627",
+   "iso": "2026-12-27T09:44:42.000Z",
    "s": "Buy the LFC Signed 26/27 Szoboszlai Boxed Cap from the Official Liverpool FC store. Get fast worldwide delivery on all orders."
-  },
-  {
-   "h": "Listen now: 'The Reaction' podcast after Liverpool's draw at Hull City",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/listen-now-the-reaction-podcast-after-liverpool-draw-at-hull-city",
-   "iso": "2026-12-27T08:57:39.000Z",
-   "s": "Listen to interviews and analysis following Liverpool's 1-1 draw at Hull City in our official post-match podcast."
   },
   {
    "h": "Andoni Iraola's post-Hull press conference",
@@ -52,6 +52,13 @@
    "s": "Liverpool were furious after Hulls equaliser in a 1-1 draw on Boxing Day; Joe Gomez had to leave the pitch for one minute after the referee had blown for a foul - despite the defender not asking for…"
   },
   {
+   "h": "Premier League highlights: Hull City 1-1 Liverpool",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.com/sport/football/videos/cxr5g111v2dlo",
+   "iso": "2026-12-26T22:37:30.000Z",
+   "s": "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul on Joe Gomez."
+  },
+  {
    "h": "Hull City 1-1 Liverpool: Joe Gomez post-match interview",
    "src": "BBC Sport",
    "url": "https://www.bbc.co.uk/sport/football/videos/cqr77vdypyx1o",
@@ -64,6 +71,13 @@
    "url": "https://www.bbc.com/sport/football/articles/cxj00r620qvjo",
    "iso": "2026-12-26T21:16:32.000Z",
    "s": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool."
+  },
+  {
+   "h": "Liverpool boss Andoni Iraola blasts referee 'mistake' leading to Hull equaliser",
+   "src": "ESPN UK",
+   "url": "https://www.espn.co.uk/football/story/_/id/50886374/liverpool-andoni-iraola-hull-city",
+   "iso": "2026-12-26T21:11:00.000Z",
+   "s": "Liverpool manager Andoni Iraola felt the refereeing decision surrounding Joe Gomez that led to Hull's equaliser in a 1-1 Boxing Day draw was a \"mistake.\""
   },
   {
    "h": "Hull 1-1 Liverpool: Watch Andoni Iraola's post-match press conference",
@@ -80,25 +94,11 @@
    "s": "Read every word from Andoni Iraola’s press conference after Liverpool’s 1-1 draw with Hull City on Boxing Day."
   },
   {
-   "h": "Andoni Iraola: Momentum changed after Hull's controversial equaliser",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/video/13627722/andoni-iraola-momentum-changed-after-hulls-controversial-equaliser",
-   "iso": "2026-12-26T20:23:52.000Z",
-   "s": "Andoni Iraola feels its difficult to accept after losing Joe Gomez off the pitch in the build up to Hull Citys equaliser against Liverpool."
-  },
-  {
    "h": "Hull City 1-1 Liverpool: Andoni Iraola post-match interview",
    "src": "BBC Sport",
    "url": "https://www.bbc.co.uk/sport/football/videos/c3ewwx9d49nlo",
    "iso": "2026-12-26T20:22:07.000Z",
    "s": "Andoni Iraola expresses his unhappiness with referee Darren England's decision to force Joe Gomez off the pitch after having to stop play when the Liverpool defender was fouled, which led to the visitors being down to ten men when Hull City scored their equaliser in the 1-1 draw at the MKM Stadium in the Premier League."
-  },
-  {
-   "h": "'Frustrating' - Joe Gomez's verdict on Liverpool's draw at Hull City",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/frustrating-joe-gomez-verdict-on-liverpool-draw-at-hull-city",
-   "iso": "2026-12-26T20:06:53.000Z",
-   "s": "Joe Gomez gave his view of a ‘frustrating’ outcome as Liverpool drew 1-1 at Hull City."
   }
  ],
  "gossip": [
@@ -108,6 +108,14 @@
    "url": "https://www.skysports.com/football/news/13626705/premier-league-boxing-day-games-hull-vs-liverpool-newcastle-vs-man-city-man-utd-vs-nottingham-forest-and-crystal-palace-vs-arsenal-talking-points",
    "iso": "2026-12-27T11:07:16.000Z",
    "s": "Boxing Day football is here in the Premier League; Cody Gakpo has become key for Liverpool in attack, Elliot Anderson is back on familiar ground at Newcastle and form teams Aston Villa and Leeds meet; watch five Premier League games live on Sky Sports on December 26 and 27",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "Andoni Iraola: Momentum changed after Hull's controversial equaliser",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/video/13627722/andoni-iraola-momentum-changed-after-hulls-controversial-equaliser",
+   "iso": "2026-12-27T10:24:19.000Z",
+   "s": "Andoni Iraola feels its difficult to accept after losing Joe Gomez off the pitch in the build up to Hull Citys equaliser against Liverpool.",
    "tag": "TRUSTED"
   },
   {
@@ -172,14 +180,6 @@
    "url": "https://www.bbc.co.uk/sport/football/videos/c6lyygm9drw9o",
    "iso": "2026-12-26T20:47:53.000Z",
    "s": "Hull City's Assistant Head-Coach Dean Holden says he understand why Liverpool are unhappy with the referee's decision to force Joe Gomez off the pitch for a minute after being fouled, which led to Hull scoring their equaliser against ten men in the 1-1 draw at the MKM Stadium in the Premier League.",
-   "tag": "TRUSTED"
-  },
-  {
-   "h": "Andoni Iraola: Momentum changed after Hull's controversial equaliser",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/video/13627722/andoni-iraola-momentum-changed-after-hulls-controversial-equaliser",
-   "iso": "2026-12-26T20:23:52.000Z",
-   "s": "Andoni Iraola feels its difficult to accept after losing Joe Gomez off the pitch in the build up to Hull Citys equaliser against Liverpool.",
    "tag": "TRUSTED"
   },
   {

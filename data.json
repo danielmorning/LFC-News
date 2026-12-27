@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-27T11:05:22.923Z",
+ "updated": "2026-12-27T12:00:50.831Z",
  "errors": [],
  "news": [
+  {
+   "h": "Hull City / Liverpool - Premier League - MKM Stadium, Hull",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/matches/mens-team/hull-city-v-liverpool-english-premier-league-20261226",
+   "iso": "2026-12-27T11:32:18.000Z",
+   "s": "Relive all the action from the Premier League match between Hull City and Liverpool that took place at MKM Stadium in Hull"
+  },
   {
    "h": "Listen now: 'The Reaction' podcast after Liverpool's draw at Hull City",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/listen-now-the-reaction-podcast-after-liverpool-draw-at-hull-city",
    "iso": "2026-12-27T08:57:09.000Z",
    "s": "Listen to interviews and analysis following Liverpool's 1-1 draw at Hull City in our official post-match podcast."
-  },
-  {
-   "h": "Hull City / Liverpool - Premier League - MKM Stadium, Hull",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/matches/mens-team/hull-city-v-liverpool-english-premier-league-20261226",
-   "iso": "2026-12-27T06:34:44.000Z",
-   "s": "Relive all the action from the Premier League match between Hull City and Liverpool that took place at MKM Stadium in Hull"
   },
   {
    "h": "Andoni Iraola's post-Hull press conference",
@@ -33,9 +33,9 @@
   {
    "h": "Hull 1-1 Liverpool: Joe Gomez and Andoni Iraola criticise referee 'mistakes' after controversial injury incident proves costly",
    "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/13627721/hull-1-1-liverpool-joe-gomez-and-iraola-frustrated-at-injury-incident-that-cost-reds-win",
+   "url": "https://www.skysports.com/football/news/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
    "iso": "2026-12-26T23:06:00.000Z",
-   "s": "Liverpool were furious after Hulls equaliser in a 1-1 draw on Boxing Day; Joe Gomez had to leave the pitch for one minute after the referee had blown for a foul - despite the defender not asking for or needing treatment; John Egan equalised with the Reds temporarily down to 10 players"
+   "s": "Liverpool were furious after Hulls equaliser in a 1-1 draw on Boxing Day; Joe Gomez had to leave the pitch for one minute after the referee had blown for a foul - despite the defender not asking for…"
   },
   {
    "h": "Liverpool boss Andoni Iraola blasts referee 'mistake' leading to Hull equaliser",
@@ -57,13 +57,6 @@
    "url": "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-every-word-hull-city-1-1-liverpool",
    "iso": "2026-12-26T20:41:54.000Z",
    "s": "Read every word from Andoni Iraola’s press conference after Liverpool’s 1-1 draw with Hull City on Boxing Day."
-  },
-  {
-   "h": "Andoni Iraola: Momentum changed after Hull's controversial equaliser",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/video/13627722/andoni-iraola-momentum-changed-after-hulls-controversial-equaliser",
-   "iso": "2026-12-26T20:23:52.000Z",
-   "s": "Andoni Iraola feels its difficult to accept after losing Joe Gomez off the pitch in the build up to Hull Citys equaliser against Liverpool."
   },
   {
    "h": "'Frustrating' - Joe Gomez's verdict on Liverpool's draw at Hull City",
@@ -99,6 +92,13 @@
    "url": "https://www.skysports.com/watch/video/sports/13627681/goal-a-mac-allister-hull-0-1-liverpool",
    "iso": "2026-12-26T18:26:15.000Z",
    "s": "Football F1 Cricket Rugby Union Rugby League Golf Boxing NFL Tennis NBA Racing Darts Netball MMA More Sports Scores Football F1 Cricket Rugby Union Rugby League Golf NFL Tennis Watch Sky Bet More Podcasts Upcoming on Sky Get Sky Sports Sky Sports App Sky Sports with no contract Kick It Out British South Asians in Football Watch Sky Sports Football"
+  },
+  {
+   "h": "Andoni Iraola explains Barcola, Gakpo and Van Dijk absences at Hull City",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/andoni-iraola-explains-barcola-gakpo-and-van-dijk-absences-at-hull-city",
+   "iso": "2026-12-26T16:59:24.000Z",
+   "s": "Andoni Iraola has provided details behind player absences and his team selection for Liverpool’s Premier League clash with Hull City."
   }
  ],
  "gossip": [
@@ -106,7 +106,7 @@
    "h": "Premier League Boxing Day games: Hull vs Liverpool, Newcastle vs Man City, Man Utd vs Nottingham Forest and Crystal Palace vs Arsenal talking points",
    "src": "Sky Sports",
    "url": "https://www.skysports.com/football/news/13626705/premier-league-boxing-day-games-hull-vs-liverpool-newcastle-vs-man-city-man-utd-vs-nottingham-forest-and-crystal-palace-vs-arsenal-talking-points",
-   "iso": "2026-12-27T07:44:47.000Z",
+   "iso": "2026-12-27T11:07:16.000Z",
    "s": "Boxing Day football is here in the Premier League; Cody Gakpo has become key for Liverpool in attack, Elliot Anderson is back on familiar ground at Newcastle and form teams Aston Villa and Leeds meet; watch five Premier League games live on Sky Sports on December 26 and 27",
    "tag": "TRUSTED"
   },
@@ -128,7 +128,7 @@
   },
   {
    "h": "Fabrizio Romano delivers fresh update on Liverpool’s transfer plans over midfielder",
-   "src": "Yardbarker on MSN",
+   "src": "CaughtOffside on MSN",
    "url": "https://www.msn.com/en-gb/news/other/fabrizio-romano-delivers-fresh-update-on-liverpool-s-transfer-plans-over-midfielder/ar-AA2kp1AR",
    "iso": "2026-12-27T00:46:09.000Z",
    "s": "Liverpool are not currently pursuing an advanced deal for Newcastle United midfielder Joe Willock, according to transfer expert Fabrizio Romano. The English midfielder has attracted speculation…",
@@ -227,13 +227,6 @@
    "url": "https://www.liverpoolfc.com/en-us/news/liverpools-injury-list-suspensions-and-availability",
    "iso": "2026-12-23T19:49:27.000Z",
    "s": "Read the latest information on injuries, suspensions and availability in the Liverpool men's squad. ​​​​​​Last updated on December 11."
-  },
-  {
-   "h": "Liverpool team news: Hugo Ekitike, Conor Bradley recovery 'slower than expected', says Andoni Iraola",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.com/sport/football/articles/cqm22yl2gp78o",
-   "iso": "2026-12-23T15:34:40.000Z",
-   "s": "Andoni Iraola confirms Giovanni Leoni is set to return for Liverpool but both Conor Bradley and Hugo Ekitike have suffered minor setbacks."
   }
  ],
  "fix": [

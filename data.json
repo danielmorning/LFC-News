@@ -1,26 +1,12 @@
 {
- "updated": "2026-12-28T04:35:57.573Z",
+ "updated": "2026-12-28T05:56:35.780Z",
  "errors": [],
  "news": [
-  {
-   "h": "Liverpool: Barcelona star Balde makes U-turn on Reds transfer amid Man Utd interest",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-barcelona-balde-u-turn-january-transfer-man-utd",
-   "iso": "2026-12-28T00:10:41.000Z",
-   "s": "Barcelona defender Alejandro Balde is ready to remain at the Camp Nou in January and reject interest from Liverpool, according to reports. The Reds paid &#163;40m in the summer of 2025 to bring Milos…"
-  },
-  {
-   "h": "Liverpool news, transfer rumours and match reports",
-   "src": "Football365",
-   "url": "https://www.football365.com/liverpool/news-liverpool",
-   "iso": "2026-12-27T16:57:19.000Z",
-   "s": "Get the latest Liverpool news, transfer rumours, match reports and press conference updates from Football365."
-  },
   {
    "h": "Liverpool F.C news, transfers, fixtures and results",
    "src": "Football365",
    "url": "https://www.football365.com/liverpool",
-   "iso": "2026-12-27T16:42:57.000Z",
+   "iso": "2026-12-27T20:36:21.000Z",
    "s": "Latest Liverpool news, transfer news, fixtures, results and features from Football365."
   },
   {
@@ -45,6 +31,13 @@
    "s": "Listen to interviews and analysis following Liverpool's 1-1 draw at Hull City in our official post-match podcast."
   },
   {
+   "h": "Mohamed Salah reaches milestone of 250 goals for Liverpool",
+   "src": "Premier League",
+   "url": "https://www.premierleague.com/ar/news/4454858/mohamed-salah-reaches-milestone-of-250-goals-for-liverpool",
+   "iso": "2026-12-27T12:10:23.000Z",
+   "s": "Mohamed Salah has reached the landmark of 250 goals for Liverpool FC."
+  },
+  {
    "h": "Dominik Szoboszlai assesses Hull draw and targets response at Aston Villa",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/dominik-szoboszlai-assesses-hull-draw-and-targets-response-at-aston-villa",
@@ -59,11 +52,11 @@
    "s": "Manchester United are reportedly turning to signing Jarell Quansah in January... 👀"
   },
   {
-   "h": "LFC Signed 26/27 Mac Allister Boxed Cap",
+   "h": "LFC Signed 26/27 Szoboszlai Boxed Cap",
    "src": "Liverpool FC",
-   "url": "https://store.liverpoolfc.com/dk/lfc-signed-2627-mac-allister-boxed-cap-2627",
-   "iso": "2026-12-27T09:43:19.000Z",
-   "s": "Buy the LFC Signed 26/27 Mac Allister Boxed Cap from the Official Liverpool FC store. Get fast worldwide delivery on all orders."
+   "url": "https://store.liverpoolfc.com/dk/lfc-signed-2627-szoboszlai-boxed-cap-2627",
+   "iso": "2026-12-27T09:44:01.000Z",
+   "s": "Buy the LFC Signed 26/27 Szoboszlai Boxed Cap from the Official Liverpool FC store. Get fast worldwide delivery on all orders."
   },
   {
    "h": "Fabrizio Romano reveals Man Utd ‘in love’ with &#163;54m ex-Liverpool star",
@@ -71,6 +64,13 @@
    "url": "https://www.football365.com/news/man-utd-transfer-news-jarell-quansah-fabrizio-romano-ex-liverpool-star",
    "iso": "2026-12-27T08:00:00.000Z",
    "s": "Manchester United head of recruitment Christopher Vivell is leading the club’s pursuit of former Liverpool defender Jarell Quansah, according to Fabrizio Romano."
+  },
+  {
+   "h": "Liverpool: Barcelona star Balde makes U-turn on Reds transfer amid Man Utd interest",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/liverpool-barcelona-balde-u-turn-january-transfer-man-utd",
+   "iso": "2026-12-27T06:30:00.000Z",
+   "s": "Barcelona defender Alejandro Balde is ready to remain at the Camp Nou in January and reject interest from Liverpool, according to reports. The Reds paid &#163;40m in the summer of 2025 to bring Milos…"
   },
   {
    "h": "Andoni Iraola's post-Hull press conference",
@@ -89,9 +89,9 @@
   {
    "h": "Hull 1-1 Liverpool: Joe Gomez and Andoni Iraola criticise referee 'mistakes' after controversial injury incident proves costly",
    "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/13627721/hull-1-1-liverpool-joe-gomez-and-iraola-frustrated-at-injury-incident-that-cost-reds-win",
+   "url": "https://www.skysports.com/football/news/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
    "iso": "2026-12-26T23:06:00.000Z",
-   "s": "Liverpool were furious after Hulls equaliser in a 1-1 draw on Boxing Day; Joe Gomez had to leave the pitch for one minute after the referee had blown for a foul - despite the defender not asking for or needing treatment; John Egan equalised with the Reds temporarily down to 10 players"
+   "s": "Liverpool were furious after Hulls equaliser in a 1-1 draw on Boxing Day; Joe Gomez had to leave the pitch for one minute after the referee had blown for a foul - despite the defender not asking for…"
   },
   {
    "h": "Premier League highlights: Hull City 1-1 Liverpool",
@@ -127,6 +127,14 @@
    "tag": "RUMOUR"
   },
   {
+   "h": "Fabrizio Romano confirms Liverpool have held talks over signing Alejandro Balde",
+   "src": "Rousing The Kop",
+   "url": "https://www.rousingthekop.com/2026/12/27/liverpool-have-held-talks-over-january-signing-of-alejandro-balde-from-barcelona/",
+   "iso": "2026-12-27T09:00:00.000Z",
+   "s": "Barcelona’s out-of-favour left-back Alejandro Balde could provide an obvious solution. The Spaniard is pushing to leave Barca after being reduced to a bit-part under Hansi Flick, and according to…",
+   "tag": "TRUSTED"
+  },
+  {
    "h": "Fabrizio Romano: Liverpool may face imminent January exit",
    "src": "Yahoo Sports",
    "url": "https://sports.yahoo.com/soccer/articles/fabrizio-romano-liverpool-may-face-165500566.html",
@@ -149,14 +157,6 @@
    "iso": "2026-12-27T06:30:00.000Z",
    "s": "Barcelona defender Alejandro Balde is ready to remain at the Camp Nou in January and reject interest from Liverpool, according to reports. The Reds paid &#163;40m in the summer of 2025 to bring Milos…",
    "tag": "RUMOUR"
-  },
-  {
-   "h": "Fabrizio Romano confirms Liverpool have held talks over signing Alejandro Balde",
-   "src": "Rousing The Kop",
-   "url": "https://www.rousingthekop.com/2026/12/27/liverpool-have-held-talks-over-january-signing-of-alejandro-balde-from-barcelona/",
-   "iso": "2026-12-27T01:01:00.000Z",
-   "s": "Barcelona’s out-of-favour left-back Alejandro Balde could provide an obvious solution. The Spaniard is pushing to leave Barca after being reduced to a bit-part under Hansi Flick, and according to…",
-   "tag": "TRUSTED"
   },
   {
    "h": "Fabrizio Romano delivers fresh update on Liverpool’s transfer plans over midfielder",
@@ -203,9 +203,9 @@
   {
    "h": "Hull 1-1 Liverpool: Joe Gomez and Andoni Iraola criticise referee 'mistakes' after controversial injury incident proves costly",
    "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-criticise-referee-mistakes-after-controversial-injury-incident-proves-costly",
+   "url": "https://www.skysports.com/football/news/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
    "iso": "2026-12-26T23:06:00.000Z",
-   "s": "Liverpool were furious after Hulls equaliser in a 1-1 draw on Boxing Day; Joe Gomez had to leave the pitch for one minute after the referee had blown for a foul - despite the defender not asking for or needing treatment; John Egan equalised with the Reds temporarily down to 10 players"
+   "s": "Liverpool were furious after Hulls equaliser in a 1-1 draw on Boxing Day; Joe Gomez had to leave the pitch for one minute after the referee had blown for a foul - despite the defender not asking for…"
   },
   {
    "h": "Team news: Confirmed Liverpool line-up v Hull City",

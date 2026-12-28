@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-28T14:52:47.802Z",
+ "updated": "2026-12-28T15:43:45.958Z",
  "errors": [],
  "news": [
   {
    "h": "Alisson Becker: Aston Villa away is tough - but we don't go to any place afraid to play",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/alisson-becker-aston-villa-liverpool-preview",
-   "iso": "2026-12-28T13:42:34.000Z",
+   "iso": "2026-12-28T15:08:03.000Z",
    "s": "Liverpool will head to in-form Aston Villa on Wednesday without fear or compromise on their fundamentals, according to Alisson Becker."
   },
   {
@@ -38,13 +38,6 @@
    "s": "Andy Madley has been appointed the referee of Liverpool's trip to Aston Villa in the Premier League."
   },
   {
-   "h": "Liverpool: Barcelona star Balde makes U-turn on Reds transfer amid Man Utd interest",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-barcelona-balde-u-turn-january-transfer-man-utd",
-   "iso": "2026-12-28T09:13:27.000Z",
-   "s": "Barcelona defender Alejandro Balde is ready to remain at the Camp Nou in January and reject interest from Liverpool, according to reports. The Reds paid &#163;40m in the summer of 2025 to bring Milos…"
-  },
-  {
    "h": "Liverpool preparing official move for Barcelona star as Spanish giant feelings known",
    "src": "Football365",
    "url": "https://www.football365.com/news/liverpool-preparing-official-move-alejandro-balde-barcelona",
@@ -52,25 +45,18 @@
    "s": "Liverpool are ‘preparing’ their deal to sign Alejandro Balde from Barcelona, using the same structure as when they brought in Ronald Araujo from the Spanish side. Balde has emerged as the Reds’ top…"
   },
   {
-   "h": "Tottenham transfer rumours: Cody Gakpo",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.com/sport/football/articles/cq36602npn39o",
-   "iso": "2026-12-28T08:14:07.000Z",
-   "s": "BBC Homepage Skip to content Accessibility Help Your account Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live More menu More menu Search BBC Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live Close menu BBC Sport Menu Home Football Cricket Formula 1 Rugby U Tennis Golf Cycling Athletics More A-Z Sports American Football Athletics Basketball..."
-  },
-  {
-   "h": "Liverpool transfer rumours: Gakpo, De Winter, Danns",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.com/sport/football/articles/cr9dd54dq077o?xtor",
-   "iso": "2026-12-28T08:12:55.000Z",
-   "s": "BBC Homepage Skip to content Accessibility Help Your account Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live More menu More menu Search BBC Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live Close menu BBC Sport Menu Home Football Cricket Formula 1 Rugby U Tennis Golf Cycling Athletics More A-Z Sports American Football Athletics Basketball..."
-  },
-  {
    "h": "Liverpool abandoned transfer model to use slow, unconfident Alexander Isak wrong",
    "src": "Football365",
    "url": "https://www.football365.com/news/liverpool-abandoned-transfer-model-slow-unconfident-isak-wrong",
    "iso": "2026-12-28T08:00:23.000Z",
    "s": "Alexander Isak looks a fraction of the player Liverpool waited patiently to buy from Newcastle, with a &#039;ripple effect&#039; harming his game."
+  },
+  {
+   "h": "Premier League talking points as Spurs face Brighton test, Man Utd chase back-to-back wins, Aston Villa and Liverpool prepare for shoot-out",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/news/13628032/premier-league-talking-points-as-spurs-face-brighton-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out",
+   "iso": "2026-12-28T07:30:00.000Z",
+   "s": "Every Premier League midweek game is live on Sky Sports this week; We look at the key storylines which could decide the final fixtures of 2026, with Hull City vs Leeds, Spurs vs Brighton and Everton vs Man City kicking off the action on Tuesday...."
   },
   {
    "h": "Tottenham to keep bidding and bidding for Liverpool star until deal finally agreed",
@@ -99,9 +85,31 @@
    "url": "https://www.espn.co.uk/football/story/_/id/50899447/liverpool-vs-aston-villa-team-news-injury-updates",
    "iso": "2026-12-28T03:49:00.000Z",
    "s": "Liverpool resume their Premier League campaign with a trip to Birmingham as they face Aston Villa at Villa Park on Wednesday. The match kicks off at 8:15 p.m. GMT. Following their 1-1 draw away to…"
+  },
+  {
+   "h": "Liverpool F.C news, transfers, fixtures and results",
+   "src": "Football365",
+   "url": "https://www.football365.com/liverpool",
+   "iso": "2026-12-28T00:24:44.000Z",
+   "s": "Latest Liverpool news, transfer news, fixtures, results and features from Football365."
+  },
+  {
+   "h": "Liverpool strike agreement for potential second January signing in huge blow for Man Utd",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/liverpool-strike-agreement-second-january-signing-huge-blow-man-utd",
+   "iso": "2026-12-28T00:15:00.000Z",
+   "s": "Liverpool are reportedly primed to beat Manchester United in the race to sign FC Barcelona star Alejandro Balde in January. The Reds are expected to be in the market for signings in January, with a…"
   }
  ],
  "gossip": [
+  {
+   "h": "Tottenham to keep bidding and bidding for Liverpool star until deal finally agreed",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/spurs-keep-bidding-liverpool-cody-gakpo-until-deal-finally-agreed",
+   "iso": "2026-12-28T14:28:10.000Z",
+   "s": "Tottenham will refuse to take no for an answer and intend to launch bid after bid after bid until Liverpool eventually agree to sell one of their higher profile players to Spurs, according to a report…",
+   "tag": "RUMOUR"
+  },
   {
    "h": "Fabrizio Romano confirms Liverpool star is set to leave",
    "src": "Anfield Index",
@@ -189,14 +197,6 @@
    "iso": "2026-12-27T08:00:00.000Z",
    "s": "Manchester United head of recruitment Christopher Vivell is leading the club’s pursuit of former Liverpool defender Jarell Quansah, according to Fabrizio Romano.",
    "tag": "TRUSTED"
-  },
-  {
-   "h": "Liverpool: Barcelona star Balde makes U-turn on Reds transfer amid Man Utd interest",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-barcelona-balde-u-turn-january-transfer-man-utd",
-   "iso": "2026-12-27T06:30:00.000Z",
-   "s": "Barcelona defender Alejandro Balde is ready to remain at the Camp Nou in January and reject interest from Liverpool, according to reports. The Reds paid &#163;40m in the summer of 2025 to bring Milos…",
-   "tag": "RUMOUR"
   }
  ],
  "inj": [
@@ -206,6 +206,13 @@
    "url": "https://www.skysports.com/football/video/13628051/ref-watch-were-liverpool-hard-done-by-over-joe-gomez-injury-at-hull",
    "iso": "2026-12-28T11:38:09.000Z",
    "s": "Ref Watch takes a closer look at the Premier League rule that says that an injured player must leave the pitch for one minute after having received treatment."
+  },
+  {
+   "h": "FPL team news: Liverpool worries can aid Arnautovic",
+   "src": "Premier League",
+   "url": "https://www.premierleague.com/es/news/800808",
+   "iso": "2026-12-28T03:36:05.000Z",
+   "s": "The Scout says the West Ham forward could profit from Liverpool's defensive worries"
   },
   {
    "h": "Hull 1-1 Liverpool: Joe Gomez and Andoni Iraola criticise referee 'mistakes' after controversial injury incident proves costly",

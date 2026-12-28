@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T08:43:12.369Z",
+ "updated": "2026-12-28T09:53:28.268Z",
  "errors": [],
  "news": [
   {
@@ -31,6 +31,13 @@
    "s": "Manchester United head of recruitment Christopher Vivell is leading the club’s pursuit of former Liverpool defender Jarell Quansah, according to Fabrizio Romano."
   },
   {
+   "h": "Liverpool: Barcelona star Balde makes U-turn on Reds transfer amid Man Utd interest",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/liverpool-barcelona-balde-u-turn-january-transfer-man-utd",
+   "iso": "2026-12-27T06:30:00.000Z",
+   "s": "Barcelona defender Alejandro Balde is ready to remain at the Camp Nou in January and reject interest from Liverpool, according to reports. The Reds paid &#163;40m in the summer of 2025 to bring Milos…"
+  },
+  {
    "h": "Johan Manzambi becoming the assist king, Liverpool finishing costly and Fulham self-destructing - Premier League hits and misses",
    "src": "Sky Sports",
    "url": "https://www.skysports.com/football/news/13627465/premier-league-hits-and-misses",
@@ -43,62 +50,6 @@
    "url": "https://www.skysports.com/football/news/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
    "iso": "2026-12-26T23:06:00.000Z",
    "s": "Liverpool were furious after Hulls equaliser in a 1-1 draw on Boxing Day; Joe Gomez had to leave the pitch for one minute after the referee had blown for a foul - despite the defender not asking for…"
-  },
-  {
-   "h": "Contentious Hull equaliser earns draw with Liverpool",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo",
-   "iso": "2026-12-26T14:37:00.000Z",
-   "s": "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul on Joe Gomez."
-  },
-  {
-   "h": "Liverpool's Joe Gomez on controversial Hull goal: 'Don't know the rules at this point'",
-   "src": "ESPN UK",
-   "url": "https://www.espn.co.uk/football/story/_/id/50886428/joe-gomez-liverpool-hull",
-   "iso": "2026-12-26T13:38:00.000Z",
-   "s": "Joe Gomez has expressed his frustration with the controversial decision to make him wait for a minute on the touchline in Liverpool's 1-1 draw at Hull City, during which time the hosts equalised."
-  },
-  {
-   "h": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo",
-   "iso": "2026-12-26T13:16:00.000Z",
-   "s": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool."
-  },
-  {
-   "h": "Transfer rumors, news: Liverpool, Man Utd, Bar&#231;a monitoring Arsenal's Ben White",
-   "src": "ESPN UK",
-   "url": "https://www.espn.co.uk/football/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde",
-   "iso": "2026-12-26T12:27:00.000Z",
-   "s": "Liverpool are looking to Barcelona again in an effort to boost their back line, with left back Alejandro Balde the next target. Transfer Talk has the latest."
-  },
-  {
-   "h": "The referee 'panicked' - Iraola critical over Hull equaliser",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/videos/c3ewwx9d49nlo",
-   "iso": "2026-12-26T12:23:00.000Z",
-   "s": "Andoni Iraola is unhappy with a decision to force Joe Gomez off the pitch after play was stopped when the Liverpool defender was fouled - with Hull then equalising as the visitors were down to 10 men."
-  },
-  {
-   "h": "Hull City 1-1 Liverpool: Tigers extend unbeaten home record with controversial draw - as it happened",
-   "src": "ESPN UK",
-   "url": "https://www.espn.co.uk/football/story/_/id/50884644/hull-liverpool-live-premier-league-updates",
-   "iso": "2026-12-26T12:02:00.000Z",
-   "s": "Andoni Iraola has opted for today to be the day that Florian Wirtz finally gets a rest, as he drops to the bench. Jeremie Frimpong is his replacement as the Liverpool lineup is shifted around from the…"
-  },
-  {
-   "h": "Hull City 1-1 Liverpool: Premier League – as it happened",
-   "src": "The Guardian",
-   "url": "https://www.theguardian.com/football/live/2026/dec/26/hull-city-v-liverpool-premier-league-live",
-   "iso": "2026-12-26T11:46:00.000Z",
-   "s": "This season’s surprise package are seeking another statement result with Andoni Iraola’s side in town. Join Rob Smyth…"
-  },
-  {
-   "h": "Premier League recap: Liverpool settle for draw at Hull; Spurs best Bournemouth",
-   "src": "ESPN UK",
-   "url": "https://www.espn.co.uk/football/story/_/id/50851055/premier-league-live-updates-spurs-liverpool-boxing-day",
-   "iso": "2026-12-26T11:23:00.000Z",
-   "s": "Aston Villa are taking on Leeds United in the day's early contest, before four matches kick off simultaneously and we'll turn our attention to AFC Bournemouth 's trip to Tottenham Hotspur. After that,…"
   }
  ],
  "gossip": [
@@ -111,7 +62,7 @@
    "tag": "RUMOUR"
   },
   {
-   "h": "Gossip: Gakpo targeted by Spurs again",
+   "h": "Liverpool transfer rumours: Gakpo, De Winter, Danns",
    "src": "BBC Sport",
    "url": "https://www.bbc.co.uk/sport/football/articles/cr9dd54dq077o",
    "iso": "2026-12-28T00:12:00.000Z",
@@ -173,30 +124,6 @@
    "iso": "2026-12-26T23:16:00.000Z",
    "s": "Liverpool do not plan to renew Wataru Endo&#039;s contract, with the midfielder expected to leave on a free transfer.",
    "tag": "TRUSTED"
-  },
-  {
-   "h": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo",
-   "iso": "2026-12-26T13:16:00.000Z",
-   "s": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool.",
-   "tag": "TRUSTED"
-  },
-  {
-   "h": "Transfer rumors, news: Liverpool, Man Utd, Bar&#231;a monitoring Arsenal's Ben White",
-   "src": "ESPN UK",
-   "url": "https://www.espn.co.uk/football/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde",
-   "iso": "2026-12-26T12:27:00.000Z",
-   "s": "Liverpool are looking to Barcelona again in an effort to boost their back line, with left back Alejandro Balde the next target. Transfer Talk has the latest.",
-   "tag": "TRUSTED"
-  },
-  {
-   "h": "ESPN ScoutCenter: Who could Liverpool sign to replace Mo Salah? Is Pulisic the answer?",
-   "src": "ESPN UK",
-   "url": "https://www.espn.co.uk/football/story/_/id/50856406/scoutcenter-liverpool-winger-transfer-options-mo-salah",
-   "iso": "2026-12-26T03:57:00.000Z",
-   "s": "Liverpool have a host of natural left wingers, but will the club ever replace Mohamed Salah on the right flank? We look at the data to find the right pick if they wanted to.",
-   "tag": "TRUSTED"
   }
  ],
  "inj": [
@@ -206,6 +133,18 @@
    "url": "https://www.skysports.com/football/news/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
    "iso": "2026-12-26T23:06:00.000Z",
    "s": "Liverpool were furious after Hulls equaliser in a 1-1 draw on Boxing Day; Joe Gomez had to leave the pitch for one minute after the referee had blown for a foul - despite the defender not asking for…"
+  },
+  {
+   "h": "Team news: Confirmed Liverpool line-up v Hull City",
+   "src": "Liverpool FC",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbmR5eDloOHFFN2tpdkEwdENJSUdGc2VQck9jTGJqZ2tRZ2ZyaWsza0hjemJOTjl3Q210X05ITGlqV0ZEVTZMdVJMbzMxazBhOFRfVkgtbWZQajV6by10c3BwOHBzTFNOWVhzVEFzVk1FS2EwS2VfRkJrSFM2RnRUSFBILU41aWRuN0E?oc=5",
+   "iso": "2026-12-26T16:16:09.000Z"
+  },
+  {
+   "h": "Liverpool v Newcastle: Howe on team news, Salah and more",
+   "src": "Premier League",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONnhFY1BNQmc5aEFuaTNfR1dlWHRoams2YlNvaWc4Rkx3MWl2dVlIZlNvTm9mZHRvM01vZFNnTnVKZU9BWllfMDJXZWJZNlA3ZC13ZmExN25aQ1BZUm9FRkdIRl9IUHdiWHJkcHpGN3IyZ2pITmVIVVJfTU9NOUkwUklfT2poQQ?oc=5",
+   "iso": "2026-12-25T15:51:59.000Z"
   }
  ],
  "fix": [

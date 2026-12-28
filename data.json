@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T18:42:27.872Z",
+ "updated": "2026-12-28T19:43:13.805Z",
  "errors": [],
  "news": [
   {
@@ -73,20 +73,6 @@
    "s": "Every Premier League midweek game is live on Sky Sports this week; We look at the key storylines which could decide the final fixtures of 2026, with Hull City vs Leeds, Spurs vs Brighton and Everton vs Man City kicking off the action on Tuesday...."
   },
   {
-   "h": "Tottenham transfer rumours: Cody Gakpo",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.com/sport/football/articles/cq36602npn39o",
-   "iso": "2026-12-28T08:14:07.000Z",
-   "s": "BBC Homepage Skip to content Accessibility Help Your account Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live More menu More menu Search BBC Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live Close menu BBC Sport Menu Home Football Cricket Formula 1 Rugby U Tennis Golf Cycling Athletics More A-Z Sports American Football Athletics Basketball..."
-  },
-  {
-   "h": "Liverpool transfer rumours: Gakpo, De Winter, Danns",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.com/sport/football/articles/cr9dd54dq077o?xtor",
-   "iso": "2026-12-28T08:12:55.000Z",
-   "s": "BBC Homepage Skip to content Accessibility Help Your account Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live More menu More menu Search BBC Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live Close menu BBC Sport Menu Home Football Cricket Formula 1 Rugby U Tennis Golf Cycling Athletics More A-Z Sports American Football Athletics Basketball..."
-  },
-  {
    "h": "Liverpool abandoned transfer model to use slow, unconfident Alexander Isak wrong",
    "src": "Football365",
    "url": "https://www.football365.com/news/liverpool-abandoned-transfer-model-slow-unconfident-isak-wrong",
@@ -99,6 +85,20 @@
    "url": "https://www.football365.com/news/spurs-keep-bidding-liverpool-cody-gakpo-until-deal-finally-agreed",
    "iso": "2026-12-28T06:23:00.000Z",
    "s": "Tottenham will refuse to take no for an answer and intend to launch bid after bid after bid until Liverpool eventually agree to sell one of their higher profile players to Spurs, according to a report…"
+  },
+  {
+   "h": "Liverpool told to cancel agreed Balde transfer and sign PL star as shock alternative for one reason",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/liverpool-told-cancel-agreed-balde-transfer-sign-pl-star-shock-alternative",
+   "iso": "2026-12-28T06:21:00.000Z",
+   "s": "Liverpool have been told to cancel a proposed move for Barcelona star Alejandro Balde to sign a Premier League alternative instead. A new left-back is expected to be among Liverpool’s transfer…"
+  },
+  {
+   "h": "Barcelona star wants to join Liverpool over Man Utd in January as Hansi Flick makes transfer decision",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/alejandro-balde-liverpool-over-man-utd-barcelona-decision-hansi-flick",
+   "iso": "2026-12-28T05:08:00.000Z",
+   "s": "Alejandro Balde is prepared to snub Manchester United in order to join Liverpool in January, but Barcelona are fighting to keep the left-back, despite his limited minutes this season. The 23-year-old…"
   }
  ],
  "gossip": [
@@ -119,6 +119,14 @@
    "tag": "TRUSTED"
   },
   {
+   "h": "Tottenham to keep bidding and bidding for Liverpool star until deal finally agreed",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/spurs-keep-bidding-liverpool-cody-gakpo-until-deal-finally-agreed",
+   "iso": "2026-12-28T14:28:10.000Z",
+   "s": "Tottenham will refuse to take no for an answer and intend to launch bid after bid after bid until Liverpool eventually agree to sell one of their higher profile players to Spurs, according to a report…",
+   "tag": "RUMOUR"
+  },
+  {
    "h": "The Transfer DealSheet: Latest on January window plans for Man Utd, Arsenal, Liverpool, Real Madrid and more",
    "src": "The Athletic",
    "url": "https://www.nytimes.com/athletic/7875033/2026/12/26/transfer-latest-man-utd-premier-league-arsenal-liverpool-updates-january-window-2027/",
@@ -127,11 +135,27 @@
    "tag": "TRUSTED"
   },
   {
+   "h": "Fabrizio Romano confirms Liverpool star is set to leave",
+   "src": "Anfield Index",
+   "url": "https://anfieldindex.com/104672/fabrizio-romano-confirms-liverpool-star-is-set-to-leave.html",
+   "iso": "2026-12-28T12:53:34.000Z",
+   "s": "Fabrizio Romano confirms Liverpool star is set to leave written on December 28, 2026 by Jackson Lee. This article is about Featured Article, Liverpool FC News, Liverpool FC Transfers.",
+   "tag": "TRUSTED"
+  },
+  {
    "h": "Ref Watch: Were Liverpool hard done by over Joe Gomez injury at Hull?",
    "src": "Sky Sports",
    "url": "https://www.skysports.com/football/video/13628051/ref-watch-were-liverpool-hard-done-by-over-joe-gomez-injury-at-hull",
    "iso": "2026-12-28T11:38:09.000Z",
    "s": "Ref Watch takes a closer look at the Premier League rule that says that an injured player must leave the pitch for one minute after having received treatment.",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "Fabrizio Romano: Liverpool may face imminent January exit",
+   "src": "Yardbarker on MSN",
+   "url": "https://www.msn.com/en-gb/sport/football/fabrizio-romano-liverpool-may-face-imminent-january-exit/ar-AA2kucai",
+   "iso": "2026-12-28T11:13:15.000Z",
+   "s": "Liverpool are prepared to let Wataru Endo’s contract run down this summer. The Japanese international will leave at the end of his current deal unless the Reds receive a proposal in January, Fabrizio…",
    "tag": "TRUSTED"
   },
   {
@@ -159,14 +183,6 @@
    "tag": "RUMOUR"
   },
   {
-   "h": "Fabrizio Romano confirms Liverpool star is set to leave",
-   "src": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/soccer/articles/fabrizio-romano-confirms-liverpool-star-125000809.html",
-   "iso": "2026-12-28T04:50:00.000Z",
-   "s": "Liverpool Set for Wataru Endo Exit as Andoni Iraola Shapes Midfield PlansLiverpool are making the sort of decision every serious club has to make during a rebuild. Sentiment is fine, professionalism m...",
-   "tag": "TRUSTED"
-  },
-  {
    "h": "Liverpool strike agreement for potential second January signing in huge blow for Man Utd",
    "src": "Football365",
    "url": "https://www.football365.com/news/liverpool-strike-agreement-second-january-signing-huge-blow-man-utd",
@@ -181,22 +197,6 @@
    "iso": "2026-12-28T00:12:00.000Z",
    "s": "BBC Homepage Skip to content Accessibility Help Your account Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds More menu More menu Search BBC Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds Close menu BBC Sport Menu Home Football Cricket Formula 1 Rugby U Tennis Golf Cycling Athletics More A-Z Sports American Football Athletics Basketball Boxing...",
    "tag": "TRUSTED"
-  },
-  {
-   "h": "Liverpool abandoned transfer model to use slow, unconfident Alexander Isak wrong",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-abandoned-transfer-model-slow-unconfident-isak-wrong",
-   "iso": "2026-12-27T23:58:00.000Z",
-   "s": "Alexander Isak looks a fraction of the player Liverpool waited patiently to buy from Newcastle, with a &#039;ripple effect&#039; harming his game.",
-   "tag": "RUMOUR"
-  },
-  {
-   "h": "Fabrizio Romano delivers fresh update on Liverpool’s transfer plans over midfielder",
-   "src": "CaughtOffside on MSN",
-   "url": "https://www.msn.com/en-gb/news/other/fabrizio-romano-delivers-fresh-update-on-liverpool-s-transfer-plans-over-midfielder/ar-AA2kp1AR",
-   "iso": "2026-12-27T14:38:00.000Z",
-   "s": "Liverpool are not currently pursuing an advanced deal for Newcastle United midfielder Joe Willock, according to transfer expert Fabrizio Romano. The English midfielder has attracted speculation…",
-   "tag": "TRUSTED"
   }
  ],
  "inj": [
@@ -206,6 +206,13 @@
    "url": "https://www.skysports.com/football/video/13628051/ref-watch-were-liverpool-hard-done-by-over-joe-gomez-injury-at-hull",
    "iso": "2026-12-28T11:38:09.000Z",
    "s": "Ref Watch takes a closer look at the Premier League rule that says that an injured player must leave the pitch for one minute after having received treatment."
+  },
+  {
+   "h": "FPL team news: Liverpool worries can aid Arnautovic",
+   "src": "Premier League",
+   "url": "https://www.premierleague.com/es/news/800808",
+   "iso": "2026-12-28T03:36:05.000Z",
+   "s": "The Scout says the West Ham forward could profit from Liverpool's defensive worries"
   },
   {
    "h": "Hull 1-1 Liverpool: Joe Gomez and Andoni Iraola criticise referee 'mistakes' after controversial injury incident proves costly",
@@ -220,13 +227,6 @@
    "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-hull-city",
    "iso": "2026-12-26T16:16:09.000Z",
    "s": "Liverpool make four changes for the Boxing Day encounter at Hull City."
-  },
-  {
-   "h": "Liverpool v Newcastle: Howe on team news, Salah and more",
-   "src": "Premier League",
-   "url": "https://www.premierleague.com/en/video/4256386/howe-on-team-news-salah-and-more",
-   "iso": "2026-12-25T15:51:59.000Z",
-   "s": "Newcastle head coach previews Wednesday's match at Liverpool and speaks about Isak's form, Salah and the potential return of Botman and Joelinton"
   }
  ],
  "fix": [

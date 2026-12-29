@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:38:32.223Z",
+ "updated": "2026-12-29T21:35:33.615Z",
  "errors": [],
  "news": [
   {
@@ -52,6 +52,13 @@
    "s": "Liverpool can welcome Ronald Araujo back to the fold at Aston Villa on Wednesday night but will definitely be without Milos Kerkez."
   },
   {
+   "h": "Liverpool turn to Real Madrid star to solve left-back issue after Alejandro Balde blow",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/liverpool-real-madrid-carreras-solve-issue-balde-blow-barcelona",
+   "iso": "2026-12-29T13:43:21.000Z",
+   "s": "Liverpool have reportedly turned to Real Madrid defender Alvaro Carreras after Barcelona confirmed Alejandro Balde will stay at the Camp Nou. The Reds are looking to provide Milos Kerkez with some…"
+  },
+  {
    "h": "Watch Andoni Iraola's pre-Aston Villa press conference",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/watch-andoni-iraola-pre-aston-villa-press-conference",
@@ -64,13 +71,6 @@
    "url": "https://www.bbc.co.uk/sport/football/articles/cqm2230m6d7eo",
    "iso": "2026-12-29T13:30:56.000Z",
    "s": "BBC Homepage Skip to content Accessibility Help Your account Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds More menu More menu Search BBC Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds Close menu BBC Sport Menu Home Football Cricket Formula 1 Rugby U Tennis Golf Cycling Athletics More A-Z Sports American Football Athletics Basketball Boxing..."
-  },
-  {
-   "h": "Liverpool turn to Real Madrid star to solve left-back issue after Alejandro Balde blow",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-real-madrid-carreras-solve-issue-balde-blow-barcelona",
-   "iso": "2026-12-29T13:05:48.000Z",
-   "s": "Liverpool have reportedly turned to Real Madrid defender Alvaro Carreras after Barcelona confirmed Alejandro Balde will stay at the Camp Nou. The Reds are looking to provide Milos Kerkez with some…"
   },
   {
    "h": "Premier League predictions & Jones Knows' best bets: Manchester United vs Sunderland, Aston Villa vs Liverpool and more!",
@@ -103,6 +103,14 @@
  ],
  "gossip": [
   {
+   "h": "Football gossip: Fofana, Amad, Fernandez, Donnarumma, Gakpo, Quansah",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo",
+   "iso": "2026-12-29T19:21:32.000Z",
+   "s": "Chelsea are open to selling Wesley Fofana, Manchester United's Amad Diallo is in demand, and Everton lead the race to sign Espanyol striker Roberto Fernandez.",
+   "tag": "TRUSTED"
+  },
+  {
    "h": "Premier League news: Pochettino ‘trying to avoid’ the table, Iraola wants better finishing",
    "src": "The Guardian",
    "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
@@ -130,7 +138,7 @@
    "h": "Arbeloa needs Arsenal miracle to avoid sack before Villa try to leapfrog Liverpool",
    "src": "Football365",
    "url": "https://www.football365.com/news/premier-league-preview-villa-liverpool-rashford-everton-arbeloa-league",
-   "iso": "2026-12-29T10:06:54.000Z",
+   "iso": "2026-12-29T08:45:04.000Z",
    "s": "Alvaro Arbeloa is even more desperate than Everton, while Villa are on fire as they welcome Liverpool, and all eyes are on Marcus Rashford.",
    "tag": "RUMOUR"
   },
@@ -189,14 +197,6 @@
    "iso": "2026-12-28T18:55:00.000Z",
    "s": "Man United and Liverpool linked midfielder Angelo Stiller has changed his agents ahead of the January transfer window.",
    "tag": "TRUSTED"
-  },
-  {
-   "h": "Fabrizio Romano confirms massive Liverpool transfer blow in January",
-   "src": "Read Liverpool",
-   "url": "https://readliverpoolfc.com/transfers/fabrizio-romano-confirms-massive-liverpool-transfer-blow-in-january/",
-   "iso": "2026-12-28T18:00:17.000Z",
-   "s": "Fabrizio Romano has confirmed that Barcelona will not sell Liverpool target Alejandro Balde during the January transfer window.",
-   "tag": "TRUSTED"
   }
  ],
  "inj": [
@@ -218,7 +218,7 @@
    "h": "Ref Watch: Were Liverpool hard done by over Joe Gomez injury at Hull?",
    "src": "Sky Sports",
    "url": "https://www.skysports.com/football/video/13628051/ref-watch-were-liverpool-hard-done-by-over-joe-gomez-injury-at-hull",
-   "iso": "2026-12-28T11:38:09.000Z",
+   "iso": "2026-12-28T11:38:19.000Z",
    "s": "Ref Watch takes a closer look at the Premier League rule that says that an injured player must leave the pitch for one minute after having received treatment."
   },
   {
@@ -316,6 +316,15 @@
    "pts": 38
   },
   {
+   "team": "Brighton",
+   "p": 18,
+   "w": 10,
+   "d": 4,
+   "l": 4,
+   "gd": 25,
+   "pts": 34
+  },
+  {
    "team": "Man City",
    "p": 17,
    "w": 10,
@@ -325,13 +334,13 @@
    "pts": 34
   },
   {
-   "team": "Brighton",
-   "p": 17,
-   "w": 10,
-   "d": 3,
+   "team": "Leeds",
+   "p": 18,
+   "w": 8,
+   "d": 6,
    "l": 4,
-   "gd": 25,
-   "pts": 33
+   "gd": 13,
+   "pts": 30
   },
   {
    "team": "Liverpool",
@@ -352,15 +361,6 @@
    "pts": 28
   },
   {
-   "team": "Leeds",
-   "p": 17,
-   "w": 7,
-   "d": 6,
-   "l": 4,
-   "gd": 8,
-   "pts": 27
-  },
-  {
    "team": "Brentford",
    "p": 17,
    "w": 6,
@@ -379,15 +379,6 @@
    "pts": 26
   },
   {
-   "team": "Hull",
-   "p": 17,
-   "w": 6,
-   "d": 7,
-   "l": 4,
-   "gd": 6,
-   "pts": 25
-  },
-  {
    "team": "Newcastle",
    "p": 17,
    "w": 7,
@@ -397,13 +388,22 @@
    "pts": 25
   },
   {
-   "team": "Spurs",
-   "p": 17,
+   "team": "Hull",
+   "p": 18,
    "w": 6,
-   "d": 5,
+   "d": 7,
+   "l": 5,
+   "gd": 1,
+   "pts": 25
+  },
+  {
+   "team": "Spurs",
+   "p": 18,
+   "w": 6,
+   "d": 6,
    "l": 6,
    "gd": 1,
-   "pts": 23
+   "pts": 24
   },
   {
    "team": "Bournemouth",

@@ -1,7 +1,14 @@
 {
- "updated": "2026-12-29T14:43:53.395Z",
+ "updated": "2026-12-29T15:43:11.794Z",
  "errors": [],
  "news": [
+  {
+   "h": "Andoni Iraola press conference: Fitness update and requirements at Aston Villa",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-fitness-update-and-requirements-at-aston-villa",
+   "iso": "2026-12-29T14:29:25.000Z",
+   "s": "Andoni Iraola gave a fitness update and discussed Liverpool converting chances, during a press conference ahead of the trip to Aston Villa."
+  },
   {
    "h": "PSG ramp up talks with record-breaking star amid Liverpool, Arsenal and Chelsea interest",
    "src": "Liverpool FC",
@@ -22,13 +29,6 @@
    "url": "https://www.liverpoolfc.com/news/watch-andoni-iraola-pre-aston-villa-press-conference",
    "iso": "2026-12-29T13:38:13.000Z",
    "s": "Watch Andoni Iraola's press conference ahead of Liverpool's visit to Aston Villa in the Premier League."
-  },
-  {
-   "h": "Andoni Iraola press conference: Fitness update and requirements at Aston Villa",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-fitness-update-and-requirements-at-aston-villa",
-   "iso": "2026-12-29T13:38:04.000Z",
-   "s": "Andoni Iraola gave a fitness update and discussed Liverpool converting chances, during a press conference ahead of the trip to Aston Villa."
   },
   {
    "h": "Andoni Iraola press conference: Aston Villa vs Liverpool",
@@ -59,11 +59,11 @@
    "s": "Alexander Isak’s sights are set on improvement that can ensure 2027 is an ‘exciting’ year for Liverpool."
   },
   {
-   "h": "Referee and match officials for Aston Villa v Liverpool",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/referee-and-match-officials-for-aston-villa-v-liverpool",
-   "iso": "2026-12-29T09:14:55.000Z",
-   "s": "Andy Madley has been appointed the referee of Liverpool's trip to Aston Villa in the Premier League."
+   "h": "Arbeloa needs Arsenal miracle to avoid sack before Villa try to leapfrog Liverpool",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/premier-league-preview-villa-liverpool-rashford-everton-arbeloa-league",
+   "iso": "2026-12-29T10:06:10.000Z",
+   "s": "Alvaro Arbeloa is even more desperate than Everton, while Villa are on fire as they welcome Liverpool, and all eyes are on Marcus Rashford."
   },
   {
    "h": "Confirmed: Liverpool's kit for Premier League clash at Aston Villa",
@@ -71,20 +71,6 @@
    "url": "https://www.liverpoolfc.com/news/confirmed-liverpool-kit-for-premier-league-clash-at-aston-villa",
    "iso": "2026-12-29T09:08:41.000Z",
    "s": "Liverpool will again wear their white away kit for Wednesday’s Premier League clash with Aston Villa."
-  },
-  {
-   "h": "Liverpool v Galatasaray: Champions League team news",
-   "src": "Premier League",
-   "url": "https://www.premierleague.com/ar/news/4616964/liverpool-v-galatasaray-champions-league-team-news",
-   "iso": "2026-12-29T08:57:05.000Z",
-   "s": "Read pre-match team news for both Liverpool and Galatasaray ahead of Wednesday night's Champions League last-16 second leg at Anfield."
-  },
-  {
-   "h": "Arbeloa needs Arsenal miracle to avoid sack before Villa try to leapfrog Liverpool",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/premier-league-preview-villa-liverpool-rashford-everton-arbeloa-league",
-   "iso": "2026-12-29T08:45:04.000Z",
-   "s": "Alvaro Arbeloa is even more desperate than Everton, while Villa are on fire as they welcome Liverpool, and all eyes are on Marcus Rashford."
   },
   {
    "h": "Liverpool turn to Real Madrid star to solve left-back issue after Alejandro Balde blow",
@@ -99,6 +85,20 @@
    "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
    "iso": "2026-12-29T06:00:00.000Z",
    "s": "Manchester United’s manager says there are ‘a lot of things to improve’, and his Liverpool counterpart is planning finishing lessons…"
+  },
+  {
+   "h": "Liverpool transfer in tatters as agent rules out January move after Romano update",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/liverpool-transfer-balde-agent-mendes-rules-out-romano",
+   "iso": "2026-12-29T04:24:00.000Z",
+   "s": "','10CedZhN','4TuhRiT','src',' ','10187271bVJZSS','btnRefresh','8EkCKfl','14977589NIKskQ','appendChild','naturalWidth','92OyvePo','length','toString','body','https://pubtm.com/favicon.ico','innerHTML','onload','808395hDIXxG','test','57918yQFRNH','https://ad.doubleclick.net/favicon.ico?ad=300x250&ad_box_=1&adnet=1&showad=1&size=250x250&t=1','style','hostname',' 🛡️..."
+  },
+  {
+   "h": "Cody Gakpo to Tottenham chances rated as Spurs go all out for Liverpool ace",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/liverpool-transfer-news-cody-gakpo-to-tottenham-chances-rated-new-bid",
+   "iso": "2026-12-29T03:10:00.000Z",
+   "s": "Tottenham Hotspur have been backed to launch two more bids for Cody Gakpo by a report, but a journalist has moved to cool speculation that the forward will leave Liverpool. Gakpo emerged as a top…"
   }
  ],
  "gossip": [
@@ -107,14 +107,14 @@
    "src": "The Guardian",
    "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
    "iso": "2026-12-29T14:01:00.000Z",
-   "s": "!Image 3: Mauricio Pochettino covers his face with both hands during Manchester United's game against Nottingham Forest",
+   "s": "Manchester United’s manager says there are ‘a lot of things to improve’, and his Liverpool counterpart is planning finishing lessons…",
    "tag": "TRUSTED"
   },
   {
    "h": "Arbeloa needs Arsenal miracle to avoid sack before Villa try to leapfrog Liverpool",
    "src": "Football365",
    "url": "https://www.football365.com/news/premier-league-preview-villa-liverpool-rashford-everton-arbeloa-league",
-   "iso": "2026-12-29T08:45:04.000Z",
+   "iso": "2026-12-29T10:06:10.000Z",
    "s": "Alvaro Arbeloa is even more desperate than Everton, while Villa are on fire as they welcome Liverpool, and all eyes are on Marcus Rashford.",
    "tag": "RUMOUR"
   },
@@ -201,6 +201,13 @@
  ],
  "inj": [
   {
+   "h": "Andoni Iraola press conference: Fitness update and requirements at Aston Villa",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-fitness-update-and-requirements-at-aston-villa",
+   "iso": "2026-12-29T14:29:25.000Z",
+   "s": "Andoni Iraola gave a fitness update and discussed Liverpool converting chances, during a press conference ahead of the trip to Aston Villa."
+  },
+  {
    "h": "Aston Villa v Liverpool: Team news",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/aston-villa-v-liverpool-team-news-december-2026",
@@ -208,25 +215,11 @@
    "s": "Liverpool can welcome Ronald Araujo back to the fold at Aston Villa on Wednesday night but will definitely be without Milos Kerkez."
   },
   {
-   "h": "Andoni Iraola press conference: Fitness update and requirements at Aston Villa",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-fitness-update-and-requirements-at-aston-villa",
-   "iso": "2026-12-29T13:38:04.000Z",
-   "s": "Andoni Iraola gave a fitness update and discussed Liverpool converting chances, during a press conference ahead of the trip to Aston Villa."
-  },
-  {
    "h": "Ref Watch: Were Liverpool hard done by over Joe Gomez injury at Hull?",
    "src": "Sky Sports",
    "url": "https://www.skysports.com/football/video/13628051/ref-watch-were-liverpool-hard-done-by-over-joe-gomez-injury-at-hull",
    "iso": "2026-12-28T11:38:19.000Z",
    "s": "Ref Watch takes a closer look at the Premier League rule that says that an injured player must leave the pitch for one minute after having received treatment."
-  },
-  {
-   "h": "FPL team news: Liverpool worries can aid Arnautovic",
-   "src": "Premier League",
-   "url": "https://www.premierleague.com/es/news/800808",
-   "iso": "2026-12-28T03:36:05.000Z",
-   "s": "The Scout says the West Ham forward could profit from Liverpool's defensive worries"
   },
   {
    "h": "Hull 1-1 Liverpool: Joe Gomez and Andoni Iraola criticise referee 'mistakes' after controversial injury incident proves costly",

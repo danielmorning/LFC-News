@@ -1,7 +1,14 @@
 {
- "updated": "2026-12-29T21:35:33.615Z",
+ "updated": "2026-12-29T22:30:10.919Z",
  "errors": [],
  "news": [
+  {
+   "h": "Football gossip: Fofana, Amad, Fernandez, Donnarumma, Gakpo, Quansah",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo",
+   "iso": "2026-12-29T19:21:32.000Z",
+   "s": "Chelsea are open to selling Wesley Fofana, Manchester United's Amad Diallo is in demand, and Everton lead the race to sign Espanyol striker Roberto Fernandez."
+  },
   {
    "h": "LFC Signed Gerrard Football In Box",
    "src": "Liverpool FC",
@@ -15,6 +22,13 @@
    "url": "https://www.liverpoolfc.com/news/aston-villa-v-liverpool-pre-match-stats-to-know",
    "iso": "2026-12-29T17:13:48.000Z",
    "s": "Here is a statistical preview of Liverpool's Premier League trip to Aston Villa."
+  },
+  {
+   "h": "Liverpool told to sign Sunderland star as shock Lamine Camara alternative - 'he's a top team player'",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/liverpool-told-sign-sunderland-star-shock-lamine-camara-alternative",
+   "iso": "2026-12-29T16:27:15.000Z",
+   "s": "Liverpool have been told to sign Sunderland star Jules Ahoka as a shock alternative to AS Monaco’s Lamine Camara. The Reds have spent heavily in recent transfer windows, but there is still room for…"
   },
   {
    "h": "Unai Emery press conference: Aston Villa vs Liverpool",
@@ -55,8 +69,15 @@
    "h": "Liverpool turn to Real Madrid star to solve left-back issue after Alejandro Balde blow",
    "src": "Football365",
    "url": "https://www.football365.com/news/liverpool-real-madrid-carreras-solve-issue-balde-blow-barcelona",
-   "iso": "2026-12-29T13:43:21.000Z",
+   "iso": "2026-12-29T14:08:10.000Z",
    "s": "Liverpool have reportedly turned to Real Madrid defender Alvaro Carreras after Barcelona confirmed Alejandro Balde will stay at the Camp Nou. The Reds are looking to provide Milos Kerkez with some…"
+  },
+  {
+   "h": "In full: Watch Liverpool FC Legends' 2-0 win over Chelsea Legends",
+   "src": "Premier League",
+   "url": "https://www.premierleague.com/ar/news/4272461/in-full-watch-liverpool-fc-legends-2-0-win-over-chelsea-legends",
+   "iso": "2026-12-29T13:38:55.000Z",
+   "s": "Watch Liverpool FC Legends' 2-0 win over Chelsea Legends at Anfield on demand."
   },
   {
    "h": "Watch Andoni Iraola's pre-Aston Villa press conference",
@@ -76,29 +97,8 @@
    "h": "Premier League predictions & Jones Knows' best bets: Manchester United vs Sunderland, Aston Villa vs Liverpool and more!",
    "src": "Sky Sports",
    "url": "https://www.skysports.com/football/news/13627892/premier-league-predictions-and-jones-knows-best-bets-manchester-united-vs-sunderland-aston-villa-vs-liverpool-and-more",
-   "iso": "2026-12-29T12:05:00.000Z",
+   "iso": "2026-12-29T12:25:00.000Z",
    "s": "Watch EVERY Premier League game live on Sky Sports this midweek and follow all the action on Sky Sports digital platforms.; Play Super 6 to win £250,000!"
-  },
-  {
-   "h": "Premier League goals of 2026: Rayan Cherki, Dominik Szoboszlai and more!",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/video/13622399/sensational-the-best-premier-league-goals-of-2026-rayan-cherki-dominik-szoboszlai-and-more",
-   "iso": "2026-12-29T12:02:09.000Z",
-   "s": "Take a look at our picks of the best Premier League goals of 2026, including strikes from Rayan Cherki, Dominik Szoboszlai and more."
-  },
-  {
-   "h": "Liverpool on red alert as Brighton make huge Yankuba Minteh transfer decision - report",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/liverpool-on-red-alert-as-brighton-make-huge-yankuba-minteh-transfer-decision-report",
-   "iso": "2026-12-29T11:30:24.000Z",
-   "s": "Liverpool were seriously interested in signing Brighton & Hove Albion winger Yankuba Minteh over the summer, and now they could have a golden opportunity to finally bring him to Anfield."
-  },
-  {
-   "h": "Premier League talking points as Spurs face Brighton test, Man Utd chase back-to-back wins, Aston Villa and Liverpool prepare for shoot-out",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/13628032/premier-league-talking-points-as-spurs-face-brighton-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out",
-   "iso": "2026-12-29T11:15:00.000Z",
-   "s": "Every Premier League midweek game is live on Sky Sports this week; We look at the key storylines which could decide the final fixtures of 2026, with Hull City vs Leeds, Spurs vs Brighton and Everton vs Man City kicking off the action on Tuesday...."
   }
  ],
  "gossip": [
@@ -218,7 +218,7 @@
    "h": "Ref Watch: Were Liverpool hard done by over Joe Gomez injury at Hull?",
    "src": "Sky Sports",
    "url": "https://www.skysports.com/football/video/13628051/ref-watch-were-liverpool-hard-done-by-over-joe-gomez-injury-at-hull",
-   "iso": "2026-12-28T11:38:19.000Z",
+   "iso": "2026-12-28T11:38:09.000Z",
    "s": "Ref Watch takes a closer look at the Premier League rule that says that an injured player must leave the pitch for one minute after having received treatment."
   },
   {
@@ -316,21 +316,21 @@
    "pts": 38
   },
   {
+   "team": "Man City",
+   "p": 18,
+   "w": 10,
+   "d": 5,
+   "l": 3,
+   "gd": 12,
+   "pts": 35
+  },
+  {
    "team": "Brighton",
    "p": 18,
    "w": 10,
    "d": 4,
    "l": 4,
    "gd": 25,
-   "pts": 34
-  },
-  {
-   "team": "Man City",
-   "p": 17,
-   "w": 10,
-   "d": 4,
-   "l": 3,
-   "gd": 12,
    "pts": 34
   },
   {
@@ -415,21 +415,21 @@
    "pts": 23
   },
   {
+   "team": "Everton",
+   "p": 18,
+   "w": 4,
+   "d": 7,
+   "l": 7,
+   "gd": -7,
+   "pts": 19
+  },
+  {
    "team": "Nottm Forest",
    "p": 17,
    "w": 4,
    "d": 6,
    "l": 7,
    "gd": -6,
-   "pts": 18
-  },
-  {
-   "team": "Everton",
-   "p": 17,
-   "w": 4,
-   "d": 6,
-   "l": 7,
-   "gd": -7,
    "pts": 18
   },
   {

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T06:50:20.201Z",
+ "updated": "2026-12-29T08:07:00.231Z",
  "errors": [],
  "news": [
   {
@@ -8,6 +8,13 @@
    "url": "https://www.skysports.com/football/news/13627892/premier-league-predictions-and-jones-knows-best-bets-manchester-united-vs-sunderland-aston-villa-vs-liverpool-and-more",
    "iso": "2026-12-28T21:56:09.000Z",
    "s": "Watch EVERY Premier League game live on Sky Sports this midweek and follow all the action on Sky Sports digital platforms.; Play Super 6 to win £250,000!"
+  },
+  {
+   "h": "Match report: Chelsea 2-1 Liverpool",
+   "src": "Premier League",
+   "url": "https://www.premierleague.com/ar/news/4434828/match-report-chelsea-2-1-liverpool",
+   "iso": "2026-12-28T21:32:19.000Z",
+   "s": "Estevao Willian's first Chelsea goal will not be forgotten. Nor will Moises Caicedo's strike against Liverpool. And both were crucial to the Blues securing a hard-fought, deserved and late victory over the Reds at Stamford Bridge."
   },
   {
    "h": "Aston Villa / Liverpool - Premier League - Villa Park, Birmingham",
@@ -66,13 +73,6 @@
    "s": "Tottenham will refuse to take no for an answer and intend to launch bid after bid after bid until Liverpool eventually agree to sell one of their higher profile players to Spurs, according to a report…"
   },
   {
-   "h": "Liverpool told to cancel agreed Balde transfer and sign PL star as shock alternative for one reason",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-told-cancel-agreed-balde-transfer-sign-pl-star-shock-alternative",
-   "iso": "2026-12-28T14:22:56.000Z",
-   "s": "Liverpool have been told to cancel a proposed move for Barcelona star Alejandro Balde to sign a Premier League alternative instead. A new left-back is expected to be among Liverpool’s transfer…"
-  },
-  {
    "h": "Barcelona star wants to join Liverpool over Man Utd in January as Hansi Flick makes transfer decision",
    "src": "Football365",
    "url": "https://www.football365.com/news/alejandro-balde-liverpool-over-man-utd-barcelona-decision-hansi-flick",
@@ -111,6 +111,14 @@
    "tag": "TRUSTED"
   },
   {
+   "h": "Liverpool Transfer News: Fabrizio Romano confirms English star can join Reds",
+   "src": "Anfield Watch",
+   "url": "https://www.anfieldwatch.co.uk/liverpool-fc/news/fabrizio-romano-confirms-english-star-could-sign-for-liverpool/",
+   "iso": "2026-12-28T21:30:10.000Z",
+   "s": "We are approaching an interesting part of the season. It's not just because of the fact that the January transfer window is upon. There's more at stake here.",
+   "tag": "TRUSTED"
+  },
+  {
    "h": "Fabrizio Romano confirms massive Liverpool transfer blow in January",
    "src": "Read Liverpool",
    "url": "https://readliverpoolfc.com/transfers/fabrizio-romano-confirms-massive-liverpool-transfer-blow-in-january/",
@@ -140,6 +148,14 @@
    "url": "https://www.nytimes.com/athletic/7875033/2026/12/26/transfer-latest-man-utd-premier-league-arsenal-liverpool-updates-january-window-2027/",
    "iso": "2026-12-28T14:05:00.000Z",
    "s": "Our team of dedicated writers have gathered information to take you inside the market before it opens, explaining the deals being targeted and what clubs are planning. This includes the players who could arrive and the ones on their way out across the Premier League.",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "Fabrizio Romano confirms Liverpool star is set to leave",
+   "src": "Anfield Index",
+   "url": "https://anfieldindex.com/104672/fabrizio-romano-confirms-liverpool-star-is-set-to-leave.html",
+   "iso": "2026-12-28T12:53:34.000Z",
+   "s": "Fabrizio Romano confirms Liverpool star is set to leave written on December 28, 2026 by Jackson Lee. This article is about Featured Article, Liverpool FC News, Liverpool FC Transfers.",
    "tag": "TRUSTED"
   },
   {
@@ -175,27 +191,11 @@
    "tag": "RUMOUR"
   },
   {
-   "h": "Fabrizio Romano confirms Liverpool star is set to leave",
-   "src": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/soccer/articles/fabrizio-romano-confirms-liverpool-star-125000809.html",
-   "iso": "2026-12-28T04:50:00.000Z",
-   "s": "Liverpool Set for Wataru Endo Exit as Andoni Iraola Shapes Midfield PlansLiverpool are making the sort of decision every serious club has to make during a rebuild. Sentiment is fine, professionalism m...",
-   "tag": "TRUSTED"
-  },
-  {
    "h": "Liverpool preparing official move for Barcelona star as Spanish giant feelings known",
    "src": "Football365",
    "url": "https://www.football365.com/news/liverpool-preparing-official-move-alejandro-balde-barcelona",
    "iso": "2026-12-28T00:47:16.000Z",
    "s": "Liverpool are ‘preparing’ their deal to sign Alejandro Balde from Barcelona, using the same structure as when they brought in Ronald Araujo from the Spanish side. Balde has emerged as the Reds’ top…",
-   "tag": "RUMOUR"
-  },
-  {
-   "h": "Liverpool strike agreement for potential second January signing in huge blow for Man Utd",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-strike-agreement-second-january-signing-huge-blow-man-utd",
-   "iso": "2026-12-28T00:15:00.000Z",
-   "s": "Liverpool are reportedly primed to beat Manchester United in the race to sign FC Barcelona star Alejandro Balde in January. The Reds are expected to be in the market for signings in January, with a…",
    "tag": "RUMOUR"
   }
  ],

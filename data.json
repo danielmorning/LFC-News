@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T01:12:42.681Z",
+ "updated": "2026-12-29T03:22:58.231Z",
  "errors": [],
  "news": [
   {
@@ -45,11 +45,39 @@
    "s": "Andy Madley has been appointed the referee of Liverpool's trip to Aston Villa in the Premier League."
   },
   {
+   "h": "Tottenham to keep bidding and bidding for Liverpool star until deal finally agreed",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/spurs-keep-bidding-liverpool-cody-gakpo-until-deal-finally-agreed",
+   "iso": "2026-12-28T14:28:10.000Z",
+   "s": "Tottenham will refuse to take no for an answer and intend to launch bid after bid after bid until Liverpool eventually agree to sell one of their higher profile players to Spurs, according to a report…"
+  },
+  {
+   "h": "Liverpool told to cancel agreed Balde transfer and sign PL star as shock alternative for one reason",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/liverpool-told-cancel-agreed-balde-transfer-sign-pl-star-shock-alternative",
+   "iso": "2026-12-28T14:22:56.000Z",
+   "s": "Liverpool have been told to cancel a proposed move for Barcelona star Alejandro Balde to sign a Premier League alternative instead. A new left-back is expected to be among Liverpool’s transfer…"
+  },
+  {
    "h": "Premier League predictions & Jones Knows' best bets: Manchester United vs Sunderland, Aston Villa vs Liverpool and more!",
    "src": "Sky Sports",
    "url": "https://www.skysports.com/football/news/13627892/premier-league-predictions-and-jones-knows-best-bets-manchester-united-vs-sunderland-aston-villa-vs-liverpool-and-more",
    "iso": "2026-12-28T13:57:00.000Z",
    "s": "Watch EVERY Premier League game live on Sky Sports this midweek and follow all the action on Sky Sports digital platforms.; Play Super 6 to win £250,000!"
+  },
+  {
+   "h": "Barcelona star wants to join Liverpool over Man Utd in January as Hansi Flick makes transfer decision",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/alejandro-balde-liverpool-over-man-utd-barcelona-decision-hansi-flick",
+   "iso": "2026-12-28T13:08:10.000Z",
+   "s": "Alejandro Balde is prepared to snub Manchester United in order to join Liverpool in January, but Barcelona are fighting to keep the left-back, despite his limited minutes this season. The 23-year-old…"
+  },
+  {
+   "h": "Liverpool abandoned transfer model to use slow, unconfident Alexander Isak wrong",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/liverpool-abandoned-transfer-model-slow-unconfident-isak-wrong",
+   "iso": "2026-12-28T12:24:57.000Z",
+   "s": "Alexander Isak looks a fraction of the player Liverpool waited patiently to buy from Newcastle, with a &#039;ripple effect&#039; harming his game."
   },
   {
    "h": "Ref Watch: Were Liverpool hard done by over Joe Gomez injury at Hull?",
@@ -66,39 +94,11 @@
    "s": "Liverpool were seriously interested in signing Brighton & Hove Albion winger Yankuba Minteh over the summer, and now they could have a golden opportunity to finally bring him to Anfield."
   },
   {
-   "h": "Transfer rumors, news: Tottenham to sign Liverpool's Cody Gakpo?",
-   "src": "ESPN UK",
-   "url": "https://www.espn.co.uk/football/story/_/id/50898888/transfer-rumors-news-real-madrid-barcelona-erling-haaland",
-   "iso": "2026-12-28T09:48:42.000Z",
-   "s": "Tottenham Hotspur are reportedly looking to sign Cody Gakpo from Liverpool. Transfer Talk has the latest."
-  },
-  {
    "h": "Liverpool make fresh approach for 22-year-old Premier League winger ahead of January",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/liverpool-make-fresh-approach-for-22-year-old-premier-league-winger-ahead-of-january",
    "iso": "2026-12-28T09:45:58.000Z",
    "s": "Liverpool have renewed their pursuit of Brighton & Hove Albion winger Yankuba Minteh as Andoni Iraola looks to strengthen his attacking options in the January transfer window."
-  },
-  {
-   "h": "Premier League talking points as Spurs face Brighton test, Man Utd chase back-to-back wins, Aston Villa and Liverpool prepare for shoot-out",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/13628032/premier-league-talking-points-as-spurs-face-brighton-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out",
-   "iso": "2026-12-28T08:25:00.000Z",
-   "s": "Every Premier League midweek game is live on Sky Sports this week; We look at the key storylines which could decide the final fixtures of 2026, with Hull City vs Leeds, Spurs vs Brighton and Everton vs Man City kicking off the action on Tuesday...."
-  },
-  {
-   "h": "Liverpool abandoned transfer model to use slow, unconfident Alexander Isak wrong",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-abandoned-transfer-model-slow-unconfident-isak-wrong",
-   "iso": "2026-12-28T08:00:23.000Z",
-   "s": "Alexander Isak looks a fraction of the player Liverpool waited patiently to buy from Newcastle, with a &#039;ripple effect&#039; harming his game."
-  },
-  {
-   "h": "Tottenham to keep bidding and bidding for Liverpool star until deal finally agreed",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/spurs-keep-bidding-liverpool-cody-gakpo-until-deal-finally-agreed",
-   "iso": "2026-12-28T06:23:00.000Z",
-   "s": "Tottenham will refuse to take no for an answer and intend to launch bid after bid after bid until Liverpool eventually agree to sell one of their higher profile players to Spurs, according to a report…"
   }
  ],
  "gossip": [
@@ -211,7 +211,8 @@
    "h": "FPL team news: Liverpool worries can aid Arnautovic",
    "src": "Premier League",
    "url": "https://www.premierleague.com/es/news/800808",
-   "iso": "2026-12-28T03:36:05.000Z"
+   "iso": "2026-12-28T03:36:05.000Z",
+   "s": "The Scout says the West Ham forward could profit from Liverpool's defensive worries"
   },
   {
    "h": "Hull 1-1 Liverpool: Joe Gomez and Andoni Iraola criticise referee 'mistakes' after controversial injury incident proves costly",

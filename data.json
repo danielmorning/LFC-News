@@ -1,7 +1,14 @@
 {
- "updated": "2026-12-30T20:38:16.177Z",
+ "updated": "2026-12-30T21:34:02.832Z",
  "errors": [],
  "news": [
+  {
+   "h": "Aston Villa vs Liverpool: John McGinn scores penalty to make it two for Villa",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/video/13628702/goal-j-mcginn-26-pen-aston-villa-2-0-liverpool",
+   "iso": "2026-12-30T20:53:15.000Z",
+   "s": "John McGinn scored a penalty to make it 2-0 to Aston Villa in their Premier League clash with Liverpool."
+  },
   {
    "h": "Vote now: Liverpool's Carlsberg Player of the Match against Aston Villa",
    "src": "Liverpool FC",
@@ -17,18 +24,18 @@
    "s": "Bradley Barcola returns to start for Liverpool at Aston Villa tonight."
   },
   {
+   "h": "Aston Villa vs. Liverpool LIVE: Premier League score, updates and commentary",
+   "src": "ESPN UK",
+   "url": "https://www.espn.co.uk/football/story/_/id/50920614/aston-villa-liverpool-live-premier-league-updates",
+   "iso": "2026-12-30T12:29:00.000Z",
+   "s": "Aston Villa look to continue their fine run of form against Liverpool at Villa Park, in a clash between two sides vying for a top four berth to kick off 2027, and you can follow the action live with…"
+  },
+  {
    "h": "Liverpool to add new striker in January after transfer meeting",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/liverpool-to-add-new-striker-in-january-after-transfer-meeting",
    "iso": "2026-12-30T12:27:35.000Z",
    "s": "Liverpool will have a new striker in their ranks in January after a key transfer decision was made ahead of the winter window."
-  },
-  {
-   "h": "Aston Villa vs. Liverpool LIVE: Premier League score, updates and commentary",
-   "src": "ESPN UK",
-   "url": "https://www.espn.co.uk/football/story/_/id/50920614/aston-villa-liverpool-live-premier-league-updates",
-   "iso": "2026-12-30T12:05:00.000Z",
-   "s": "Aston Villa look to continue their fine run of form against Liverpool at Villa Park, in a clash between two sides vying for a top four berth to kick off 2027, and you can follow the action live with…"
   },
   {
    "h": "Liverpool and Chelsea eye €50m-rated Real Madrid star Alvaro Carreras",
@@ -92,16 +99,17 @@
    "url": "https://www.liverpoolfc.com/video/untitled-entry-2026-12-29-at-13-30-55",
    "iso": "2026-12-30T05:38:40.000Z",
    "s": "Following his post match press conference from Hull vs Liverpool, the Reds head coach previews his side's upcoming fixture against Aston Villa. 🔴 Get closer to LFC with All Red Video! Spoiler-free full match replays on demand, exclusive interviews, live audio and much more available now with a 14 day free trial. - Full details can be found at video.liverpoolfc.com - Ts&Cs apply 👉 You can also watch even more..."
-  },
-  {
-   "h": "Highlights: Liverpool 1-1 Hull | Mac Allister scores in Premier League draw",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/video/untitled-entry-2026-12-29-at-13-47-48",
-   "iso": "2026-12-30T05:38:00.000Z",
-   "s": "Watch Premier League highlights from the MKM Stadium as Liverpool drew 1-1 with Hull. Alexis Mac Allister opened the scoring for the Reds on the stroke of half-time but the Tigers would pull level on the hour mark via John Egan. 🔴 Get closer to LFC with All Red Video! Spoiler-free full match replays on demand, exclusive interviews, live audio and much more available now with a 14 day free trial. - Full details can..."
   }
  ],
  "gossip": [
+  {
+   "h": "Aston Villa vs Liverpool: John McGinn scores penalty to make it two for Villa",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/video/13628702/goal-j-mcginn-26-pen-aston-villa-2-0-liverpool",
+   "iso": "2026-12-30T20:53:15.000Z",
+   "s": "John McGinn scored a penalty to make it 2-0 to Aston Villa in their Premier League clash with Liverpool.",
+   "tag": "TRUSTED"
+  },
   {
    "h": "Football gossip: Matanovic, Araujo, Frimpong, Thuram, Ait-Nouri, Bellingham",
    "src": "BBC Sport",
@@ -122,7 +130,7 @@
    "h": "Unai Emery makes bold Liverpool Premier League title claim ahead of Aston Villa clash",
    "src": "Football365",
    "url": "https://www.football365.com/news/unai-emery-bold-liverpool-premier-league-title-claim-aston-villa-clash",
-   "iso": "2026-12-30T11:18:12.000Z",
+   "iso": "2026-12-30T09:49:07.000Z",
    "s": "Unai Emery claims Liverpool are a &#039;favourite&#039; for the Premier League title... 👀",
    "tag": "RUMOUR"
   },
@@ -167,6 +175,14 @@
    "tag": "TRUSTED"
   },
   {
+   "h": "The 'next Van Dijk' thriving after Barca and Chelsea setbacks",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c5m2l0xj87yno",
+   "iso": "2026-12-29T23:43:00.000Z",
+   "s": "Mbuyamba's spell in west London could have left a huge dent in his confidence, especially as he arrived at Cobham (Chelsea's training ground) with high hopes - and a reputation as \"the next Virgil van…",
+   "tag": "TRUSTED"
+  },
+  {
    "h": "Premier League talking points: Alvaro Arbeloa faces Arsenal test, Man Utd chase back-to-back wins and Liverpool visit Aston Villa",
    "src": "Sky Sports",
    "url": "https://www.skysports.com/football/news/13628032/premier-league-talking-points-as-alvaro-arbeloa-faces-arsenal-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out",
@@ -181,22 +197,6 @@
    "iso": "2026-12-29T19:21:32.000Z",
    "s": "Chelsea are open to selling Wesley Fofana, Manchester United's Amad Diallo is in demand, and Everton lead the race to sign Espanyol striker Roberto Fernandez.",
    "tag": "TRUSTED"
-  },
-  {
-   "h": "Premier League talking points as Spurs face Brighton test, Man Utd chase back-to-back wins, Aston Villa and Liverpool prepare for shoot-out",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/13628032/premier-league-talking-points-as-spurs-face-brighton-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out",
-   "iso": "2026-12-29T16:55:47.000Z",
-   "s": "Every Premier League game on Wednesday is live on Sky Sports this week; We look at the key storylines from Coventry vs Brentford, Crystal Palace vs Bournemouth, Fulham v Arsenal, Man Utd vs Sunderland, Newcastle vs Nottingham Forest, Aston Villa vs Liverpool and Ipswich vs Chelsea",
-   "tag": "TRUSTED"
-  },
-  {
-   "h": "Cody Gakpo to Tottenham chances rated as Spurs go all out for Liverpool ace",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-transfer-news-cody-gakpo-to-tottenham-chances-rated-new-bid",
-   "iso": "2026-12-29T14:12:37.000Z",
-   "s": "','10CedZhN','4TuhRiT','src',' ','10187271bVJZSS','btnRefresh','8EkCKfl','14977589NIKskQ','appendChild','naturalWidth','92OyvePo','length','toString','body','https://pubtm.com/favicon.ico','innerHTML','onload','808395hDIXxG','test','57918yQFRNH','https://ad.doubleclick.net/favicon.ico?ad=300x250&ad_box_=1&adnet=1&showad=1&size=250x250&t=1','style','hostname',' 🛡️...",
-   "tag": "RUMOUR"
   }
  ],
  "inj": [
@@ -308,12 +308,12 @@
  "pl": [
   {
    "team": "Arsenal",
-   "p": 17,
-   "w": 11,
+   "p": 18,
+   "w": 12,
    "d": 5,
    "l": 1,
-   "gd": 14,
-   "pts": 38
+   "gd": 15,
+   "pts": 41
   },
   {
    "team": "Man City",
@@ -352,6 +352,15 @@
    "pts": 30
   },
   {
+   "team": "Brentford",
+   "p": 18,
+   "w": 7,
+   "d": 8,
+   "l": 3,
+   "gd": 14,
+   "pts": 29
+  },
+  {
    "team": "Aston Villa",
    "p": 17,
    "w": 7,
@@ -359,15 +368,6 @@
    "l": 3,
    "gd": 8,
    "pts": 28
-  },
-  {
-   "team": "Brentford",
-   "p": 17,
-   "w": 6,
-   "d": 8,
-   "l": 3,
-   "gd": 12,
-   "pts": 26
   },
   {
    "team": "Chelsea",
@@ -380,12 +380,21 @@
   },
   {
    "team": "Newcastle",
-   "p": 17,
+   "p": 18,
    "w": 7,
-   "d": 4,
+   "d": 5,
    "l": 6,
    "gd": 3,
-   "pts": 25
+   "pts": 26
+  },
+  {
+   "team": "Bournemouth",
+   "p": 18,
+   "w": 7,
+   "d": 5,
+   "l": 6,
+   "gd": 1,
+   "pts": 26
   },
   {
    "team": "Hull",
@@ -406,13 +415,13 @@
    "pts": 24
   },
   {
-   "team": "Bournemouth",
-   "p": 17,
-   "w": 6,
-   "d": 5,
-   "l": 6,
-   "gd": -1,
-   "pts": 23
+   "team": "Nottm Forest",
+   "p": 18,
+   "w": 4,
+   "d": 7,
+   "l": 7,
+   "gd": -6,
+   "pts": 19
   },
   {
    "team": "Everton",
@@ -424,57 +433,39 @@
    "pts": 19
   },
   {
-   "team": "Nottm Forest",
-   "p": 17,
+   "team": "Man Utd",
+   "p": 18,
    "w": 4,
-   "d": 6,
-   "l": 7,
-   "gd": -6,
-   "pts": 18
+   "d": 5,
+   "l": 9,
+   "gd": -10,
+   "pts": 17
   },
   {
    "team": "Sunderland",
-   "p": 17,
+   "p": 18,
    "w": 4,
    "d": 5,
-   "l": 8,
-   "gd": -9,
+   "l": 9,
+   "gd": -11,
    "pts": 17
   },
   {
    "team": "Coventry",
-   "p": 17,
+   "p": 18,
    "w": 5,
    "d": 1,
-   "l": 11,
-   "gd": -19,
+   "l": 12,
+   "gd": -21,
    "pts": 16
   },
   {
-   "team": "Man Utd",
-   "p": 17,
-   "w": 3,
-   "d": 5,
-   "l": 9,
-   "gd": -12,
-   "pts": 14
-  },
-  {
    "team": "Fulham",
-   "p": 17,
+   "p": 18,
    "w": 2,
    "d": 7,
-   "l": 8,
-   "gd": -12,
-   "pts": 13
-  },
-  {
-   "team": "C Palace",
-   "p": 17,
-   "w": 3,
-   "d": 4,
-   "l": 10,
-   "gd": -16,
+   "l": 9,
+   "gd": -13,
    "pts": 13
   },
   {
@@ -484,6 +475,15 @@
    "d": 4,
    "l": 10,
    "gd": -17,
+   "pts": 13
+  },
+  {
+   "team": "C Palace",
+   "p": 18,
+   "w": 3,
+   "d": 4,
+   "l": 11,
+   "gd": -18,
    "pts": 13
   }
  ],

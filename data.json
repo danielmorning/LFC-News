@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-30T04:50:46.550Z",
+ "updated": "2026-12-30T05:47:55.608Z",
  "errors": [],
  "news": [
+  {
+   "h": "Andoni Iraola's press conference | Aston Villa vs Liverpool",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/video/untitled-entry-2026-12-29-at-13-30-55",
+   "iso": "2026-12-30T05:38:40.000Z",
+   "s": "Following his post match press conference from Hull vs Liverpool, the Reds head coach previews his side's upcoming fixture against Aston Villa. 🔴 Get closer to LFC with All Red Video! Spoiler-free full match replays on demand, exclusive interviews, live audio and much more available now with a 14 day free trial. - Full details can be found at video.liverpoolfc.com - Ts&Cs apply 👉 You can also watch even more..."
+  },
+  {
+   "h": "Highlights: Liverpool 1-1 Hull | Mac Allister scores in Premier League draw",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/video/untitled-entry-2026-12-29-at-13-47-48",
+   "iso": "2026-12-30T05:38:00.000Z",
+   "s": "Watch Premier League highlights from the MKM Stadium as Liverpool drew 1-1 with Hull. Alexis Mac Allister opened the scoring for the Reds on the stroke of half-time but the Tigers would pull level on the hour mark via John Egan. 🔴 Get closer to LFC with All Red Video! Spoiler-free full match replays on demand, exclusive interviews, live audio and much more available now with a 14 day free trial. - Full details can..."
+  },
   {
    "h": "Aston Villa vs Liverpool: Premier League preview, team news, stats & head-to-head",
    "src": "BBC Sport",
@@ -31,13 +45,6 @@
    "s": "Here is a statistical preview of Liverpool's Premier League trip to Aston Villa."
   },
   {
-   "h": "Liverpool told to sign Sunderland star as shock Lamine Camara alternative - 'he's a top team player'",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-told-sign-sunderland-star-shock-lamine-camara-alternative",
-   "iso": "2026-12-29T16:27:15.000Z",
-   "s": "Liverpool have been told to sign Sunderland star Jules Ahoka as a shock alternative to AS Monaco’s Lamine Camara. The Reds have spent heavily in recent transfer windows, but there is still room for…"
-  },
-  {
    "h": "Unai Emery press conference: Aston Villa vs Liverpool",
    "src": "BBC Sport",
    "url": "https://www.bbc.com/sport/football/articles/cm0rrz0272pgo?xtor",
@@ -54,7 +61,7 @@
   {
    "h": "Premier League talking points: Alvaro Arbeloa faces Arsenal test, Man Utd chase back-to-back wins and Liverpool visit Aston Villa",
    "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/13628032/premier-league-talking-points-as-alvaro-arbeloa-faces-arsenal-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out",
+   "url": "https://www.skysports.com/football/news/13628032/premier-league-talking-points-alvaro-arbeloa-faces-arsenal-test-man-utd-chase-back-to-back-wins-and-liverpool-visit-aston-villa",
    "iso": "2026-12-29T15:20:00.000Z",
    "s": "Every Premier League game on Wednesday is live on Sky Sports this week; We look at the key storylines from Coventry vs Brentford, Crystal Palace vs Bournemouth, Fulham v Arsenal, Man Utd vs Sunderland…"
   },
@@ -92,13 +99,6 @@
    "url": "https://www.football365.com/news/liverpool-real-madrid-carreras-solve-issue-balde-blow-barcelona",
    "iso": "2026-12-29T13:46:19.000Z",
    "s": "Liverpool have reportedly turned to Real Madrid defender Alvaro Carreras after Barcelona confirmed Alejandro Balde will stay at the Camp Nou. The Reds are looking to provide Milos Kerkez with some…"
-  },
-  {
-   "h": "In full: Watch Liverpool FC Legends' 2-0 win over Chelsea Legends",
-   "src": "Premier League",
-   "url": "https://www.premierleague.com/ar/news/4272461/in-full-watch-liverpool-fc-legends-2-0-win-over-chelsea-legends",
-   "iso": "2026-12-29T13:38:55.000Z",
-   "s": "Watch Liverpool FC Legends' 2-0 win over Chelsea Legends at Anfield on demand."
   }
  ],
  "gossip": [
@@ -201,6 +201,13 @@
  ],
  "inj": [
   {
+   "h": "Arne Slot press conference: Every word on Arsenal 0-0 Liverpool, Conor Bradley injury and more",
+   "src": "Premier League",
+   "url": "https://www.premierleague.com/ar/news/4536449/arne-slot-press-conference-every-word-on-arsenal-0-0-liverpool-conor-bradley-injury-and-more",
+   "iso": "2026-12-29T20:44:23.000Z",
+   "s": "Read every word from Arne Slot’s press conference after Liverpool drew 0-0 with Arsenal at Emirates Stadium."
+  },
+  {
    "h": "Andoni Iraola press conference: Fitness update and requirements at Aston Villa",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-fitness-update-and-requirements-at-aston-villa",
@@ -231,7 +238,7 @@
   {
    "h": "Hull 1-1 Liverpool: Joe Gomez and Andoni Iraola criticise referee 'mistakes' after controversial injury incident proves costly",
    "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-criticise-referee-mistakes-after-controversial-injury-incident-proves-costly",
+   "url": "https://www.skysports.com/football/news/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
    "iso": "2026-12-26T23:06:00.000Z",
    "s": "Liverpool were furious after Hulls equaliser in a 1-1 draw on Boxing Day; Joe Gomez had to leave the pitch for one minute after the referee had blown for a foul - despite the defender not asking for or needing treatment; John Egan equalised with the Reds temporarily down to 10 players"
   },

@@ -1,7 +1,14 @@
 {
- "updated": "2026-12-30T02:45:16.362Z",
+ "updated": "2026-12-30T03:47:22.114Z",
  "errors": [],
  "news": [
+  {
+   "h": "Aston Villa vs Liverpool: Premier League preview, team news, stats & head-to-head",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/live/cqx22nk38rdxt",
+   "iso": "2026-12-30T01:20:00.000Z",
+   "s": "Follow live text commentary, score updates and match stats from Aston Villa vs Liverpool in the Premier League"
+  },
   {
    "h": "Football gossip: Fofana, Amad, Fernandez, Donnarumma, Gakpo, Quansah",
    "src": "BBC Sport",
@@ -22,6 +29,13 @@
    "url": "https://www.liverpoolfc.com/news/aston-villa-v-liverpool-pre-match-stats-to-know",
    "iso": "2026-12-29T17:13:48.000Z",
    "s": "Here is a statistical preview of Liverpool's Premier League trip to Aston Villa."
+  },
+  {
+   "h": "Premier League talking points as Spurs face Brighton test, Man Utd chase back-to-back wins, Aston Villa and Liverpool prepare for shoot-out",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/news/13628032/premier-league-talking-points-as-spurs-face-brighton-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out",
+   "iso": "2026-12-29T16:55:47.000Z",
+   "s": "Every Premier League game on Wednesday is live on Sky Sports this week; We look at the key storylines from Coventry vs Brentford, Crystal Palace vs Bournemouth, Fulham v Arsenal, Man Utd vs Sunderland, Newcastle vs Nottingham Forest, Aston Villa vs Liverpool and Ipswich vs Chelsea"
   },
   {
    "h": "Unai Emery press conference: Aston Villa vs Liverpool",
@@ -73,11 +87,11 @@
    "s": "Tottenham Hotspur have been backed to launch two more bids for Cody Gakpo by a report, but a journalist has moved to cool speculation that the forward will leave Liverpool. Gakpo emerged as a top…"
   },
   {
-   "h": "In full: Watch Liverpool FC Legends' 2-0 win over Chelsea Legends",
-   "src": "Premier League",
-   "url": "https://www.premierleague.com/ar/news/4272461/in-full-watch-liverpool-fc-legends-2-0-win-over-chelsea-legends",
-   "iso": "2026-12-29T13:38:55.000Z",
-   "s": "Watch Liverpool FC Legends' 2-0 win over Chelsea Legends at Anfield on demand."
+   "h": "Liverpool turn to Real Madrid star to solve left-back issue after Alejandro Balde blow",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/liverpool-real-madrid-carreras-solve-issue-balde-blow-barcelona",
+   "iso": "2026-12-29T13:46:19.000Z",
+   "s": "Liverpool have reportedly turned to Real Madrid defender Alvaro Carreras after Barcelona confirmed Alejandro Balde will stay at the Camp Nou. The Reds are looking to provide Milos Kerkez with some…"
   },
   {
    "h": "Watch Andoni Iraola's pre-Aston Villa press conference",
@@ -85,23 +99,17 @@
    "url": "https://www.liverpoolfc.com/news/watch-andoni-iraola-pre-aston-villa-press-conference",
    "iso": "2026-12-29T13:38:13.000Z",
    "s": "Watch Andoni Iraola's press conference ahead of Liverpool's visit to Aston Villa in the Premier League."
-  },
-  {
-   "h": "Andoni Iraola press conference: Aston Villa vs Liverpool",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cqm2230m6d7eo",
-   "iso": "2026-12-29T13:30:56.000Z",
-   "s": "BBC Homepage Skip to content Accessibility Help Your account Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds More menu More menu Search BBC Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds Close menu BBC Sport Menu Home Football Cricket Formula 1 Rugby U Tennis Golf Cycling Athletics More A-Z Sports American Football Athletics Basketball Boxing..."
-  },
-  {
-   "h": "Liverpool turn to Real Madrid star to solve left-back issue after Alejandro Balde blow",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-real-madrid-carreras-solve-issue-balde-blow-barcelona",
-   "iso": "2026-12-29T13:05:48.000Z",
-   "s": "Liverpool have reportedly turned to Real Madrid defender Alvaro Carreras after Barcelona confirmed Alejandro Balde will stay at the Camp Nou. The Reds are looking to provide Milos Kerkez with some…"
   }
  ],
  "gossip": [
+  {
+   "h": "Aston Villa vs Liverpool: Premier League preview, team news, stats & head-to-head",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/live/cqx22nk38rdxt",
+   "iso": "2026-12-30T01:20:00.000Z",
+   "s": "Follow live text commentary, score updates and match stats from Aston Villa vs Liverpool in the Premier League",
+   "tag": "TRUSTED"
+  },
   {
    "h": "Football gossip: Fofana, Amad, Fernandez, Donnarumma, Gakpo, Quansah",
    "src": "BBC Sport",
@@ -130,7 +138,7 @@
    "h": "Arbeloa needs Arsenal miracle to avoid sack before Villa try to leapfrog Liverpool",
    "src": "Football365",
    "url": "https://www.football365.com/news/premier-league-preview-villa-liverpool-rashford-everton-arbeloa-league",
-   "iso": "2026-12-29T10:11:52.000Z",
+   "iso": "2026-12-29T10:14:22.000Z",
    "s": "Alvaro Arbeloa is even more desperate than Everton, while Villa are on fire as they welcome Liverpool, and all eyes are on Marcus Rashford.",
    "tag": "RUMOUR"
   },
@@ -189,14 +197,6 @@
    "iso": "2026-12-28T18:00:17.000Z",
    "s": "Fabrizio Romano has confirmed that Barcelona will not sell Liverpool target Alejandro Balde during the January transfer window.",
    "tag": "TRUSTED"
-  },
-  {
-   "h": "Tottenham to keep bidding and bidding for Liverpool star until deal finally agreed",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/spurs-keep-bidding-liverpool-cody-gakpo-until-deal-finally-agreed",
-   "iso": "2026-12-28T14:28:10.000Z",
-   "s": "⚪️😤 Spurs will launch bid after bid after bid until Liverpool finally agree to sell #COYS #LFC",
-   "tag": "RUMOUR"
   }
  ],
  "inj": [
@@ -234,13 +234,6 @@
    "url": "https://www.skysports.com/football/news/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
    "iso": "2026-12-26T23:06:00.000Z",
    "s": "Liverpool were furious after Hulls equaliser in a 1-1 draw on Boxing Day; Joe Gomez had to leave the pitch for one minute after the referee had blown for a foul - despite the defender not asking for…"
-  },
-  {
-   "h": "Team news: Confirmed Liverpool line-up v Hull City",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-hull-city",
-   "iso": "2026-12-26T16:16:09.000Z",
-   "s": "Liverpool make four changes for the Boxing Day encounter at Hull City."
   }
  ],
  "fix": [

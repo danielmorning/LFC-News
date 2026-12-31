@@ -1,14 +1,7 @@
 {
- "updated": "2026-12-31T04:51:16.468Z",
+ "updated": "2026-12-31T05:47:59.573Z",
  "errors": [],
  "news": [
-  {
-   "h": "Andoni Iraola's post-Aston Villa press conference",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/video/untitled-entry-2026-12-30-at-23-34-39",
-   "iso": "2026-12-31T02:57:01.000Z",
-   "s": "Andoni Iraola speaks with the media following Liverpool's 5-2 victory over Aston Villa in the Premier League."
-  },
   {
    "h": "Andoni Iraola press conference | Villa an 'important' win, Chiesa impact, confidence and more",
    "src": "Liverpool FC",
@@ -80,13 +73,6 @@
    "s": "Florian Wirtz scores Liverpools fifth in their Premier League clash with Aston Villa at Villa Park."
   },
   {
-   "h": "Aston Villa vs Liverpool: Lewis Koumas scores first Premier League goal to give Reds their fourth!",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/video/13628768/goal-l-koumas-87-aston-villa-2-4-liverpool",
-   "iso": "2026-12-30T22:16:24.000Z",
-   "s": "Lewis Koumas scores his first Premier League goal to give Liverpool their fourth in their Premier League clash with Aston Villa."
-  },
-  {
    "h": "Aston Villa vs Liverpool: Federico Chiesa scores to put Reds ahead for first time in match!",
    "src": "Sky Sports",
    "url": "https://www.skysports.com/football/video/13628749/goal-f-chiesa-71-aston-villa-2-3-liverpool",
@@ -99,6 +85,20 @@
    "url": "https://www.skysports.com/football/video/13628745/goal-a-mac-allister-62-aston-villa-2-2-liverpool",
    "iso": "2026-12-30T21:55:24.000Z",
    "s": "Liverpool midfielder Alexis Mac Allister equalises to make it all-square against Aston Villa."
+  },
+  {
+   "h": "Aston Villa vs Liverpool: John McGinn scores penalty to make it two for Villa",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/video/13628702/goal-j-mcginn-26-pen-aston-villa-2-0-liverpool",
+   "iso": "2026-12-30T20:53:15.000Z",
+   "s": "John McGinn scored a penalty to make it 2-0 to Aston Villa in their Premier League clash with Liverpool."
+  },
+  {
+   "h": "Federico Chiesa provides 'energy' for Liverpool's historic comeback win at Villa",
+   "src": "ESPN UK",
+   "url": "https://www.espn.co.uk/football/story/_/id/50924166/liverpool-aston-villa-federico-chiesa-andoni-iraola",
+   "iso": "2026-12-30T16:06:00.000Z",
+   "s": "Head coach Andoni Iraola has heaped praise on forward Federico Chiesa after his goal helped Liverpool come from 2-0 down at Aston Villa to win 5-2."
   }
  ],
  "gossip": [
@@ -106,7 +106,7 @@
    "h": "Aston Villa 2-5 Liverpool: Tyrone Mings' red card turns the game as Reds come from two down to score five in big win",
    "src": "Sky Sports",
    "url": "https://www.skysports.com/football/news/13626759/aston-villa-2-5-liverpool-tyrone-mings-red-card-turns-the-game-as-reds-come-from-two-down-to-score-five-in-big-win",
-   "iso": "2026-12-31T04:32:00.000Z",
+   "iso": "2026-12-31T05:00:56.000Z",
    "s": "Report and free match highlights as Liverpool beat Aston Villa 5-2 at Villa Park having been two goals down prior to Tyrone Mings red card; Trey Nyoni, Alexis Mac Allister, Federico Chiesa, Lewis Koumas and Florian Wirtz scored to end Villas 13-game unbeaten run",
    "tag": "TRUSTED"
   },
@@ -159,14 +159,6 @@
    "tag": "TRUSTED"
   },
   {
-   "h": "Aston Villa vs Liverpool: Lewis Koumas scores first Premier League goal to give Reds their fourth!",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/video/13628768/goal-l-koumas-87-aston-villa-2-4-liverpool",
-   "iso": "2026-12-30T22:16:24.000Z",
-   "s": "Lewis Koumas scores his first Premier League goal to give Liverpool their fourth in their Premier League clash with Aston Villa.",
-   "tag": "TRUSTED"
-  },
-  {
    "h": "Aston Villa vs Liverpool: Federico Chiesa scores to put Reds ahead for first time in match!",
    "src": "Sky Sports",
    "url": "https://www.skysports.com/football/video/13628749/goal-f-chiesa-71-aston-villa-2-3-liverpool",
@@ -197,6 +189,14 @@
    "iso": "2026-12-30T20:15:00.000Z",
    "s": "On the opening day of last season, Federico Chiesa popped up to regain Liverpool the lead over Bournemouth with only a couple of minutes of normal time remaining. Liverpool won 4-2 that August night. Andoni Iraola was on the other end of that seesawing contest at Anfield but this time he was able to celebrate as Chiesa scored with his first touch to cap a wild comeback, sparked by the first-half dismissal of...",
    "tag": "TRUSTED"
+  },
+  {
+   "h": "Football gossip: Matanovic, Araujo, Frimpong, Thuram, Ait-Nouri, Bellingham",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cv2dd4dz25ypo",
+   "iso": "2026-12-30T19:11:08.000Z",
+   "s": "Manchester United are set to compete with Bayern Munich to sign striker Igor Matanovic, Nottingham Forest are in talks with wingback Maxi Araujo and Borussia Dortmund are interested in signing Jeremie Frimpong on loan from Liverpool.",
+   "tag": "TRUSTED"
   }
  ],
  "inj": [
@@ -211,8 +211,7 @@
    "h": "Arne Slot press conference: Every word on Arsenal 0-0 Liverpool, Conor Bradley injury and more",
    "src": "Premier League",
    "url": "https://www.premierleague.com/ar/news/4536449/arne-slot-press-conference-every-word-on-arsenal-0-0-liverpool-conor-bradley-injury-and-more",
-   "iso": "2026-12-29T20:44:23.000Z",
-   "s": "Read every word from Arne Slot’s press conference after Liverpool drew 0-0 with Arsenal at Emirates Stadium."
+   "iso": "2026-12-29T20:44:23.000Z"
   },
   {
    "h": "Andoni Iraola press conference: Fitness update and requirements at Aston Villa",

@@ -1,13 +1,34 @@
 {
- "updated": "2026-12-31T08:07:41.827Z",
+ "updated": "2026-12-31T09:17:05.447Z",
  "errors": [],
  "news": [
   {
-   "h": "Andoni Iraola's post-Aston Villa press conference",
+   "h": "Liverpool star chooses next club ahead of January window despite Iraola future hint",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/liverpool-chiesa-january-transfer-roma-iraola-future-hint",
+   "iso": "2026-12-31T09:13:33.000Z",
+   "s": "🤔Will Federico Chiesa still leave Liverpool after his goal on Wednesday?"
+  },
+  {
+   "h": "'The Reaction' podcast: Hear from Iraola, Chiesa and Koumas after Aston Villa 2-5 Liverpool",
    "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/video/untitled-entry-2026-12-30-at-23-34-39",
-   "iso": "2026-12-31T02:57:01.000Z",
-   "s": "Andoni Iraola speaks with the media following Liverpool's 5-2 victory over Aston Villa in the Premier League."
+   "url": "https://www.liverpoolfc.com/news/the-reaction-podcast-hear-from-iraola-chiesa-and-koumas-after-aston-villa-2-5-liverpool",
+   "iso": "2026-12-31T08:53:55.000Z",
+   "s": "Listen to interviews and analysis from Liverpool's 5-2 victory against Aston Villa in our official post-match podcast."
+  },
+  {
+   "h": "Liverpool transfer rumours: Frimpong, Mac Allister",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.com/sport/football/articles/crlyywx8v0nyo?xtor",
+   "iso": "2026-12-31T08:02:15.000Z",
+   "s": "BBC Homepage Skip to content Accessibility Help Your account Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live More menu More menu Search BBC Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live Close menu BBC Sport Menu Home Football Cricket Formula 1 Rugby U Tennis Golf Cycling Athletics More A-Z Sports American Football Athletics Basketball..."
+  },
+  {
+   "h": "Who was Liverpool's Player of the Match against Aston Villa?",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/who-was-liverpool-player-of-the-match-aston-villa-premier-league",
+   "iso": "2026-12-31T05:29:32.000Z",
+   "s": "Trey Nyoni was voted Player of the Match in Liverpool's 5-2 win over Aston Villa."
   },
   {
    "h": "Andoni Iraola press conference | Villa an 'important' win, Chiesa impact, confidence and more",
@@ -15,13 +36,6 @@
    "url": "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-aston-villa-2-5-liverpool-premier-league",
    "iso": "2026-12-31T01:22:57.000Z",
    "s": "Andoni Iraola praised an 'important' and 'pleasing' victory for Liverpool away at Aston Villa in the Premier League."
-  },
-  {
-   "h": "Who was Liverpool's Player of the Match against Aston Villa?",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/who-was-liverpool-player-of-the-match-aston-villa-premier-league",
-   "iso": "2026-12-31T01:22:57.000Z",
-   "s": "Trey Nyoni was voted Player of the Match in Liverpool's 5-2 win over Aston Villa."
   },
   {
    "h": "Liverpool make Premier League history with comeback win at Aston Villa",
@@ -45,11 +59,25 @@
    "s": "Liverpool produced an impressive and emphatic 5-2 comeback victory over 10-man Aston Villa in the Premier League."
   },
   {
+   "h": "Time for Liverpool to bench Schrodinger’s striker and the star who makes them worse…",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/mailbox-liverpool-isak-szoboszlai-arsenal-man-utd-man-city",
+   "iso": "2026-12-31T00:50:00.000Z",
+   "s": "Liverpool&#039;s five-goal win over Aston Villa isn&#039;t fooling anyone, while the Mailbox ponders how Man City can spend all that dirty money but still end up worse..."
+  },
+  {
    "h": "Team news: Confirmed Liverpool line-up v Aston Villa",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-aston-villa",
    "iso": "2026-12-31T00:24:18.000Z",
    "s": "Bradley Barcola returns to start for Liverpool at Aston Villa tonight."
+  },
+  {
+   "h": "Premier League reaction: Arsenal stretch lead at top; Liverpool fight back to beat Villa",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/live/c98rrkr4p24xt",
+   "iso": "2026-12-31T00:06:00.000Z",
+   "s": "All the reaction to the Premier League matches on Wednesday as Arsenal extend their lead at the top of the table to six points while Liverpool come back to beat Aston Villa."
   },
   {
    "h": "Gossip: Dortmund consider Frimpong loan",
@@ -59,46 +87,18 @@
    "s": "BBC Homepage Skip to content Accessibility Help Your account Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds More menu More menu Search BBC Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds Close menu BBC Sport Menu Home Football Cricket Formula 1 Rugby U Tennis Golf Cycling Athletics More A-Z Sports American Football Athletics Basketball Boxing..."
   },
   {
+   "h": "Aston Villa 2-5 Liverpool: What Iraola said",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm155vgwzky1o",
+   "iso": "2026-12-31T00:02:00.000Z",
+   "s": "BBC Homepage Skip to content Accessibility Help Your account Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds More menu More menu Search BBC Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds Close menu BBC Sport Menu Home Football Cricket Formula 1 Rugby U Tennis Golf Cycling Athletics More A-Z Sports American Football Athletics Basketball Boxing..."
+  },
+  {
    "h": "Video: Watch Andoni Iraola's post-Aston Villa press conference",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/watch-andoni-iraola-aston-villa-liverpool-post-match-press-conference",
    "iso": "2026-12-30T23:39:21.000Z",
    "s": "Watch Andoni Iraola speak to the media after Liverpool's 5-2 win over Aston Villa."
-  },
-  {
-   "h": "Premier League highlights: Aston Villa 2-5 Liverpool - Unai Emery post-match interview",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/videos/c3x225gggg2ro",
-   "iso": "2026-12-30T23:32:50.000Z",
-   "s": "Aston Villa manager Unai Emery bemoans the role of VAR after Tyrone Mings is sent off in the first half of their 5-2 defeat to Liverpool in the Premier League."
-  },
-  {
-   "h": "Aston Villa 2-5 Liverpool | Premier League highlights",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/premier-league-highlights/video/13628795/aston-villa-2-5-liverpool-premier-league-highlights",
-   "iso": "2026-12-30T23:05:35.000Z",
-   "s": "FREE TO WATCH: Highlights from Aston Villa’s match against Liverpool in the Premier League."
-  },
-  {
-   "h": "Aston Villa 2-5 Liverpool: Tyrone Mings' red card turns the game as Reds come from two down to score five in big win",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/13626759/aston-villa-2-5-liverpool-tyrone-mings-red-card-turns-the-game-as-reds-come-from-two-down-to-score-five-in-big-win",
-   "iso": "2026-12-30T23:01:00.000Z",
-   "s": "Report and free match highlights as Liverpool beat Aston Villa 5-2 at Villa Park having been two goals down prior to Tyrone Mings red card; Trey Nyoni, Alexis Mac Allister, Federico Chiesa, Lewis Koumas and Florian Wirtz scored to end Villas 13-game unbeaten run"
-  },
-  {
-   "h": "Aston Villa vs Liverpool: Florian Wirtz scores Reds' fifth at Villa Park!",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/video/13628769/goal-f-wirtz-89-aston-villa-2-5-liverpool",
-   "iso": "2026-12-30T22:18:54.000Z",
-   "s": "Florian Wirtz scores Liverpools fifth in their Premier League clash with Aston Villa at Villa Park."
-  },
-  {
-   "h": "Aston Villa vs Liverpool: Federico Chiesa scores to put Reds ahead for first time in match!",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/video/13628749/goal-f-chiesa-71-aston-villa-2-3-liverpool",
-   "iso": "2026-12-30T21:59:37.000Z",
-   "s": "Federico Chiesa scores to put Liverpool ahead in their Premier League clash with Aston Villa."
   }
  ],
  "gossip": [
@@ -106,8 +106,24 @@
    "h": "Aston Villa 2-5 Liverpool: Tyrone Mings' red card turns the game as Reds come from two down to score five in big win",
    "src": "Sky Sports",
    "url": "https://www.skysports.com/football/news/13626759/aston-villa-2-5-liverpool-tyrone-mings-red-card-turns-the-game-as-reds-come-from-two-down-to-score-five-in-big-win",
-   "iso": "2026-12-31T07:55:06.000Z",
+   "iso": "2026-12-31T09:02:00.000Z",
    "s": "Report and free match highlights as Liverpool beat Aston Villa 5-2 at Villa Park having been two goals down prior to Tyrone Mings red card; Trey Nyoni, Alexis Mac Allister, Federico Chiesa, Lewis Koumas and Florian Wirtz scored to end Villas 13-game unbeaten run",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "Liverpool star chooses next club ahead of January window despite Iraola future hint",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/liverpool-chiesa-january-transfer-roma-iraola-future-hint",
+   "iso": "2026-12-31T01:10:00.000Z",
+   "s": "The report adds: ‘He asked the English club to leave in January, his agent Ramadani has returned to exploring the market, particularly those seeking wingers, and Roma, when contacted, has not closed…",
+   "tag": "RUMOUR"
+  },
+  {
+   "h": "Liverpool: Reds' comeback at Villa can be Iraola's sliding doors moment",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo",
+   "iso": "2026-12-31T00:58:09.000Z",
+   "s": "Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over their persistent flaws.",
    "tag": "TRUSTED"
   },
   {
@@ -116,6 +132,38 @@
    "url": "https://www.bbc.co.uk/sport/football/articles/crlyywx8v0nyo",
    "iso": "2026-12-31T00:02:00.000Z",
    "s": "BBC Homepage Skip to content Accessibility Help Your account Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds More menu More menu Search BBC Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds Close menu BBC Sport Menu Home Football Cricket Formula 1 Rugby U Tennis Golf Cycling Athletics More A-Z Sports American Football Athletics Basketball Boxing...",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "Match of the Day analysis: How Alisson and Trey Nyoni inspired Liverpool's comeback win over Aston Villa",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cq999pnzr3r7o",
+   "iso": "2026-12-30T23:59:26.000Z",
+   "s": "Match of the Day pundits Joe Hart and Stephen Warnock praise Alisson's \"never give up\" mentality and Trey Nyoni's ability to \"learn on the job\" as the duo inspire Liverpool to come from two goals down to beat Aston Villa 5-2 at Villa Park in the Premier League.",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "Premier League: Aston Villa 2-5 Liverpool - Andoni Iraola post match interview",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/videos/c6y88933j152o",
+   "iso": "2026-12-30T23:36:59.000Z",
+   "s": "Liverpool head coach Andoni Iraola post match reaction to his sides stunning come back win against Aston Villa scoring five second half goals.",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "Premier League highlights: Aston Villa 2-5 Liverpool - Unai Emery post-match interview",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/videos/c3x225gggg2ro",
+   "iso": "2026-12-30T23:32:50.000Z",
+   "s": "Aston Villa manager Unai Emery bemoans the role of VAR after Tyrone Mings is sent off in the first half of their 5-2 defeat to Liverpool in the Premier League.",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "Premier League highlights: Aston Villa 2-5 Liverpool",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cxlyldde3g24o",
+   "iso": "2026-12-30T23:10:31.000Z",
+   "s": "Liverpool come from 2-0 down to beat Aston Villa 5-2 after Tyrone Mings is sent off in the first half.",
    "tag": "TRUSTED"
   },
   {
@@ -135,11 +183,11 @@
    "tag": "TRUSTED"
   },
   {
-   "h": "Aston Villa vs Liverpool: Florian Wirtz scores Reds' fifth at Villa Park!",
+   "h": "Aston Villa vs Liverpool: Lewis Koumas scores first Premier League goal to give Reds their fourth!",
    "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/video/13628769/goal-f-wirtz-89-aston-villa-2-5-liverpool",
-   "iso": "2026-12-30T22:18:54.000Z",
-   "s": "Florian Wirtz scores Liverpools fifth in their Premier League clash with Aston Villa at Villa Park.",
+   "url": "https://www.skysports.com/football/video/13628768/goal-l-koumas-87-aston-villa-2-4-liverpool",
+   "iso": "2026-12-30T22:16:24.000Z",
+   "s": "Lewis Koumas scores his first Premier League goal to give Liverpool their fourth in their Premier League clash with Aston Villa.",
    "tag": "TRUSTED"
   },
   {
@@ -149,54 +197,6 @@
    "iso": "2026-12-30T21:59:37.000Z",
    "s": "Federico Chiesa scores to put Liverpool ahead in their Premier League clash with Aston Villa.",
    "tag": "TRUSTED"
-  },
-  {
-   "h": "Aston Villa 2-2 Liverpool: Alexis Mac Allister brings Liverpool level",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/video/13628745/goal-a-mac-allister-62-aston-villa-2-2-liverpool",
-   "iso": "2026-12-30T21:55:24.000Z",
-   "s": "Liverpool midfielder Alexis Mac Allister equalises to make it all-square against Aston Villa.",
-   "tag": "TRUSTED"
-  },
-  {
-   "h": "Aston Villa vs Liverpool: John McGinn scores penalty to make it two for Villa",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/video/13628702/goal-j-mcginn-26-pen-aston-villa-2-0-liverpool",
-   "iso": "2026-12-30T20:53:15.000Z",
-   "s": "John McGinn scored a penalty to make it 2-0 to Aston Villa in their Premier League clash with Liverpool.",
-   "tag": "TRUSTED"
-  },
-  {
-   "h": "Federico Chiesa provides 'energy' for Liverpool's historic comeback win at Villa",
-   "src": "ESPN UK",
-   "url": "https://www.espn.co.uk/football/story/_/id/50924166/liverpool-aston-villa-federico-chiesa-andoni-iraola",
-   "iso": "2026-12-30T16:06:00.000Z",
-   "s": "Head coach Andoni Iraola has heaped praise on forward Federico Chiesa after his goal helped Liverpool come from 2-0 down at Aston Villa to win 5-2.",
-   "tag": "TRUSTED"
-  },
-  {
-   "h": "Aston Villa vs Liverpool prediction: Take a shot on Szoboszlai in score draw",
-   "src": "Football365",
-   "url": "https://www.football365.com/match-preview/aston-villa-vs-liverpool-prediction-take-a-shot-on-szoboszlai-in-score-draw",
-   "iso": "2026-12-30T16:02:21.000Z",
-   "s": "All the team news and predictions ahead of the Premier League clash between Aston Villa and Liverpool.",
-   "tag": "RUMOUR"
-  },
-  {
-   "h": "Liverpool 'finalising' January deal for Ligue 1 striker after Ekitike blow as two expected to leave Anfield",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-finalising-january-deal-ligue-1-striker-two-expected-leave-anfield",
-   "iso": "2026-12-30T15:53:18.000Z",
-   "s": "Liverpool are closing in on a deal for a Ligue 1 striker as Isak struggles for form while Ekitike&#039;s return date remains a mystery. 👀",
-   "tag": "RUMOUR"
-  },
-  {
-   "h": "Unai Emery makes bold Liverpool Premier League title claim ahead of Aston Villa clash",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/unai-emery-bold-liverpool-premier-league-title-claim-aston-villa-clash",
-   "iso": "2026-12-30T15:45:37.000Z",
-   "s": "Unai Emery claims Liverpool are a &#039;favourite&#039; for the Premier League title... 👀",
-   "tag": "RUMOUR"
   }
  ],
  "inj": [
@@ -206,13 +206,6 @@
    "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-aston-villa",
    "iso": "2026-12-31T00:24:18.000Z",
    "s": "Bradley Barcola returns to start for Liverpool at Aston Villa tonight."
-  },
-  {
-   "h": "Slick Liverpool fight back to thrash 10-man Villa",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/live/cqx22nk38rdxt",
-   "iso": "2026-12-30T14:17:00.000Z",
-   "s": "Liverpool launched a stunning comeback to hit five goals at 10-man Aston Villa as Andoni Iraola's side recovered from going 2-0 down to claim an astonishing victory. Pau Torres' first goal in more…"
   },
   {
    "h": "Arne Slot press conference: Every word on Arsenal 0-0 Liverpool, Conor Bradley injury and more",

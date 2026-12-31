@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:05:03.137Z",
+ "updated": "2026-12-31T23:05:10.952Z",
  "errors": [],
  "news": [
   {
@@ -59,6 +59,13 @@
    "s": "Listen to interviews and analysis from Liverpool's 5-2 victory against Aston Villa in our official post-match podcast."
   },
   {
+   "h": "Aston Villa launch appeal against Tyrone Mings’ red card in Liverpool game",
+   "src": "The Guardian",
+   "url": "https://www.theguardian.com/football/2026/dec/31/aston-villa-appeal-tyrone-mings-red-card-liverpool-premier-league",
+   "iso": "2026-12-31T12:34:00.000Z",
+   "s": "Aston Villa have appealed to the Football Association against Tyrone Mings’s red card that triggered Liverpool’s 5-2 comeback victory on Wednesday. The referee, Andy Madley, deemed Mings’s first-half tackle on Alexis Mac Allister serious foul play."
+  },
+  {
    "h": "Time for Liverpool to bench Schrodinger’s striker and the star who makes them worse…",
    "src": "Football365",
    "url": "https://www.football365.com/news/mailbox-liverpool-isak-szoboszlai-arsenal-man-utd-man-city",
@@ -92,13 +99,6 @@
    "url": "https://www.liverpoolfc.com/news/giovanni-leoni-makes-premier-league-debut-for-liverpool",
    "iso": "2026-12-31T10:47:16.000Z",
    "s": "Giovanni Leoni made his Premier League debut for Liverpool on Wednesday night."
-  },
-  {
-   "h": "Aston Villa launch appeal against Tyrone Mings’s red card in Liverpool game",
-   "src": "The Guardian",
-   "url": "https://www.theguardian.com/football/2026/dec/31/aston-villa-appeal-tyrone-mings-red-card-liverpool-premier-league",
-   "iso": "2026-12-31T09:09:00.000Z",
-   "s": "Aston Villa have appealed to the Football Association against Tyrone Mings’s red card that triggered Liverpool’s 5-2 comeback victory on Wednesday. The referee, Andy Madley, deemed Mings’s first-half tackle on Alexis Mac Allister serious foul play."
   }
  ],
  "gossip": [
@@ -106,7 +106,7 @@
    "h": "Aston Villa 2-5 Liverpool: Tyrone Mings' red card turns the game as Reds come from two down to score five in big win",
    "src": "Sky Sports",
    "url": "https://www.skysports.com/football/news/13626759/aston-villa-2-5-liverpool-tyrone-mings-red-card-turns-the-game-as-reds-come-from-two-down-to-score-five-in-big-win",
-   "iso": "2026-12-31T21:02:00.000Z",
+   "iso": "2026-12-31T23:02:22.000Z",
    "s": "Report and free match highlights as Liverpool beat Aston Villa 5-2 at Villa Park having been two goals down prior to Tyrone Mings red card; Trey Nyoni, Alexis Mac Allister, Federico Chiesa, Lewis Koumas and Florian Wirtz scored to end Villas 13-game unbeaten run",
    "tag": "TRUSTED"
   },
@@ -167,6 +167,14 @@
    "tag": "TRUSTED"
   },
   {
+   "h": "Fabrizio Romano rules out potential Liverpool January signing",
+   "src": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/soccer/articles/fabrizio-romano-rules-potential-liverpool-125000559.html",
+   "iso": "2026-12-31T04:51:00.000Z",
+   "s": "Liverpool Transfer Interest in Alvaro Carreras Faces January RoadblockLiverpool’s search for left-back cover has generated fresh discussion around Alvaro Carreras, but the current indication is that...",
+   "tag": "TRUSTED"
+  },
+  {
    "h": "Romano confirms Liverpool in ‘active talks’ to sign Lamine Camara — who’s at risk?",
    "src": "Rousing The Kop",
    "url": "https://www.rousingthekop.com/2026/12/31/romano-confirms-liverpool-in-active-talks-to-sign-lamine-camara-whos-at-risk/",
@@ -189,14 +197,6 @@
    "iso": "2026-12-31T03:43:00.000Z",
    "s": "Liverpool recovered from 2-0 down to win 5-2 at Aston Villa to end hosts 13-game unbeaten run; the Reds were helped by Tyrone Mings red card after a VAR review; despite the victory, Sky Sports Jamie Carragher says he is sill concerned by his former side after a disjointed first half",
    "tag": "TRUSTED"
-  },
-  {
-   "h": "Liverpool star chooses next club ahead of January window despite Iraola future hint",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-chiesa-january-transfer-roma-iraola-future-hint",
-   "iso": "2026-12-31T01:10:00.000Z",
-   "s": "The report adds: ‘He asked the English club to leave in January, his agent Ramadani has returned to exploring the market, particularly those seeking wingers, and Roma, when contacted, has not closed…",
-   "tag": "RUMOUR"
   }
  ],
  "inj": [
@@ -208,17 +208,18 @@
    "s": "Everything you need to know ahead of tonight's encounter at Villa Park"
   },
   {
-   "h": "Highlights: Aston Villa 2-5 Liverpool | Five-star Reds comeback against 10-men Villa!",
-   "src": "Premier League",
-   "url": "https://www.premierleague.com/en/news/4814379/highlights-aston-villa-2-5-liverpool-five-star-reds-comeback-against-10-men-villa",
-   "iso": "2026-12-31T02:02:54.000Z"
-  },
-  {
    "h": "Team news: Confirmed Liverpool line-up v Aston Villa",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-aston-villa",
    "iso": "2026-12-30T19:02:10.000Z",
    "s": "Bradley Barcola returns to start for Liverpool at Aston Villa tonight."
+  },
+  {
+   "h": "Slick Liverpool fight back to thrash 10-man Villa",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/live/cqx22nk38rdxt",
+   "iso": "2026-12-30T14:17:00.000Z",
+   "s": "Liverpool launched a stunning comeback to hit five goals at 10-man Aston Villa as Andoni Iraola's side recovered from going 2-0 down to claim an astonishing victory. Pau Torres' first goal in more…"
   },
   {
    "h": "Arne Slot press conference: Every word on Arsenal 0-0 Liverpool, Conor Bradley injury and more",

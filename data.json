@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:38:16.108Z",
+ "updated": "2027-01-01T19:40:47.430Z",
  "errors": [],
  "news": [
   {
@@ -15,13 +15,6 @@
    "url": "https://www.liverpoolfc.com/news/in-full-virgil-van-dijk-liverpool-v-coventry-city-programme-notes",
    "iso": "2027-01-01T16:03:54.000Z",
    "s": "Read Virgil van Dijk’s notes for the Liverpool v Coventry City matchday programme in full."
-  },
-  {
-   "h": "Liverpool in talks to sign £45m Chelsea target with transfer decision revealed",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/liverpool-in-talks-to-sign-gbp45m-chelsea-target-with-transfer-decision-revealed",
-   "iso": "2027-01-01T14:55:06.000Z",
-   "s": "Liverpool are in talks with the representatives of Monaco midfielder Lamine Camara who now favours a move to Anfield instead of Chelsea."
   },
   {
    "h": "LFC injury update: News on Barcola, Gakpo, Munoz, Van Dijk and more",
@@ -94,11 +87,18 @@
    "s": "Andoni Iraola has revealed forward Federico Chiesa could still leave Liverpool despite his match-winning cameo against Aston Villa."
   },
   {
-   "h": "Leeds United / Liverpool - U18 Premier League North - Thorp Arch, undefined",
+   "h": "Time for Liverpool to bench Schrodinger’s striker and the star who makes them worse…",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/mailbox-liverpool-isak-szoboszlai-arsenal-man-utd-man-city",
+   "iso": "2027-01-01T03:26:08.000Z",
+   "s": "Liverpool&#039;s five-goal win over Aston Villa isn&#039;t fooling anyone, while the Mailbox ponders how Man City can spend all that dirty money but still end up worse..."
+  },
+  {
+   "h": "Compilation: Every Liverpool goal in 2026",
    "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/kr/matches/under-18s/leeds-united-u18-v-liverpool-u18-english-u18-premier-league-20270109",
-   "iso": "2027-01-01T02:57:29.000Z",
-   "s": "Join us in our match centre for this U18 Premier League North match between Leeds United and Liverpool at Thorp Arch in"
+   "url": "https://www.liverpoolfc.com/video/compilation-every-liverpool-goal-in-2026",
+   "iso": "2027-01-01T02:16:32.000Z",
+   "s": "Watch all 111 goals scored by Liverpool's first team in 2026 including brilliant strikes from Mohamed Salah, Hugo Ekitike, Dominik Szoboszlai and more! 🔴 Get closer to LFC with All Red Video! Spoiler-free full match replays on demand, exclusive interviews, live audio and much more available now with a 14 day free trial. - Full details can be found at video.liverpoolfc.com - Ts&Cs apply 👉 You can also watch even..."
   }
  ],
  "gossip": [
@@ -133,6 +133,14 @@
    "iso": "2027-01-01T05:04:58.000Z",
    "s": "Report and free match highlights as Liverpool beat Aston Villa 5-2 at Villa Park having been two goals down prior to Tyrone Mings red card; Trey Nyoni, Alexis Mac Allister, Federico Chiesa, Lewis Koumas and Florian Wirtz scored to end Villas 13-game unbeaten run",
    "tag": "TRUSTED"
+  },
+  {
+   "h": "Time for Liverpool to bench Schrodinger’s striker and the star who makes them worse…",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/mailbox-liverpool-isak-szoboszlai-arsenal-man-utd-man-city",
+   "iso": "2027-01-01T03:26:08.000Z",
+   "s": "Liverpool&#039;s five-goal win over Aston Villa isn&#039;t fooling anyone, while the Mailbox ponders how Man City can spend all that dirty money but still end up worse...",
+   "tag": "RUMOUR"
   },
   {
    "h": "Liverpool: Fabrizio Romano drops bombshell on Virgil van Dijk future",
@@ -189,14 +197,6 @@
    "iso": "2026-12-31T11:09:51.000Z",
    "s": "Fabrizio Romano has confirmed that Liverpool are in talks with Monaco and Lamine Camara over a transfer in 2027.",
    "tag": "TRUSTED"
-  },
-  {
-   "h": "Liverpool star chooses next club ahead of January window despite Iraola future hint",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-chiesa-january-transfer-roma-iraola-future-hint",
-   "iso": "2026-12-31T09:13:20.000Z",
-   "s": "🤔Will Federico Chiesa still leave Liverpool after his goal on Wednesday?",
-   "tag": "RUMOUR"
   }
  ],
  "inj": [

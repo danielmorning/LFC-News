@@ -1,12 +1,12 @@
 {
- "updated": "2027-01-01T21:30:08.833Z",
+ "updated": "2027-01-01T22:08:44.132Z",
  "errors": [],
  "news": [
   {
    "h": "Liverpool / Coventry City - Premier League - Anfield, Liverpool",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/matches/mens-team/liverpool-v-coventry-city-english-premier-league-20270102",
-   "iso": "2027-01-01T16:32:32.000Z",
+   "iso": "2027-01-01T19:27:08.000Z",
    "s": "Join us in our match centre for this Premier League match between Liverpool and Coventry City at Anfield in Liverpool"
   },
   {
@@ -38,6 +38,13 @@
    "s": "Watch Andoni Iraola's press conference before Liverpool's Premier League meeting with Coventry City."
   },
   {
+   "h": "Manchester City / Liverpool - Premier League 2 - City Football Academy, undefined",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/en-us/matches/academy/manchester-city-u21-v-liverpool-u21-english-premier-league-2-20270111",
+   "iso": "2027-01-01T12:40:25.000Z",
+   "s": "Join us in our match centre for this Premier League 2 match between Manchester City and Liverpool at City Football Academy in"
+  },
+  {
    "h": "Fantasy Premier League: How Dominik Szoboszlai's versatility is proving key",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/fantasy-premier-league-dominik-szoboszlai-versatility-proving-key",
@@ -66,6 +73,13 @@
    "s": "Latest Liverpool news, transfer news, fixtures, results and features from Football365."
   },
   {
+   "h": "Liverpool / Manchester United - Premier League 2 - Kirkby Academy, undefined",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/en-us/matches/academy/liverpool-u21-v-manchester-united-u21-english-premier-league-2-20270206",
+   "iso": "2027-01-01T08:40:12.000Z",
+   "s": "Join us in our match centre for this Premier League 2 match between Liverpool and Manchester United at Kirkby Academy in"
+  },
+  {
    "h": "Liverpool reach decision on selling Jeremie Frimpong to Borussia Dortmund in January",
    "src": "Football365",
    "url": "https://www.football365.com/news/liverpool-will-not-jeremie-frimpong-to-borussia-dortmund-in-january",
@@ -80,25 +94,11 @@
    "s": "Andoni Iraola has revealed forward Federico Chiesa could still leave Liverpool despite his match-winning cameo against Aston Villa."
   },
   {
-   "h": "Time for Liverpool to bench Schrodinger’s striker and the star who makes them worse…",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/mailbox-liverpool-isak-szoboszlai-arsenal-man-utd-man-city",
-   "iso": "2027-01-01T03:26:08.000Z",
-   "s": "Liverpool&#039;s five-goal win over Aston Villa isn&#039;t fooling anyone, while the Mailbox ponders how Man City can spend all that dirty money but still end up worse..."
-  },
-  {
    "h": "Leeds United / Liverpool - U18 Premier League North - Thorp Arch, undefined",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/kr/matches/under-18s/leeds-united-u18-v-liverpool-u18-english-u18-premier-league-20270109",
    "iso": "2027-01-01T02:57:29.000Z",
    "s": "Join us in our match centre for this U18 Premier League North match between Leeds United and Liverpool at Thorp Arch in"
-  },
-  {
-   "h": "Compilation: Every Liverpool goal in 2026",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/video/compilation-every-liverpool-goal-in-2026",
-   "iso": "2027-01-01T02:16:32.000Z",
-   "s": "Watch all 111 goals scored by Liverpool's first team in 2026 including brilliant strikes from Mohamed Salah, Hugo Ekitike, Dominik Szoboszlai and more! 🔴 Get closer to LFC with All Red Video! Spoiler-free full match replays on demand, exclusive interviews, live audio and much more available now with a 14 day free trial. - Full details can be found at video.liverpoolfc.com - Ts&Cs apply 👉 You can also watch even..."
   }
  ],
  "gossip": [
@@ -135,14 +135,6 @@
    "tag": "TRUSTED"
   },
   {
-   "h": "Time for Liverpool to bench Schrodinger’s striker and the star who makes them worse…",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/mailbox-liverpool-isak-szoboszlai-arsenal-man-utd-man-city",
-   "iso": "2027-01-01T03:26:08.000Z",
-   "s": "Liverpool&#039;s five-goal win over Aston Villa isn&#039;t fooling anyone, while the Mailbox ponders how Man City can spend all that dirty money but still end up worse...",
-   "tag": "RUMOUR"
-  },
-  {
    "h": "Liverpool: Fabrizio Romano drops bombshell on Virgil van Dijk future",
    "src": "TEAMtalk",
    "url": "https://www.teamtalk.com/liverpool/fabrizio-romano-drops-bombshell-virgil-van-dijk-future",
@@ -167,14 +159,6 @@
    "tag": "TRUSTED"
   },
   {
-   "h": "Liverpool come from behind to win at Aston Villa, but Jamie Carragher still concerned about Andoni Iraola's side",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/13628842/liverpool-come-from-behind-to-win-at-aston-villa-but-jamie-carragher-still-concerned-about-andoni-iraolas-side",
-   "iso": "2026-12-31T21:28:16.000Z",
-   "s": "Liverpool recovered from 2-0 down to win 5-2 at Aston Villa to end hosts 13-game unbeaten run; the Reds were helped by Tyrone Mings red card after a VAR review; despite the victory, Sky Sports Jamie Carragher says he is sill concerned by his former side after a disjointed first half",
-   "tag": "TRUSTED"
-  },
-  {
    "h": "Fabrizio Romano: Liverpool in direct talks over huge signing",
    "src": "Yahoo Sports",
    "url": "https://sports.yahoo.com/soccer/articles/fabrizio-romano-liverpool-direct-talks-165000644.html",
@@ -191,12 +175,28 @@
    "tag": "RUMOUR"
   },
   {
+   "h": "Liverpool merciless after Mings red and Arsenal end 2026 on top | Football Weekly Extra – video",
+   "src": "The Guardian",
+   "url": "https://www.theguardian.com/football/video/2026/dec/31/liverpool-merciless-after-mings-red-and-arsenal-end-2026-on-top-football-weekly-extra-video",
+   "iso": "2026-12-31T12:05:00.000Z",
+   "s": "!Image 2: Max Rushden is joined by Barry Glendenning, Lucy Ward and Seb Hutchinson to discuss the last action of 2026",
+   "tag": "TRUSTED"
+  },
+  {
    "h": "‘Concrete’ – Fabrizio Romano confirms Liverpool are in talks to sign midfielder",
    "src": "Read Liverpool",
    "url": "https://readliverpoolfc.com/news/concrete-fabrizio-romano-confirms-liverpool-are-in-talks-to-sign-midfielder/",
    "iso": "2026-12-31T11:09:51.000Z",
    "s": "Fabrizio Romano has confirmed that Liverpool are in talks with Monaco and Lamine Camara over a transfer in 2027.",
    "tag": "TRUSTED"
+  },
+  {
+   "h": "Liverpool star chooses next club ahead of January window despite Iraola future hint",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/liverpool-chiesa-january-transfer-roma-iraola-future-hint",
+   "iso": "2026-12-31T09:13:20.000Z",
+   "s": "🤔Will Federico Chiesa still leave Liverpool after his goal on Wednesday?",
+   "tag": "RUMOUR"
   }
  ],
  "inj": [
@@ -215,17 +215,18 @@
    "s": "Everything you need to know ahead of tonight's encounter at Villa Park"
   },
   {
-   "h": "Highlights: Aston Villa 2-5 Liverpool | Five-star Reds comeback against 10-men Villa!",
-   "src": "Premier League",
-   "url": "https://www.premierleague.com/en/news/4814379/highlights-aston-villa-2-5-liverpool-five-star-reds-comeback-against-10-men-villa",
-   "iso": "2026-12-31T02:02:54.000Z"
-  },
-  {
    "h": "Liverpool's injury list, suspensions and availability",
    "src": "Premier League",
    "url": "https://www.premierleague.com/ar/news/4616968/liverpools-injury-list-suspensions-and-availability",
    "iso": "2026-12-30T23:44:41.000Z",
    "s": "Read the latest information on injuries, suspensions and availability in the Liverpool men's squad."
+  },
+  {
+   "h": "Team news: Confirmed Liverpool line-up v Aston Villa",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-aston-villa",
+   "iso": "2026-12-30T19:02:10.000Z",
+   "s": "Bradley Barcola returns to start for Liverpool at Aston Villa tonight."
   }
  ],
  "fix": [
@@ -319,6 +320,15 @@
    "pts": 34
   },
   {
+   "team": "Leeds",
+   "p": 19,
+   "w": 9,
+   "d": 6,
+   "l": 4,
+   "gd": 15,
+   "pts": 33
+  },
+  {
    "team": "Liverpool",
    "p": 18,
    "w": 9,
@@ -326,15 +336,6 @@
    "l": 3,
    "gd": 10,
    "pts": 33
-  },
-  {
-   "team": "Leeds",
-   "p": 18,
-   "w": 8,
-   "d": 6,
-   "l": 4,
-   "gd": 13,
-   "pts": 30
   },
   {
    "team": "Brentford",
@@ -410,11 +411,11 @@
   },
   {
    "team": "Everton",
-   "p": 18,
+   "p": 19,
    "w": 4,
    "d": 7,
-   "l": 7,
-   "gd": -7,
+   "l": 8,
+   "gd": -9,
    "pts": 19
   },
   {

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:05:10.952Z",
+ "updated": "2027-01-01T00:00:21.680Z",
  "errors": [],
  "news": [
   {
@@ -8,6 +8,13 @@
    "url": "https://www.liverpoolfc.com/matches/mens-team/liverpool-v-coventry-city-english-premier-league-20270102",
    "iso": "2026-12-31T20:07:52.000Z",
    "s": "Join us in our match centre for this Premier League match between Liverpool and Coventry City at Anfield in Liverpool"
+  },
+  {
+   "h": "Liverpool: Romano reveals Camara 'concrete' update as decision reached amid transfer agreement",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/liverpool-romano-camara-concrete-update-decision-reached-agreement-2027-transfer",
+   "iso": "2026-12-31T17:34:22.000Z",
+   "s": "Fabrizio Romano confirms Lamine Camara to Liverpool is ON for 2027... 👀"
   },
   {
    "h": "Compilation: Watch all 111 goals Liverpool scored in 2026",
@@ -92,13 +99,6 @@
    "url": "https://www.liverpoolfc.com/news/liverpool-make-premier-league-history-comeback-win-aston-villa",
    "iso": "2026-12-31T10:47:16.000Z",
    "s": "Liverpool set a new Premier League record on Wednesday night."
-  },
-  {
-   "h": "Giovanni Leoni makes Premier League debut for Liverpool",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/giovanni-leoni-makes-premier-league-debut-for-liverpool",
-   "iso": "2026-12-31T10:47:16.000Z",
-   "s": "Giovanni Leoni made his Premier League debut for Liverpool on Wednesday night."
   }
  ],
  "gossip": [
@@ -135,19 +135,11 @@
    "tag": "TRUSTED"
   },
   {
-   "h": "Fabrizio Romano: Liverpool in direct talks over huge signing",
-   "src": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/soccer/articles/fabrizio-romano-liverpool-direct-talks-165000644.html",
-   "iso": "2026-12-31T08:50:00.000Z",
-   "s": "Liverpool transfer talks step up for Lamine Camara as Monaco discussions continueLiverpool are moving quickly ahead of the January window, with Fabrizio Romano on his YouTube channel reporting that Mo...",
-   "tag": "TRUSTED"
-  },
-  {
-   "h": "Man Utd told to sign ex-Liverpool star in ‘surprise’ deal as Romano reveals chances of January transfer",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/man-utd-told-sign-ex-liverpool-star-surprise-deal-romano-chances-january-transfer",
-   "iso": "2026-12-31T07:01:00.000Z",
-   "s": "Manchester United have been told to pull off a “surprise” deal to sign ex-Liverpool star Jarell Quansah after an update by Fabrizio Romano. Quansah progressed through Liverpool’s academy, and the Reds…",
+   "h": "Man Utd told to sign ex-Liverpool star in surprise deal as Romano reveals chances of January transfer",
+   "src": "Football365 on MSN",
+   "url": "https://www.msn.com/en-gb/news/other/man-utd-told-to-sign-ex-liverpool-star-in-surprise-deal-as-romano-reveals-chances-of-january-transfer/ar-AA2kGVCs",
+   "iso": "2026-12-31T07:01:32.000Z",
+   "s": "Manchester United have been told to pull off a \"surprise\" deal to sign ex-Liverpool star Jarell Quansah after an update by Fabrizio Romano.",
    "tag": "TRUSTED"
   },
   {
@@ -197,6 +189,14 @@
    "iso": "2026-12-31T03:43:00.000Z",
    "s": "Liverpool recovered from 2-0 down to win 5-2 at Aston Villa to end hosts 13-game unbeaten run; the Reds were helped by Tyrone Mings red card after a VAR review; despite the victory, Sky Sports Jamie Carragher says he is sill concerned by his former side after a disjointed first half",
    "tag": "TRUSTED"
+  },
+  {
+   "h": "Liverpool star chooses next club ahead of January window despite Iraola future hint",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/liverpool-chiesa-january-transfer-roma-iraola-future-hint",
+   "iso": "2026-12-31T01:10:00.000Z",
+   "s": "The report adds: ‘He asked the English club to leave in January, his agent Ramadani has returned to exploring the market, particularly those seeking wingers, and Roma, when contacted, has not closed…",
+   "tag": "RUMOUR"
   }
  ],
  "inj": [
@@ -208,18 +208,10 @@
    "s": "Everything you need to know ahead of tonight's encounter at Villa Park"
   },
   {
-   "h": "Team news: Confirmed Liverpool line-up v Aston Villa",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-aston-villa",
-   "iso": "2026-12-30T19:02:10.000Z",
-   "s": "Bradley Barcola returns to start for Liverpool at Aston Villa tonight."
-  },
-  {
-   "h": "Slick Liverpool fight back to thrash 10-man Villa",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/live/cqx22nk38rdxt",
-   "iso": "2026-12-30T14:17:00.000Z",
-   "s": "Liverpool launched a stunning comeback to hit five goals at 10-man Aston Villa as Andoni Iraola's side recovered from going 2-0 down to claim an astonishing victory. Pau Torres' first goal in more…"
+   "h": "Highlights: Aston Villa 2-5 Liverpool | Five-star Reds comeback against 10-men Villa!",
+   "src": "Premier League",
+   "url": "https://www.premierleague.com/en/news/4814379/highlights-aston-villa-2-5-liverpool-five-star-reds-comeback-against-10-men-villa",
+   "iso": "2026-12-31T02:02:54.000Z"
   },
   {
    "h": "Arne Slot press conference: Every word on Arsenal 0-0 Liverpool, Conor Bradley injury and more",
@@ -227,6 +219,13 @@
    "url": "https://www.premierleague.com/ar/news/4536449/arne-slot-press-conference-every-word-on-arsenal-0-0-liverpool-conor-bradley-injury-and-more",
    "iso": "2026-12-29T20:44:23.000Z",
    "s": "Read every word from Arne Slot’s press conference after Liverpool drew 0-0 with Arsenal at Emirates Stadium."
+  },
+  {
+   "h": "Slick Liverpool fight back to thrash 10-man Villa",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/live/cqx22nk38rdxt",
+   "iso": "2026-12-29T19:01:00.000Z",
+   "s": "Liverpool launched a stunning comeback to hit five goals at 10-man Aston Villa as Andoni Iraola's side recovered from going 2-0 down to claim an astonishing victory. Pau Torres' first goal in more…"
   }
  ],
  "fix": [
@@ -991,7 +990,7 @@
   }
  ],
  "alerts": {
-  "day": "2026-12-31",
+  "day": "2027-01-01",
   "count": 0,
   "sent": [
    "res:2026-12-12T15:00:00.000ZLiverpool 0-0 Leeds United",

@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T16:40:45.924Z",
+ "updated": "2027-01-01T17:32:07.356Z",
  "errors": [],
  "news": [
   {
@@ -20,8 +20,15 @@
    "h": "LFC injury update: News on Barcola, Gakpo, Munoz, Van Dijk and more",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/lfc-injury-update-barcola-gakpo-munoz-van-dijk-more",
-   "iso": "2027-01-01T14:03:45.000Z",
+   "iso": "2027-01-01T14:08:34.000Z",
    "s": "Andoni Iraola has provided fitness updates on Bradley Barcola, Virgil van Dijk and more ahead of Liverpool’s clash with Coventry City."
+  },
+  {
+   "h": "Andoni Iraola press conference: Chiesa, transfer window and Leoni return",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-chiesa-transfer-window-and-leoni-return",
+   "iso": "2027-01-01T14:02:05.000Z",
+   "s": "Andoni Iraola discussed the January transfer window and the return to senior football for Giovanni Leoni, in his pre-match press conference."
   },
   {
    "h": "Watch Andoni Iraola's pre-Coventry City press conference",
@@ -31,13 +38,6 @@
    "s": "Watch Andoni Iraola's press conference before Liverpool's Premier League meeting with Coventry City."
   },
   {
-   "h": "Andoni Iraola press conference: Chiesa, transfer window and Leoni return",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-chiesa-transfer-window-and-leoni-return",
-   "iso": "2027-01-01T13:34:35.000Z",
-   "s": "Andoni Iraola discussed the January transfer window and the return to senior football for Giovanni Leoni, in his pre-match press conference."
-  },
-  {
    "h": "Fantasy Premier League: How Dominik Szoboszlai's versatility is proving key",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/fantasy-premier-league-dominik-szoboszlai-versatility-proving-key",
@@ -45,18 +45,18 @@
    "s": "Liverpoolfc.com has teamed up with Fantasy Football Scout to help bring you hints, tips and advice during the 2026-27 Fantasy Premier League (FPL) season."
   },
   {
-   "h": "Inside | Aston Villa 2-5 Liverpool - behind the scenes of big win to sign off 2026",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/inside-aston-villa-liverpool-behind-the-scenes-premier-league-video",
-   "iso": "2027-01-01T11:24:16.000Z",
-   "s": "Go behind the scenes of Liverpool’s victorious end to 2026 in a new episode of ‘Inside’."
-  },
-  {
    "h": "Liverpool hopes of Lamine Camara deal revealed as Monaco confirm transfer latest",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/liverpool-hopes-of-lamine-camara-deal-revealed-as-monaco-confirm-transfer-latest",
    "iso": "2027-01-01T11:24:16.000Z",
    "s": "Liverpool’s chances of signing Lamine Camara have been hit, with Monaco revealing their stance on the midfielder leaving during the January transfer window."
+  },
+  {
+   "h": "Inside | Aston Villa 2-5 Liverpool - behind the scenes of big win to sign off 2026",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/inside-aston-villa-liverpool-behind-the-scenes-premier-league-video",
+   "iso": "2027-01-01T11:24:16.000Z",
+   "s": "Go behind the scenes of Liverpool’s victorious end to 2026 in a new episode of ‘Inside’."
   },
   {
    "h": "Liverpool react as Virgil van Dijk reaches decision on future",
@@ -80,6 +80,13 @@
    "s": "Latest Liverpool news, transfer news, fixtures, results and features from Football365."
   },
   {
+   "h": "Liverpool / Manchester United - Premier League 2 - Kirkby Academy, undefined",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/kr/matches/academy/liverpool-u21-v-manchester-united-u21-english-premier-league-2-20270206",
+   "iso": "2027-01-01T06:51:56.000Z",
+   "s": "Join us in our match centre for this Premier League 2 match between Liverpool and Manchester United at Kirkby Academy in"
+  },
+  {
    "h": "Federico Chiesa could leave Liverpool despite goal - Andoni Iraola",
    "src": "ESPN UK",
    "url": "https://www.espn.co.uk/football/story/_/id/50937712/federico-chiesa-liverpool-leave",
@@ -87,18 +94,11 @@
    "s": "Andoni Iraola has revealed forward Federico Chiesa could still leave Liverpool despite his match-winning cameo against Aston Villa."
   },
   {
-   "h": "Leeds United / Liverpool - U18 Premier League North - Thorp Arch, undefined",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/kr/matches/under-18s/leeds-united-u18-v-liverpool-u18-english-u18-premier-league-20270109",
-   "iso": "2027-01-01T02:57:29.000Z",
-   "s": "Join us in our match centre for this U18 Premier League North match between Leeds United and Liverpool at Thorp Arch in"
-  },
-  {
-   "h": "Compilation: Every Liverpool goal in 2026",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/video/compilation-every-liverpool-goal-in-2026",
-   "iso": "2027-01-01T02:16:32.000Z",
-   "s": "Watch all 111 goals scored by Liverpool's first team in 2026 including brilliant strikes from Mohamed Salah, Hugo Ekitike, Dominik Szoboszlai and more! 🔴 Get closer to LFC with All Red Video! Spoiler-free full match replays on demand, exclusive interviews, live audio and much more available now with a 14 day free trial. - Full details can be found at video.liverpoolfc.com - Ts&Cs apply 👉 You can also watch even..."
+   "h": "Aston Villa 2-5 Liverpool: Tyrone Mings' red card turns the game as Reds come from two down to score five in big win",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/news/13626759/aston-villa-2-5-liverpool-tyrone-mings-red-card-turns-the-game-as-reds-come-from-two-down-to-score-five-in-big-win",
+   "iso": "2027-01-01T05:04:58.000Z",
+   "s": "Report and free match highlights as Liverpool beat Aston Villa 5-2 at Villa Park having been two goals down prior to Tyrone Mings red card; Trey Nyoni, Alexis Mac Allister, Federico Chiesa, Lewis Koumas and Florian Wirtz scored to end Villas 13-game unbeaten run"
   }
  ],
  "gossip": [
@@ -204,7 +204,7 @@
    "h": "LFC injury update: News on Barcola, Gakpo, Munoz, Van Dijk and more",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/lfc-injury-update-barcola-gakpo-munoz-van-dijk-more",
-   "iso": "2027-01-01T14:03:45.000Z",
+   "iso": "2027-01-01T14:08:34.000Z",
    "s": "Andoni Iraola has provided fitness updates on Bradley Barcola, Virgil van Dijk and more ahead of Liverpool’s clash with Coventry City."
   },
   {
@@ -215,17 +215,18 @@
    "s": "Everything you need to know ahead of tonight's encounter at Villa Park"
   },
   {
-   "h": "Highlights: Aston Villa 2-5 Liverpool | Five-star Reds comeback against 10-men Villa!",
-   "src": "Premier League",
-   "url": "https://www.premierleague.com/en/news/4814379/highlights-aston-villa-2-5-liverpool-five-star-reds-comeback-against-10-men-villa",
-   "iso": "2026-12-31T02:02:54.000Z"
-  },
-  {
    "h": "Liverpool's injury list, suspensions and availability",
    "src": "Premier League",
    "url": "https://www.premierleague.com/ar/news/4616968/liverpools-injury-list-suspensions-and-availability",
    "iso": "2026-12-30T23:44:41.000Z",
    "s": "Read the latest information on injuries, suspensions and availability in the Liverpool men's squad."
+  },
+  {
+   "h": "Team news: Confirmed Liverpool line-up v Aston Villa",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-aston-villa",
+   "iso": "2026-12-30T19:02:10.000Z",
+   "s": "Bradley Barcola returns to start for Liverpool at Aston Villa tonight."
   }
  ],
  "fix": [

@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T17:32:07.356Z",
+ "updated": "2027-01-01T18:38:16.108Z",
  "errors": [],
  "news": [
   {
@@ -15,6 +15,13 @@
    "url": "https://www.liverpoolfc.com/news/in-full-virgil-van-dijk-liverpool-v-coventry-city-programme-notes",
    "iso": "2027-01-01T16:03:54.000Z",
    "s": "Read Virgil van Dijk’s notes for the Liverpool v Coventry City matchday programme in full."
+  },
+  {
+   "h": "Liverpool in talks to sign £45m Chelsea target with transfer decision revealed",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/liverpool-in-talks-to-sign-gbp45m-chelsea-target-with-transfer-decision-revealed",
+   "iso": "2027-01-01T14:55:06.000Z",
+   "s": "Liverpool are in talks with the representatives of Monaco midfielder Lamine Camara who now favours a move to Anfield instead of Chelsea."
   },
   {
    "h": "LFC injury update: News on Barcola, Gakpo, Munoz, Van Dijk and more",
@@ -76,15 +83,8 @@
    "h": "Liverpool F.C news, transfers, fixtures and results",
    "src": "Football365",
    "url": "https://www.football365.com/liverpool",
-   "iso": "2027-01-01T07:55:12.000Z",
+   "iso": "2027-01-01T06:01:49.000Z",
    "s": "Latest Liverpool news, transfer news, fixtures, results and features from Football365."
-  },
-  {
-   "h": "Liverpool / Manchester United - Premier League 2 - Kirkby Academy, undefined",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/kr/matches/academy/liverpool-u21-v-manchester-united-u21-english-premier-league-2-20270206",
-   "iso": "2027-01-01T06:51:56.000Z",
-   "s": "Join us in our match centre for this Premier League 2 match between Liverpool and Manchester United at Kirkby Academy in"
   },
   {
    "h": "Federico Chiesa could leave Liverpool despite goal - Andoni Iraola",
@@ -94,11 +94,11 @@
    "s": "Andoni Iraola has revealed forward Federico Chiesa could still leave Liverpool despite his match-winning cameo against Aston Villa."
   },
   {
-   "h": "Aston Villa 2-5 Liverpool: Tyrone Mings' red card turns the game as Reds come from two down to score five in big win",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/13626759/aston-villa-2-5-liverpool-tyrone-mings-red-card-turns-the-game-as-reds-come-from-two-down-to-score-five-in-big-win",
-   "iso": "2027-01-01T05:04:58.000Z",
-   "s": "Report and free match highlights as Liverpool beat Aston Villa 5-2 at Villa Park having been two goals down prior to Tyrone Mings red card; Trey Nyoni, Alexis Mac Allister, Federico Chiesa, Lewis Koumas and Florian Wirtz scored to end Villas 13-game unbeaten run"
+   "h": "Leeds United / Liverpool - U18 Premier League North - Thorp Arch, undefined",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/kr/matches/under-18s/leeds-united-u18-v-liverpool-u18-english-u18-premier-league-20270109",
+   "iso": "2027-01-01T02:57:29.000Z",
+   "s": "Join us in our match centre for this U18 Premier League North match between Leeds United and Liverpool at Thorp Arch in"
   }
  ],
  "gossip": [
@@ -215,18 +215,17 @@
    "s": "Everything you need to know ahead of tonight's encounter at Villa Park"
   },
   {
+   "h": "Highlights: Aston Villa 2-5 Liverpool | Five-star Reds comeback against 10-men Villa!",
+   "src": "Premier League",
+   "url": "https://www.premierleague.com/en/news/4814379/highlights-aston-villa-2-5-liverpool-five-star-reds-comeback-against-10-men-villa",
+   "iso": "2026-12-31T02:02:54.000Z"
+  },
+  {
    "h": "Liverpool's injury list, suspensions and availability",
    "src": "Premier League",
    "url": "https://www.premierleague.com/ar/news/4616968/liverpools-injury-list-suspensions-and-availability",
    "iso": "2026-12-30T23:44:41.000Z",
    "s": "Read the latest information on injuries, suspensions and availability in the Liverpool men's squad."
-  },
-  {
-   "h": "Team news: Confirmed Liverpool line-up v Aston Villa",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-aston-villa",
-   "iso": "2026-12-30T19:02:10.000Z",
-   "s": "Bradley Barcola returns to start for Liverpool at Aston Villa tonight."
   }
  ],
  "fix": [

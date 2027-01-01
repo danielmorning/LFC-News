@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T03:18:45.997Z",
+ "updated": "2027-01-01T04:27:52.609Z",
  "errors": [],
  "news": [
   {
@@ -17,11 +17,25 @@
    "s": "Join us in our match centre for this Premier League match between Liverpool and Coventry City at Anfield in Liverpool"
   },
   {
+   "h": "Liverpool star chooses next club ahead of January window despite Iraola future hint",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/liverpool-chiesa-january-transfer-roma-iraola-future-hint",
+   "iso": "2026-12-31T15:59:45.000Z",
+   "s": "The report adds: ‘He asked the English club to leave in January, his agent Ramadani has returned to exploring the market, particularly those seeking wingers, and Roma, when contacted, has not closed…"
+  },
+  {
    "h": "Compilation: Watch all 111 goals Liverpool scored in 2026",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/compilation-watch-all-111-goals-liverpool-scored-in-2026",
    "iso": "2026-12-31T15:40:38.000Z",
    "s": "Watch every goal Liverpool scored during 2026 in our compilation video."
+  },
+  {
+   "h": "Aston Villa launch appeal against Tyrone Mings’ red card in Liverpool game",
+   "src": "The Guardian",
+   "url": "https://www.theguardian.com/football/2026/dec/31/aston-villa-appeal-tyrone-mings-red-card-liverpool-premier-league",
+   "iso": "2026-12-31T15:27:00.000Z",
+   "s": "Unai Emery was unhappy with perceived inconsistencies in refereeing after the defender was sent off for a foul on Alexis Mac Allister in the 5-2 defeat…"
   },
   {
    "h": "Florian Wirtz nominated for Premier League Player of the Matchweek",
@@ -45,13 +59,6 @@
    "s": "The officiating team for Liverpool's hosting of Coventry City in the Premier League has been confirmed."
   },
   {
-   "h": "Liverpool star chooses next club ahead of January window despite Iraola future hint",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-chiesa-january-transfer-roma-iraola-future-hint",
-   "iso": "2026-12-31T12:56:16.000Z",
-   "s": "The report adds: ‘He asked the English club to leave in January, his agent Ramadani has returned to exploring the market, particularly those seeking wingers, and Roma, when contacted, has not closed…"
-  },
-  {
    "h": "LFC Signed 26/27 Ekitike Boxed Cap",
    "src": "Liverpool FC",
    "url": "https://store.liverpoolfc.com/fr/lfc-signed-2627-ekitike-boxed-cap-2627",
@@ -64,6 +71,13 @@
    "url": "https://www.liverpoolfc.com/news/the-reaction-podcast-hear-from-iraola-chiesa-and-koumas-after-aston-villa-2-5-liverpool",
    "iso": "2026-12-31T12:51:28.000Z",
    "s": "Listen to interviews and analysis from Liverpool's 5-2 victory against Aston Villa in our official post-match podcast."
+  },
+  {
+   "h": "Time for Liverpool to bench Schrodinger’s striker and the star who makes them worse…",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/mailbox-liverpool-isak-szoboszlai-arsenal-man-utd-man-city",
+   "iso": "2026-12-31T12:17:38.000Z",
+   "s": "Liverpool&#039;s five-goal win over Aston Villa isn&#039;t fooling anyone, while the Mailbox ponders how Man City can spend all that dirty money but still end up worse..."
   },
   {
    "h": "Liverpool and Man United are closely monitoring 'modern midfielder' worth €50m",
@@ -85,20 +99,6 @@
    "url": "https://www.liverpoolfc.com/news/liverpool-make-premier-league-history-comeback-win-aston-villa",
    "iso": "2026-12-31T10:47:16.000Z",
    "s": "Liverpool set a new Premier League record on Wednesday night."
-  },
-  {
-   "h": "Giovanni Leoni makes Premier League debut for Liverpool",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/giovanni-leoni-makes-premier-league-debut-for-liverpool",
-   "iso": "2026-12-31T10:47:16.000Z",
-   "s": "Giovanni Leoni made his Premier League debut for Liverpool on Wednesday night."
-  },
-  {
-   "h": "Time for Liverpool to bench Schrodinger’s striker and the star who makes them worse…",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/mailbox-liverpool-isak-szoboszlai-arsenal-man-utd-man-city",
-   "iso": "2026-12-31T09:17:38.000Z",
-   "s": "Liverpool&#039;s five-goal win over Aston Villa isn&#039;t fooling anyone, while the Mailbox ponders how Man City can spend all that dirty money but still end up worse..."
   }
  ],
  "gossip": [
@@ -119,6 +119,14 @@
    "tag": "RUMOUR"
   },
   {
+   "h": "Time for Liverpool to bench Schrodinger’s striker and the star who makes them worse…",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/mailbox-liverpool-isak-szoboszlai-arsenal-man-utd-man-city",
+   "iso": "2026-12-31T12:17:38.000Z",
+   "s": "Liverpool&#039;s five-goal win over Aston Villa isn&#039;t fooling anyone, while the Mailbox ponders how Man City can spend all that dirty money but still end up worse...",
+   "tag": "RUMOUR"
+  },
+  {
    "h": "‘Concrete’ – Fabrizio Romano confirms Liverpool are in talks to sign midfielder",
    "src": "Read Liverpool",
    "url": "https://readliverpoolfc.com/news/concrete-fabrizio-romano-confirms-liverpool-are-in-talks-to-sign-midfielder/",
@@ -127,12 +135,12 @@
    "tag": "TRUSTED"
   },
   {
-   "h": "Time for Liverpool to bench Schrodinger’s striker and the star who makes them worse…",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/mailbox-liverpool-isak-szoboszlai-arsenal-man-utd-man-city",
-   "iso": "2026-12-31T09:17:38.000Z",
-   "s": "Liverpool&#039;s five-goal win over Aston Villa isn&#039;t fooling anyone, while the Mailbox ponders how Man City can spend all that dirty money but still end up worse...",
-   "tag": "RUMOUR"
+   "h": "Fabrizio Romano: Liverpool in direct talks over huge signing",
+   "src": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/soccer/articles/fabrizio-romano-liverpool-direct-talks-165000644.html",
+   "iso": "2026-12-31T08:50:00.000Z",
+   "s": "Liverpool transfer talks step up for Lamine Camara as Monaco discussions continueLiverpool are moving quickly ahead of the January window, with Fabrizio Romano on his YouTube channel reporting that Mo...",
+   "tag": "TRUSTED"
   },
   {
    "h": "Man Utd told to sign ex-Liverpool star in ‘surprise’ deal as Romano reveals chances of January transfer",
@@ -189,14 +197,6 @@
    "iso": "2026-12-31T03:43:00.000Z",
    "s": "Liverpool recovered from 2-0 down to win 5-2 at Aston Villa to end hosts 13-game unbeaten run; the Reds were helped by Tyrone Mings red card after a VAR review; despite the victory, Sky Sports Jamie Carragher says he is sill concerned by his former side after a disjointed first half",
    "tag": "TRUSTED"
-  },
-  {
-   "h": "Liverpool star chooses next club ahead of January window despite Iraola future hint",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-chiesa-january-transfer-roma-iraola-future-hint",
-   "iso": "2026-12-31T01:10:00.000Z",
-   "s": "The report adds: ‘He asked the English club to leave in January, his agent Ramadani has returned to exploring the market, particularly those seeking wingers, and Roma, when contacted, has not closed…",
-   "tag": "RUMOUR"
   }
  ],
  "inj": [

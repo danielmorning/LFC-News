@@ -1,7 +1,14 @@
 {
- "updated": "2027-01-01T08:46:23.003Z",
+ "updated": "2027-01-01T09:46:19.001Z",
  "errors": [],
  "news": [
+  {
+   "h": "Inside | Aston Villa 2-5 Liverpool - behind the scenes of big win to sign off 2026",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/inside-aston-villa-liverpool-behind-the-scenes-premier-league-video",
+   "iso": "2027-01-01T09:25:10.000Z",
+   "s": "Go behind the scenes of Liverpool’s victorious end to 2026 in a new episode of ‘Inside’."
+  },
   {
    "h": "Liverpool / Coventry City - Premier League - Anfield, Liverpool",
    "src": "Liverpool FC",
@@ -31,25 +38,11 @@
    "s": "Liverpool and Manchester United are among a number of European clubs closely monitoring PSV Eindhoven midfielder Paul Wanner as they assess potential reinforcements for 2027."
   },
   {
-   "h": "'The Reaction' podcast: Hear from Iraola, Chiesa and Koumas after Aston Villa 2-5 Liverpool",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/the-reaction-podcast-hear-from-iraola-chiesa-and-koumas-after-aston-villa-2-5-liverpool",
-   "iso": "2026-12-31T19:41:26.000Z",
-   "s": "Listen to interviews and analysis from Liverpool's 5-2 victory against Aston Villa in our official post-match podcast."
-  },
-  {
    "h": "Liverpool star chooses next club ahead of January window despite Iraola future hint",
    "src": "Football365",
    "url": "https://www.football365.com/news/liverpool-chiesa-january-transfer-roma-iraola-future-hint",
    "iso": "2026-12-31T19:04:19.000Z",
    "s": "The report adds: ‘He asked the English club to leave in January, his agent Ramadani has returned to exploring the market, particularly those seeking wingers, and Roma, when contacted, has not closed…"
-  },
-  {
-   "h": "Compilation: Watch all 111 goals Liverpool scored in 2026",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/compilation-watch-all-111-goals-liverpool-scored-in-2026",
-   "iso": "2026-12-31T15:40:38.000Z",
-   "s": "Watch every goal Liverpool scored during 2026 in our compilation video."
   },
   {
    "h": "Florian Wirtz nominated for Premier League Player of the Matchweek",
@@ -59,18 +52,18 @@
    "s": "Florian Wirtz has been nominated for the latest Premier League Player of the Matchweek award."
   },
   {
+   "h": "Man Utd told to sign ex-Liverpool star in 'surprise' deal as Romano reveals chances of January transfer",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/man-utd-told-sign-ex-liverpool-star-surprise-deal-romano-chances-january-transfer",
+   "iso": "2026-12-31T15:09:08.000Z",
+   "s": "Manchester United have been told to pull off a “surprise” deal to sign ex-Liverpool star Jarell Quansah after an update by Fabrizio Romano. Quansah progressed through Liverpool’s academy, and the Reds…"
+  },
+  {
    "h": "Liverpool news: How good as Florian Wirtz been for Reds?",
    "src": "BBC Sport",
    "url": "https://www.bbc.com/sport/football/articles/c68007jp3827o",
    "iso": "2026-12-31T14:49:05.000Z",
    "s": "BBC Homepage Skip to content Accessibility Help Your account Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live More menu More menu Search BBC Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live Close menu BBC Sport Menu Home Football Cricket Formula 1 Rugby U Tennis Golf Cycling Athletics More A-Z Sports American Football Athletics Basketball..."
-  },
-  {
-   "h": "Liverpool v Coventry City: Referee and match officials confirmed",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/liverpool-v-coventry-city-referee-and-match-officials-confirmed",
-   "iso": "2026-12-31T13:32:44.000Z",
-   "s": "The officiating team for Liverpool's hosting of Coventry City in the Premier League has been confirmed."
   },
   {
    "h": "Liverpool: Romano reveals Camara 'concrete' update as decision reached amid transfer agreement",
@@ -99,9 +92,24 @@
    "url": "https://www.bbc.com/sport/football/videos/c64gg74p1qwdo",
    "iso": "2026-12-31T11:00:47.000Z",
    "s": "Liverpool head coach Andoni Iraola says the team need to stop panicking after conceding a goal."
+  },
+  {
+   "h": "Time for Liverpool to bench Schrodinger’s striker and the star who makes them worse…",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/mailbox-liverpool-isak-szoboszlai-arsenal-man-utd-man-city",
+   "iso": "2026-12-31T08:54:07.000Z",
+   "s": "Liverpool&#039;s five-goal win over Aston Villa isn&#039;t fooling anyone, while the Mailbox ponders how Man City can spend all that dirty money but still end up worse..."
   }
  ],
  "gossip": [
+  {
+   "h": "Liverpool reach decision on selling Jeremie Frimpong to Borussia Dortmund in January",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/liverpool-will-not-jeremie-frimpong-to-borussia-dortmund-in-january",
+   "iso": "2027-01-01T08:18:09.000Z",
+   "s": "Reliable transfer journalist Ben Jacobs has now revealed that Liverpool have no plans to sell Frimpong in the January transfer window. READ MORE: Haaland, Rice and Fernandes among every Premier League…",
+   "tag": "RUMOUR"
+  },
   {
    "h": "Aston Villa 2-5 Liverpool: Tyrone Mings' red card turns the game as Reds come from two down to score five in big win",
    "src": "Sky Sports",
@@ -111,12 +119,12 @@
    "tag": "TRUSTED"
   },
   {
-   "h": "Liverpool reach decision on selling Jeremie Frimpong to Borussia Dortmund in January",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-will-not-jeremie-frimpong-to-borussia-dortmund-in-january",
-   "iso": "2026-12-31T23:52:00.000Z",
-   "s": "Reliable transfer journalist Ben Jacobs has now revealed that Liverpool have no plans to sell Frimpong in the January transfer window. READ MORE: Haaland, Rice and Fernandes among every Premier League…",
-   "tag": "RUMOUR"
+   "h": "Liverpool: Fabrizio Romano drops bombshell on Virgil van Dijk future",
+   "src": "TEAMtalk",
+   "url": "https://www.teamtalk.com/liverpool/fabrizio-romano-drops-bombshell-virgil-van-dijk-future",
+   "iso": "2027-01-01T01:28:00.000Z",
+   "s": "Fabrizio Romano has provided a telling update on the future of Virgil van Dijk and whether it will lay at Liverpool or elsewhere. Van Dijk remains arguably the world’s best centre-back despite his…",
+   "tag": "TRUSTED"
   },
   {
    "h": "Romano: Liverpool Open Talks With Club to Sign &#163;60m Star for Iraola",
@@ -124,6 +132,30 @@
    "url": "https://www.givemesport.com/liverpool-open-talks-monaco-lamine-camara-transfer-january/",
    "iso": "2026-12-31T23:17:00.000Z",
    "s": "It was no secret that, towards the end of the summer transfer window, the club were looking to sign a right-winger following moves for Crystal Palace's Ismaila Sarr and Brighton and Hove Albion's…",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "Liverpool come from behind to win at Aston Villa, but Jamie Carragher still concerned about Andoni Iraola's side",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/news/13628842/liverpool-come-from-behind-to-win-at-aston-villa-but-jamie-carragher-still-concerned-about-andoni-iraolas-side",
+   "iso": "2026-12-31T21:28:16.000Z",
+   "s": "Liverpool recovered from 2-0 down to win 5-2 at Aston Villa to end hosts 13-game unbeaten run; the Reds were helped by Tyrone Mings red card after a VAR review; despite the victory, Sky Sports Jamie Carragher says he is sill concerned by his former side after a disjointed first half",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "Liverpool star chooses next club ahead of January window despite Iraola future hint",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/liverpool-chiesa-january-transfer-roma-iraola-future-hint",
+   "iso": "2026-12-31T19:04:19.000Z",
+   "s": "The report adds: ‘He asked the English club to leave in January, his agent Ramadani has returned to exploring the market, particularly those seeking wingers, and Roma, when contacted, has not closed…",
+   "tag": "RUMOUR"
+  },
+  {
+   "h": "Man Utd told to sign ex-Liverpool star in 'surprise' deal as Romano reveals chances of January transfer",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/man-utd-told-sign-ex-liverpool-star-surprise-deal-romano-chances-january-transfer",
+   "iso": "2026-12-31T15:09:08.000Z",
+   "s": "Manchester United have been told to pull off a “surprise” deal to sign ex-Liverpool star Jarell Quansah after an update by Fabrizio Romano. Quansah progressed through Liverpool’s academy, and the Reds…",
    "tag": "TRUSTED"
   },
   {
@@ -154,7 +186,7 @@
    "h": "Time for Liverpool to bench Schrodinger’s striker and the star who makes them worse…",
    "src": "Football365",
    "url": "https://www.football365.com/news/mailbox-liverpool-isak-szoboszlai-arsenal-man-utd-man-city",
-   "iso": "2026-12-31T09:20:14.000Z",
+   "iso": "2026-12-31T08:54:07.000Z",
    "s": "Liverpool&#039;s five-goal win over Aston Villa isn&#039;t fooling anyone, while the Mailbox ponders how Man City can spend all that dirty money but still end up worse...",
    "tag": "RUMOUR"
   },
@@ -165,38 +197,6 @@
    "iso": "2026-12-31T08:50:00.000Z",
    "s": "Liverpool transfer talks step up for Lamine Camara as Monaco discussions continueLiverpool are moving quickly ahead of the January window, with Fabrizio Romano on his YouTube channel reporting that Mo...",
    "tag": "TRUSTED"
-  },
-  {
-   "h": "Man Utd told to sign ex-Liverpool star in ‘surprise’ deal as Romano reveals chances of January transfer",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/man-utd-told-sign-ex-liverpool-star-surprise-deal-romano-chances-january-transfer",
-   "iso": "2026-12-31T07:01:00.000Z",
-   "s": "Manchester United have been told to pull off a “surprise” deal to sign ex-Liverpool star Jarell Quansah after an update by Fabrizio Romano. Quansah progressed through Liverpool’s academy, and the Reds…",
-   "tag": "TRUSTED"
-  },
-  {
-   "h": "Liverpool: Fabrizio Romano reveals what he’s just heard on Lamine Camara transfer",
-   "src": "TEAMtalk on MSN",
-   "url": "https://www.msn.com/en-za/sports/football/liverpool-fabrizio-romano-reveals-what-he-s-just-heard-on-lamine-camara-transfer/ar-AA2kH2uw",
-   "iso": "2026-12-31T05:24:24.000Z",
-   "s": "Lamine Camara is a hot topic for Liverpool on the eve of the January transfer window opening its doors, and Fabrizio Romano has revealed what he's hearing on the Monaco midfielder…",
-   "tag": "TRUSTED"
-  },
-  {
-   "h": "Liverpool: Romano reveals Camara ‘concrete’ update as decision reached amid transfer agreement",
-   "src": "Football365 on MSN",
-   "url": "https://www.msn.com/en-xl/news/other/liverpool-romano-reveals-camara-concrete-update-as-decision-reached-amid-transfer-agreement/ar-AA2kGydJ",
-   "iso": "2026-12-31T04:51:00.000Z",
-   "s": "Fabrizio Romano has confirmed that AS Monaco star Lamine Camara to Liverpool is a \"concrete topic\" heading into the January transfer window.",
-   "tag": "TRUSTED"
-  },
-  {
-   "h": "Liverpool make final transfer calls on Leoni and Chiesa – one staying, other leaving",
-   "src": "TEAMtalk on MSN",
-   "url": "https://www.msn.com/en-za/sports/football/liverpool-make-final-transfer-calls-on-leoni-and-chiesa-one-staying-other-leaving/ar-AA2kFYyW",
-   "iso": "2026-12-31T03:44:40.000Z",
-   "s": "Fabrizio Romano has revealed the intentions at Liverpool regarding January exits for Italian pair, Giovanni Leoni and Federico Chiesa…",
-   "tag": "RUMOUR"
   }
  ],
  "inj": [
@@ -206,6 +206,12 @@
    "url": "https://www.premierleague.com/en/news/4811081/aston-villa-v-liverpool-team-news-form-guide-past-meetings",
    "iso": "2026-12-31T07:27:46.000Z",
    "s": "Everything you need to know ahead of tonight's encounter at Villa Park"
+  },
+  {
+   "h": "Highlights: Aston Villa 2-5 Liverpool | Five-star Reds comeback against 10-men Villa!",
+   "src": "Premier League",
+   "url": "https://www.premierleague.com/en/news/4814379/highlights-aston-villa-2-5-liverpool-five-star-reds-comeback-against-10-men-villa",
+   "iso": "2026-12-31T02:02:54.000Z"
   },
   {
    "h": "Liverpool's injury list, suspensions and availability",
@@ -218,8 +224,7 @@
    "h": "Team news: Confirmed Liverpool line-up v Aston Villa",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-aston-villa",
-   "iso": "2026-12-30T19:02:10.000Z",
-   "s": "Bradley Barcola returns to start for Liverpool at Aston Villa tonight."
+   "iso": "2026-12-30T19:02:10.000Z"
   },
   {
    "h": "Arne Slot press conference: Every word on Arsenal 0-0 Liverpool, Conor Bradley injury and more",

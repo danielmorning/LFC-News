@@ -1,7 +1,21 @@
 {
- "updated": "2027-01-02T10:28:59.392Z",
+ "updated": "2027-01-02T11:04:46.736Z",
  "errors": [],
  "news": [
+  {
+   "h": "Andoni Iraola programme notes | New Year message, 2027 aims and Coventry clash",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/andoni-iraola-coventry-city-programme-notes",
+   "iso": "2027-01-02T11:00:51.000Z",
+   "s": "Andoni Iraola has outlined the steps he wants to see from his Liverpool team as they aim to keep moving forward together in 2027."
+  },
+  {
+   "h": "Liverpool / Coventry City - Premier League - Anfield, Liverpool",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/matches/mens-team/liverpool-v-coventry-city-english-premier-league-20270102",
+   "iso": "2027-01-02T10:41:45.000Z",
+   "s": "Join us in our match centre for this Premier League match between Liverpool and Coventry City at Anfield in Liverpool"
+  },
   {
    "h": "Romano predicts Liverpool 'here we go' soon; bid launched for second deal as midfielder wants move",
    "src": "Football365",
@@ -10,25 +24,11 @@
    "s": "Fabrizio Romano expects Alisson Becker to STAY at Liverpool, but Harvey Elliott looks set to move... 😮"
   },
   {
-   "h": "Liverpool / Coventry City - Premier League - Anfield, Liverpool",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/matches/mens-team/liverpool-v-coventry-city-english-premier-league-20270102",
-   "iso": "2027-01-02T07:41:13.000Z",
-   "s": "Join us in our match centre for this Premier League match between Liverpool and Coventry City at Anfield in Liverpool"
-  },
-  {
    "h": "Liverpool F.C news, transfers, fixtures and results",
    "src": "Football365",
    "url": "https://www.football365.com/liverpool",
    "iso": "2027-01-02T04:06:23.000Z",
    "s": "Latest Liverpool news, transfer news, fixtures, results and features from Football365."
-  },
-  {
-   "h": "Norwich City / Liverpool - Premier League 2 - Avant Training Centre, Colney",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/kr/matches/academy/norwich-city-u21-v-liverpool-u21-english-premier-league-2-20270115",
-   "iso": "2027-01-02T03:12:39.000Z",
-   "s": "Join us in our match centre for this Premier League 2 match between Norwich City and Liverpool at Avant Training Centre in Colney"
   },
   {
    "h": "Liverpool vs Coventry City: Premier League preview, team news, stats & head-to-head",
@@ -52,13 +52,6 @@
    "s": "Go behind the scenes at Villa Park and watch unseen footage from Liverpool's 5-2 win against Unai Emery's Aston Villa. The Reds trailed by two goals inside half an hour with an opener from Pau Torres followed by a John McGinn penalty. Tyrone Mings was sent off in the 40th minute, though, and Trey Nyoni reduced the deficit in added time at the end of the first half. Alexis Mac Allister levelled the contest after..."
   },
   {
-   "h": "Real Madrid choose between Marcus Rashford and Liverpool forward in shock transfer call",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/real-madrid-choose-marcus-rashford-cody-gakpo",
-   "iso": "2027-01-01T22:36:10.000Z",
-   "s": "Real Madrid are looking at Marcus Rashford and Cody Gakpo as their solutions up top in January, with their preference between the Manchester United and Liverpool forwards revealed by an insider…"
-  },
-  {
    "h": "In full | Virgil van Dijk's Liverpool v Coventry City programme notes",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/in-full-virgil-van-dijk-liverpool-v-coventry-city-programme-notes",
@@ -71,6 +64,13 @@
    "url": "https://www.liverpoolfc.com/news/liverpool-hopes-of-lamine-camara-deal-revealed-as-monaco-confirm-transfer-latest",
    "iso": "2027-01-01T14:55:06.000Z",
    "s": "Liverpool’s chances of signing Lamine Camara have been hit, with Monaco revealing their stance on the midfielder leaving during the January transfer window."
+  },
+  {
+   "h": "Real Madrid choose between Marcus Rashford and Liverpool forward in shock transfer call",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/real-madrid-choose-marcus-rashford-cody-gakpo",
+   "iso": "2027-01-01T14:33:00.000Z",
+   "s": "Real Madrid are looking at Marcus Rashford and Cody Gakpo as their solutions up top in January, with their preference between the Manchester United and Liverpool forwards revealed by an insider…"
   },
   {
    "h": "LFC injury update: News on Barcola, Gakpo, Munoz, Van Dijk and more",
@@ -102,6 +102,22 @@
   }
  ],
  "gossip": [
+  {
+   "h": "Romano predicts Liverpool 'here we go' soon; bid launched for second deal as midfielder wants move",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/romano-predicts-liverpool-here-we-go-soon-bid-launched-second-deal-midfielder-wants-move",
+   "iso": "2027-01-02T10:10:10.000Z",
+   "s": "Fabrizio Romano expects Alisson Becker to STAY at Liverpool, but Harvey Elliott looks set to move... 😮",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "Real Madrid choose between Marcus Rashford and Liverpool forward in shock transfer call",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/real-madrid-choose-marcus-rashford-cody-gakpo",
+   "iso": "2027-01-02T09:37:35.000Z",
+   "s": "Real Madrid are looking at Marcus Rashford and Cody Gakpo as their solutions up top in January, with their preference between the Manchester United and Liverpool forwards revealed by an insider…",
+   "tag": "RUMOUR"
+  },
   {
    "h": "Fabrizio Romano provides big update on Harvey Elliott’s Liverpool future",
    "src": "Read Liverpool",
@@ -135,19 +151,19 @@
    "tag": "TRUSTED"
   },
   {
-   "h": "Real Madrid choose between Marcus Rashford and Liverpool forward in shock transfer call",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/real-madrid-choose-marcus-rashford-cody-gakpo",
-   "iso": "2027-01-01T14:33:00.000Z",
-   "s": "Real Madrid are looking at Marcus Rashford and Cody Gakpo as their solutions up top in January, with their preference between the Manchester United and Liverpool forwards revealed by an insider…",
-   "tag": "RUMOUR"
-  },
-  {
    "h": "Liverpool react as Virgil van Dijk reaches decision on future",
    "src": "Football365",
    "url": "https://www.football365.com/news/liverpool-react-virgil-van-dijk-reaches-decision-future",
    "iso": "2027-01-01T09:50:09.000Z",
    "s": "🔴🇳🇱 The latest on Virgil van Dijk&#039;s future at Liverpool #LFC",
+   "tag": "RUMOUR"
+  },
+  {
+   "h": "Liverpool reach decision on selling Jeremie Frimpong to Borussia Dortmund in January",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/liverpool-will-not-jeremie-frimpong-to-borussia-dortmund-in-january",
+   "iso": "2027-01-01T08:18:09.000Z",
+   "s": "Reliable transfer journalist Ben Jacobs has now revealed that Liverpool have no plans to sell Frimpong in the January transfer window. READ MORE: Haaland, Rice and Fernandes among every Premier League…",
    "tag": "RUMOUR"
   },
   {
@@ -167,35 +183,19 @@
    "tag": "TRUSTED"
   },
   {
+   "h": "Time for Liverpool to bench Schrodinger’s striker and the star who makes them worse…",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/mailbox-liverpool-isak-szoboszlai-arsenal-man-utd-man-city",
+   "iso": "2027-01-01T03:26:08.000Z",
+   "s": "Liverpool&#039;s five-goal win over Aston Villa isn&#039;t fooling anyone, while the Mailbox ponders how Man City can spend all that dirty money but still end up worse...",
+   "tag": "RUMOUR"
+  },
+  {
    "h": "Liverpool: Fabrizio Romano drops bombshell on Virgil van Dijk future",
    "src": "TEAMtalk",
    "url": "https://www.teamtalk.com/liverpool/fabrizio-romano-drops-bombshell-virgil-van-dijk-future",
    "iso": "2027-01-01T01:28:00.000Z",
    "s": "Fabrizio Romano has provided a telling update on the future of Virgil van Dijk and whether it will lay at Liverpool or elsewhere. Van Dijk remains arguably the world’s best centre-back despite his…",
-   "tag": "TRUSTED"
-  },
-  {
-   "h": "Liverpool star chooses next club ahead of January window despite Iraola future hint",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-chiesa-january-transfer-roma-iraola-future-hint",
-   "iso": "2027-01-01T01:09:23.000Z",
-   "s": "🤔Will Federico Chiesa still leave Liverpool after his goal on Wednesday?",
-   "tag": "RUMOUR"
-  },
-  {
-   "h": "Liverpool reach decision on selling Jeremie Frimpong to Borussia Dortmund in January",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-will-not-jeremie-frimpong-to-borussia-dortmund-in-january",
-   "iso": "2026-12-31T23:52:00.000Z",
-   "s": "Reliable transfer journalist Ben Jacobs has now revealed that Liverpool have no plans to sell Frimpong in the January transfer window. READ MORE: Haaland, Rice and Fernandes among every Premier League…",
-   "tag": "RUMOUR"
-  },
-  {
-   "h": "Romano: Liverpool Open Talks With Club to Sign &#163;60m Star for Iraola",
-   "src": "GiveMeSport",
-   "url": "https://www.givemesport.com/liverpool-open-talks-monaco-lamine-camara-transfer-january/",
-   "iso": "2026-12-31T23:17:00.000Z",
-   "s": "It was no secret that, towards the end of the summer transfer window, the club were looking to sign a right-winger following moves for Crystal Palace's Ismaila Sarr and Brighton and Hove Albion's…",
    "tag": "TRUSTED"
   }
  ],

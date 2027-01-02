@@ -1,7 +1,21 @@
 {
- "updated": "2027-01-01T23:03:15.647Z",
+ "updated": "2027-01-02T00:00:17.571Z",
  "errors": [],
  "news": [
+  {
+   "h": "Andoni Iraola Press Conference | Liverpool vs Coventry City | Premier League",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/video/untitled-entry-2027-01-01-at-13-30-33",
+   "iso": "2027-01-01T23:25:56.000Z",
+   "s": "Liverpoo FC Head Coach, Andoni Iraola, speaks with the media ahead of the Reds' Premier League fixture vs Coventry City at Anfield. 🔴 Get closer to LFC with All Red Video! Spoiler-free full match replays on demand, exclusive interviews, live audio and much more available now with a 14 day free trial. - Full details can be found at video.liverpoolfc.com - Ts&Cs apply 👉 You can also watch even more Liverpool content..."
+  },
+  {
+   "h": "Inside: Aston Villa 2-5 Liverpool | Ending 2026 with a BIG Win!",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/video/untitled-entry-2027-01-01-at-09-04-54",
+   "iso": "2027-01-01T23:25:29.000Z",
+   "s": "Go behind the scenes at Villa Park and watch unseen footage from Liverpool's 5-2 win against Unai Emery's Aston Villa. The Reds trailed by two goals inside half an hour with an opener from Pau Torres followed by a John McGinn penalty. Tyrone Mings was sent off in the 40th minute, though, and Trey Nyoni reduced the deficit in added time at the end of the first half. Alexis Mac Allister levelled the contest after the..."
+  },
   {
    "h": "Liverpool / Coventry City - Premier League - Anfield, Liverpool",
    "src": "Liverpool FC",
@@ -14,7 +28,7 @@
    "src": "Football365",
    "url": "https://www.football365.com/news/real-madrid-choose-marcus-rashford-cody-gakpo",
    "iso": "2027-01-01T22:36:10.000Z",
-   "s": "🔴 Marcus Rashford is one of two shock targets at Real Madrid, with a Liverpool man the other"
+   "s": "Real Madrid are looking at Marcus Rashford and Cody Gakpo as their solutions up top in January, with their preference between the Manchester United and Liverpool forwards revealed by an insider…"
   },
   {
    "h": "In full | Virgil van Dijk's Liverpool v Coventry City programme notes",
@@ -85,20 +99,6 @@
    "url": "https://www.espn.co.uk/football/story/_/id/50937712/federico-chiesa-liverpool-leave",
    "iso": "2027-01-01T05:30:00.000Z",
    "s": "Andoni Iraola has revealed forward Federico Chiesa could still leave Liverpool despite his match-winning cameo against Aston Villa."
-  },
-  {
-   "h": "Compilation: Every Liverpool goal in 2026",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/video/compilation-every-liverpool-goal-in-2026",
-   "iso": "2027-01-01T02:16:32.000Z",
-   "s": "Watch all 111 goals scored by Liverpool's first team in 2026 including brilliant strikes from Mohamed Salah, Hugo Ekitike, Dominik Szoboszlai and more! 🔴 Get closer to LFC with All Red Video! Spoiler-free full match replays on demand, exclusive interviews, live audio and much more available now with a 14 day free trial. - Full details can be found at video.liverpoolfc.com - Ts&Cs apply 👉 You can also watch even..."
-  },
-  {
-   "h": "Florian Wirtz nominated for Premier League Player of the Matchweek",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/florian-wirtz-nominated-for-premier-league-player-of-the-matchweek-aston-villa",
-   "iso": "2026-12-31T21:01:57.000Z",
-   "s": "Florian Wirtz has been nominated for the latest Premier League Player of the Matchweek award."
   }
  ],
  "gossip": [
@@ -108,6 +108,14 @@
    "url": "https://www.football365.com/news/real-madrid-choose-marcus-rashford-cody-gakpo",
    "iso": "2027-01-01T14:33:00.000Z",
    "s": "Real Madrid are looking at Marcus Rashford and Cody Gakpo as their solutions up top in January, with their preference between the Manchester United and Liverpool forwards revealed by an insider…",
+   "tag": "RUMOUR"
+  },
+  {
+   "h": "Liverpool react as Virgil van Dijk reaches decision on future",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/liverpool-react-virgil-van-dijk-reaches-decision-future",
+   "iso": "2027-01-01T09:50:09.000Z",
+   "s": "🔴🇳🇱 The latest on Virgil van Dijk&#039;s future at Liverpool #LFC",
    "tag": "RUMOUR"
   },
   {
@@ -124,6 +132,14 @@
    "url": "https://www.espn.co.uk/football/story/_/id/50937712/federico-chiesa-liverpool-leave",
    "iso": "2027-01-01T05:30:00.000Z",
    "s": "Andoni Iraola has revealed forward Federico Chiesa could still leave Liverpool despite his match-winning cameo against Aston Villa.",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "Aston Villa 2-5 Liverpool: Tyrone Mings' red card turns the game as Reds come from two down to score five in big win",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/news/13626759/aston-villa-2-5-liverpool-tyrone-mings-red-card-turns-the-game-as-reds-come-from-two-down-to-score-five-in-big-win",
+   "iso": "2027-01-01T05:04:58.000Z",
+   "s": "Report and free match highlights as Liverpool beat Aston Villa 5-2 at Villa Park having been two goals down prior to Tyrone Mings red card; Trey Nyoni, Alexis Mac Allister, Federico Chiesa, Lewis Koumas and Florian Wirtz scored to end Villas 13-game unbeaten run",
    "tag": "TRUSTED"
   },
   {
@@ -151,52 +167,36 @@
    "tag": "TRUSTED"
   },
   {
-   "h": "Man Utd told to sign ex-Liverpool star in ‘surprise’ deal as Romano reveals chances of January transfer",
+   "h": "Fabrizio Romano: Liverpool in direct talks over huge signing",
+   "src": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/soccer/articles/fabrizio-romano-liverpool-direct-talks-165000644.html",
+   "iso": "2026-12-31T16:50:00.000Z",
+   "s": "Liverpool transfer talks step up for Lamine Camara as Monaco discussions continueLiverpool are moving quickly ahead of the January window, with Fabrizio Romano on his YouTube channel reporting that Mo...",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "‘Concrete’ – Fabrizio Romano confirms Liverpool are in talks to sign midfielder",
+   "src": "Read Liverpool",
+   "url": "https://readliverpoolfc.com/news/concrete-fabrizio-romano-confirms-liverpool-are-in-talks-to-sign-midfielder/",
+   "iso": "2026-12-31T11:09:51.000Z",
+   "s": "Fabrizio Romano has confirmed that Liverpool are in talks with Monaco and Lamine Camara over a transfer in 2027.",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "Liverpool star chooses next club ahead of January window despite Iraola future hint",
    "src": "Football365",
-   "url": "https://www.football365.com/news/man-utd-told-sign-ex-liverpool-star-surprise-deal-romano-chances-january-transfer",
-   "iso": "2026-12-31T07:01:00.000Z",
-   "s": "Manchester United have been told to pull off a “surprise” deal to sign ex-Liverpool star Jarell Quansah after an update by Fabrizio Romano. Quansah progressed through Liverpool’s academy, and the Reds…",
-   "tag": "TRUSTED"
+   "url": "https://www.football365.com/news/liverpool-chiesa-january-transfer-roma-iraola-future-hint",
+   "iso": "2026-12-31T09:13:20.000Z",
+   "s": "🤔Will Federico Chiesa still leave Liverpool after his goal on Wednesday?",
+   "tag": "RUMOUR"
   },
   {
-   "h": "Liverpool: Fabrizio Romano reveals what he’s just heard on Lamine Camara transfer",
-   "src": "TEAMtalk on MSN",
-   "url": "https://www.msn.com/en-za/sports/football/liverpool-fabrizio-romano-reveals-what-he-s-just-heard-on-lamine-camara-transfer/ar-AA2kH2uw",
-   "iso": "2026-12-31T05:24:24.000Z",
-   "s": "Lamine Camara is a hot topic for Liverpool on the eve of the January transfer window opening its doors, and Fabrizio Romano has revealed what he's hearing on the Monaco midfielder…",
-   "tag": "TRUSTED"
-  },
-  {
-   "h": "Liverpool: Romano reveals Camara ‘concrete’ update as decision reached amid transfer agreement",
-   "src": "Football365 on MSN",
-   "url": "https://www.msn.com/en-xl/news/other/liverpool-romano-reveals-camara-concrete-update-as-decision-reached-amid-transfer-agreement/ar-AA2kGydJ",
-   "iso": "2026-12-31T04:51:00.000Z",
-   "s": "Fabrizio Romano has confirmed that AS Monaco star Lamine Camara to Liverpool is a \"concrete topic\" heading into the January transfer window.",
-   "tag": "TRUSTED"
-  },
-  {
-   "h": "Liverpool come from behind to win at Aston Villa, but Jamie Carragher still concerned about Andoni Iraola's side",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/13628842/liverpool-come-from-behind-to-win-at-aston-villa-but-jamie-carragher-still-concerned-about-andoni-iraolas-side",
-   "iso": "2026-12-31T03:43:00.000Z",
-   "s": "Liverpool recovered from 2-0 down to win 5-2 at Aston Villa to end hosts 13-game unbeaten run; the Reds were helped by Tyrone Mings red card after a VAR review; despite the victory, Sky Sports Jamie Carragher says he is sill concerned by his former side after a disjointed first half",
-   "tag": "TRUSTED"
-  },
-  {
-   "h": "Match of the Day analysis: How Alisson and Trey Nyoni inspired Liverpool's comeback win over Aston Villa",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cq999pnzr3r7o",
-   "iso": "2026-12-30T23:59:26.000Z",
-   "s": "Match of the Day pundits Joe Hart and Stephen Warnock praise Alisson's \"never give up\" mentality and Trey Nyoni's ability to \"learn on the job\" as the duo inspire Liverpool to come from two goals down to beat Aston Villa 5-2 at Villa Park in the Premier League.",
-   "tag": "TRUSTED"
-  },
-  {
-   "h": "Premier League: Aston Villa 2-5 Liverpool - Andoni Iraola post match interview",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/videos/c6y88933j152o",
-   "iso": "2026-12-30T23:36:59.000Z",
-   "s": "Liverpool head coach Andoni Iraola post match reaction to his sides stunning come back win against Aston Villa scoring five second half goals.",
-   "tag": "TRUSTED"
+   "h": "Time for Liverpool to bench Schrodinger’s striker and the star who makes them worse…",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/mailbox-liverpool-isak-szoboszlai-arsenal-man-utd-man-city",
+   "iso": "2026-12-31T08:54:07.000Z",
+   "s": "Liverpool&#039;s five-goal win over Aston Villa isn&#039;t fooling anyone, while the Mailbox ponders how Man City can spend all that dirty money but still end up worse...",
+   "tag": "RUMOUR"
   }
  ],
  "inj": [
@@ -996,7 +996,7 @@
   }
  ],
  "alerts": {
-  "day": "2027-01-01",
+  "day": "2027-01-02",
   "count": 0,
   "sent": [
    "res:2026-12-12T15:00:00.000ZLiverpool 0-0 Leeds United",

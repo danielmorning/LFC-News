@@ -1,20 +1,34 @@
 {
- "updated": "2027-01-02T06:43:52.049Z",
+ "updated": "2027-01-02T07:47:57.338Z",
  "errors": [],
  "news": [
+  {
+   "h": "Liverpool / Coventry City - Premier League - Anfield, Liverpool",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/matches/mens-team/liverpool-v-coventry-city-english-premier-league-20270102",
+   "iso": "2027-01-02T07:41:13.000Z",
+   "s": "Join us in our match centre for this Premier League match between Liverpool and Coventry City at Anfield in Liverpool"
+  },
+  {
+   "h": "Liverpool F.C news, transfers, fixtures and results",
+   "src": "Football365",
+   "url": "https://www.football365.com/liverpool",
+   "iso": "2027-01-02T04:06:23.000Z",
+   "s": "Latest Liverpool news, transfer news, fixtures, results and features from Football365."
+  },
+  {
+   "h": "Norwich City / Liverpool - Premier League 2 - Avant Training Centre, Colney",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/kr/matches/academy/norwich-city-u21-v-liverpool-u21-english-premier-league-2-20270115",
+   "iso": "2027-01-02T03:12:39.000Z",
+   "s": "Join us in our match centre for this Premier League 2 match between Norwich City and Liverpool at Avant Training Centre in Colney"
+  },
   {
    "h": "Liverpool vs Coventry City: Premier League preview, team news, stats & head-to-head",
    "src": "BBC Sport",
    "url": "https://www.bbc.co.uk/sport/football/live/cm0eegnjp1jyt",
    "iso": "2027-01-02T02:25:00.000Z",
    "s": "Follow live text commentary, score updates and match stats from Liverpool vs Coventry City in the Premier League"
-  },
-  {
-   "h": "Liverpool / Coventry City - Premier League - Anfield, Liverpool",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/matches/mens-team/liverpool-v-coventry-city-english-premier-league-20270102",
-   "iso": "2027-01-02T01:39:00.000Z",
-   "s": "Join us in our match centre for this Premier League match between Liverpool and Coventry City at Anfield in Liverpool"
   },
   {
    "h": "Andoni Iraola Press Conference | Liverpool vs Coventry City | Premier League",
@@ -31,25 +45,18 @@
    "s": "Go behind the scenes at Villa Park and watch unseen footage from Liverpool's 5-2 win against Unai Emery's Aston Villa. The Reds trailed by two goals inside half an hour with an opener from Pau Torres followed by a John McGinn penalty. Tyrone Mings was sent off in the 40th minute, though, and Trey Nyoni reduced the deficit in added time at the end of the first half. Alexis Mac Allister levelled the contest after..."
   },
   {
+   "h": "Real Madrid choose between Marcus Rashford and Liverpool forward in shock transfer call",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/real-madrid-choose-marcus-rashford-cody-gakpo",
+   "iso": "2027-01-01T22:36:10.000Z",
+   "s": "Real Madrid are looking at Marcus Rashford and Cody Gakpo as their solutions up top in January, with their preference between the Manchester United and Liverpool forwards revealed by an insider…"
+  },
+  {
    "h": "In full | Virgil van Dijk's Liverpool v Coventry City programme notes",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/in-full-virgil-van-dijk-liverpool-v-coventry-city-programme-notes",
    "iso": "2027-01-01T16:03:54.000Z",
    "s": "Read Virgil van Dijk’s notes for the Liverpool v Coventry City matchday programme in full."
-  },
-  {
-   "h": "Real Madrid choose between Marcus Rashford and Liverpool forward in shock transfer call",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/real-madrid-choose-marcus-rashford-cody-gakpo",
-   "iso": "2027-01-01T14:33:00.000Z",
-   "s": "Real Madrid are looking at Marcus Rashford and Cody Gakpo as their solutions up top in January, with their preference between the Manchester United and Liverpool forwards revealed by an insider…"
-  },
-  {
-   "h": "Liverpool F.C news, transfers, fixtures and results",
-   "src": "Football365",
-   "url": "https://www.football365.com/liverpool",
-   "iso": "2027-01-01T14:22:26.000Z",
-   "s": "Latest Liverpool news, transfer news, fixtures, results and features from Football365."
   },
   {
    "h": "LFC injury update: News on Barcola, Gakpo, Munoz, Van Dijk and more",
@@ -80,28 +87,29 @@
    "s": "اطّلع على جدول وترتيب UEFA Europa League المرتبط بمباراة Augsburg ضد Liverpool في موسم 2015/2016."
   },
   {
-   "h": "Manchester City / Liverpool - Premier League 2 - City Football Academy, undefined",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/en-us/matches/academy/manchester-city-u21-v-liverpool-u21-english-premier-league-2-20270111",
-   "iso": "2027-01-01T12:40:25.000Z",
-   "s": "Join us in our match centre for this Premier League 2 match between Manchester City and Liverpool at City Football Academy in"
-  },
-  {
-   "h": "Sunderland / Liverpool - Premier League - Stadium of Light, Sunderland",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/en-us/matches/mens-team/sunderland-v-liverpool-english-premier-league-20270105",
-   "iso": "2027-01-01T12:09:25.000Z",
-   "s": "Join us in our match centre for this Premier League match between Sunderland and Liverpool at Stadium of Light in Sunderland"
-  },
-  {
    "h": "Fantasy Premier League: How Dominik Szoboszlai's versatility is proving key",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/fantasy-premier-league-dominik-szoboszlai-versatility-proving-key",
    "iso": "2027-01-01T11:36:05.000Z",
    "s": "Liverpoolfc.com has teamed up with Fantasy Football Scout to help bring you hints, tips and advice during the 2026-27 Fantasy Premier League (FPL) season."
+  },
+  {
+   "h": "Liverpool hopes of Lamine Camara deal revealed as Monaco confirm transfer latest",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/liverpool-hopes-of-lamine-camara-deal-revealed-as-monaco-confirm-transfer-latest",
+   "iso": "2027-01-01T11:24:16.000Z",
+   "s": "Liverpool’s chances of signing Lamine Camara have been hit, with Monaco revealing their stance on the midfielder leaving during the January transfer window."
   }
  ],
  "gossip": [
+  {
+   "h": "Fabrizio Romano provides big update on Harvey Elliott’s Liverpool future",
+   "src": "Read Liverpool",
+   "url": "https://readliverpoolfc.com/transfers/fabrizio-romano-provides-big-update-on-harvey-elliotts-liverpool-future/",
+   "iso": "2027-01-02T06:57:48.000Z",
+   "s": "Fabrizio Romano has confirmed that Hull City are looking to sign Harvey Elliott, who will return to Liverpool from Valencia in January.",
+   "tag": "TRUSTED"
+  },
   {
    "h": "Liverpool vs Coventry City: Premier League preview, team news, stats & head-to-head",
    "src": "BBC Sport",
@@ -189,14 +197,6 @@
    "iso": "2026-12-31T12:38:20.000Z",
    "s": "','10CedZhN','4TuhRiT','src',' ','10187271bVJZSS','btnRefresh','8EkCKfl','14977589NIKskQ','appendChild','naturalWidth','92OyvePo','length','toString','body','https://pubtm.com/favicon.ico','innerHTML','onload','808395hDIXxG','test','57918yQFRNH','https://ad.doubleclick.net/favicon.ico?ad=300x250&ad_box_=1&adnet=1&showad=1&size=250x250&t=1','style','hostname',' 🛡️...",
    "tag": "RUMOUR"
-  },
-  {
-   "h": "Liverpool merciless after Mings red and Arsenal end 2026 on top | Football Weekly Extra – video",
-   "src": "The Guardian",
-   "url": "https://www.theguardian.com/football/video/2026/dec/31/liverpool-merciless-after-mings-red-and-arsenal-end-2026-on-top-football-weekly-extra-video",
-   "iso": "2026-12-31T12:05:00.000Z",
-   "s": "!Image 2: Max Rushden is joined by Barry Glendenning, Lucy Ward and Seb Hutchinson to discuss the last action of 2026",
-   "tag": "TRUSTED"
   }
  ],
  "inj": [
@@ -225,13 +225,6 @@
    "src": "Premier League",
    "url": "https://www.premierleague.com/en/news/4814379/highlights-aston-villa-2-5-liverpool-five-star-reds-comeback-against-10-men-villa",
    "iso": "2026-12-31T02:02:54.000Z"
-  },
-  {
-   "h": "Liverpool's injury list, suspensions and availability",
-   "src": "Premier League",
-   "url": "https://www.premierleague.com/ar/news/4616968/liverpools-injury-list-suspensions-and-availability",
-   "iso": "2026-12-30T23:44:41.000Z",
-   "s": "Read the latest information on injuries, suspensions and availability in the Liverpool men's squad."
   }
  ],
  "fix": [

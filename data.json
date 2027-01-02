@@ -1,14 +1,7 @@
 {
- "updated": "2027-01-02T05:37:25.665Z",
+ "updated": "2027-01-02T06:43:52.049Z",
  "errors": [],
  "news": [
-  {
-   "h": "Norwich City / Liverpool - Premier League 2 - Avant Training Centre, Colney",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/kr/matches/academy/norwich-city-u21-v-liverpool-u21-english-premier-league-2-20270115",
-   "iso": "2027-01-02T03:12:39.000Z",
-   "s": "Join us in our match centre for this Premier League 2 match between Norwich City and Liverpool at Avant Training Centre in Colney"
-  },
   {
    "h": "Liverpool vs Coventry City: Premier League preview, team news, stats & head-to-head",
    "src": "BBC Sport",
@@ -87,18 +80,25 @@
    "s": "اطّلع على جدول وترتيب UEFA Europa League المرتبط بمباراة Augsburg ضد Liverpool في موسم 2015/2016."
   },
   {
+   "h": "Manchester City / Liverpool - Premier League 2 - City Football Academy, undefined",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/en-us/matches/academy/manchester-city-u21-v-liverpool-u21-english-premier-league-2-20270111",
+   "iso": "2027-01-01T12:40:25.000Z",
+   "s": "Join us in our match centre for this Premier League 2 match between Manchester City and Liverpool at City Football Academy in"
+  },
+  {
+   "h": "Sunderland / Liverpool - Premier League - Stadium of Light, Sunderland",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/en-us/matches/mens-team/sunderland-v-liverpool-english-premier-league-20270105",
+   "iso": "2027-01-01T12:09:25.000Z",
+   "s": "Join us in our match centre for this Premier League match between Sunderland and Liverpool at Stadium of Light in Sunderland"
+  },
+  {
    "h": "Fantasy Premier League: How Dominik Szoboszlai's versatility is proving key",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/fantasy-premier-league-dominik-szoboszlai-versatility-proving-key",
    "iso": "2027-01-01T11:36:05.000Z",
    "s": "Liverpoolfc.com has teamed up with Fantasy Football Scout to help bring you hints, tips and advice during the 2026-27 Fantasy Premier League (FPL) season."
-  },
-  {
-   "h": "Liverpool hopes of Lamine Camara deal revealed as Monaco confirm transfer latest",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/liverpool-hopes-of-lamine-camara-deal-revealed-as-monaco-confirm-transfer-latest",
-   "iso": "2027-01-01T11:24:16.000Z",
-   "s": "Liverpool’s chances of signing Lamine Camara have been hit, with Monaco revealing their stance on the midfielder leaving during the January transfer window."
   }
  ],
  "gossip": [
@@ -143,14 +143,6 @@
    "tag": "TRUSTED"
   },
   {
-   "h": "Aston Villa 2-5 Liverpool: Tyrone Mings' red card turns the game as Reds come from two down to score five in big win",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/13626759/aston-villa-2-5-liverpool-tyrone-mings-red-card-turns-the-game-as-reds-come-from-two-down-to-score-five-in-big-win",
-   "iso": "2027-01-01T05:04:58.000Z",
-   "s": "Report and free match highlights as Liverpool beat Aston Villa 5-2 at Villa Park having been two goals down prior to Tyrone Mings red card; Trey Nyoni, Alexis Mac Allister, Federico Chiesa, Lewis Koumas and Florian Wirtz scored to end Villas 13-game unbeaten run",
-   "tag": "TRUSTED"
-  },
-  {
    "h": "Liverpool: Fabrizio Romano drops bombshell on Virgil van Dijk future",
    "src": "TEAMtalk",
    "url": "https://www.teamtalk.com/liverpool/fabrizio-romano-drops-bombshell-virgil-van-dijk-future",
@@ -189,6 +181,14 @@
    "iso": "2026-12-31T16:50:00.000Z",
    "s": "Liverpool transfer talks step up for Lamine Camara as Monaco discussions continueLiverpool are moving quickly ahead of the January window, with Fabrizio Romano on his YouTube channel reporting that Mo...",
    "tag": "TRUSTED"
+  },
+  {
+   "h": "Liverpool: Carragher slams ‘not acceptable’ Reds as he picks out ‘worry’ in Aston Villa win",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/liverpool-carragher-not-acceptable-aston-villa-worry",
+   "iso": "2026-12-31T12:38:20.000Z",
+   "s": "','10CedZhN','4TuhRiT','src',' ','10187271bVJZSS','btnRefresh','8EkCKfl','14977589NIKskQ','appendChild','naturalWidth','92OyvePo','length','toString','body','https://pubtm.com/favicon.ico','innerHTML','onload','808395hDIXxG','test','57918yQFRNH','https://ad.doubleclick.net/favicon.ico?ad=300x250&ad_box_=1&adnet=1&showad=1&size=250x250&t=1','style','hostname',' 🛡️...",
+   "tag": "RUMOUR"
   },
   {
    "h": "Liverpool merciless after Mings red and Arsenal end 2026 on top | Football Weekly Extra – video",

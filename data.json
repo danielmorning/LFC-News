@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T00:55:52.087Z",
+ "updated": "2027-01-02T01:51:43.468Z",
  "errors": [],
  "news": [
   {
@@ -31,6 +31,13 @@
    "s": "Read Virgil van Dijk’s notes for the Liverpool v Coventry City matchday programme in full."
   },
   {
+   "h": "Real Madrid choose between Marcus Rashford and Liverpool forward in shock transfer call",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/real-madrid-choose-marcus-rashford-cody-gakpo",
+   "iso": "2027-01-01T14:33:00.000Z",
+   "s": "Real Madrid are looking at Marcus Rashford and Cody Gakpo as their solutions up top in January, with their preference between the Manchester United and Liverpool forwards revealed by an insider…"
+  },
+  {
    "h": "Liverpool F.C news, transfers, fixtures and results",
    "src": "Football365",
    "url": "https://www.football365.com/liverpool",
@@ -59,18 +66,11 @@
    "s": "Watch Andoni Iraola's press conference before Liverpool's Premier League meeting with Coventry City."
   },
   {
-   "h": "Manchester City / Liverpool - Premier League 2 - City Football Academy, undefined",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/en-us/matches/academy/manchester-city-u21-v-liverpool-u21-english-premier-league-2-20270111",
-   "iso": "2027-01-01T12:40:25.000Z",
-   "s": "Join us in our match centre for this Premier League 2 match between Manchester City and Liverpool at City Football Academy in"
-  },
-  {
-   "h": "Sunderland / Liverpool - Premier League - Stadium of Light, Sunderland",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/en-us/matches/mens-team/sunderland-v-liverpool-english-premier-league-20270105",
-   "iso": "2027-01-01T12:09:25.000Z",
-   "s": "Join us in our match centre for this Premier League match between Sunderland and Liverpool at Stadium of Light in Sunderland"
+   "h": "Augsburg ضد Liverpool، الجدول والترتيب الحالي | 2015/2016 | UEFA Europa League",
+   "src": "Premier League",
+   "url": "https://www.premierleague.com/ar/match/839804/augsburg-vs-liverpool/table",
+   "iso": "2027-01-01T13:36:26.000Z",
+   "s": "اطّلع على جدول وترتيب UEFA Europa League المرتبط بمباراة Augsburg ضد Liverpool في موسم 2015/2016."
   },
   {
    "h": "Fantasy Premier League: How Dominik Szoboszlai's versatility is proving key",
@@ -94,11 +94,11 @@
    "s": "Go behind the scenes of Liverpool’s victorious end to 2026 in a new episode of ‘Inside’."
   },
   {
-   "h": "Real Madrid choose between Marcus Rashford and Liverpool forward in shock transfer call",
+   "h": "Liverpool react as Virgil van Dijk reaches decision on future",
    "src": "Football365",
-   "url": "https://www.football365.com/news/real-madrid-choose-marcus-rashford-cody-gakpo",
-   "iso": "2027-01-01T09:46:12.000Z",
-   "s": "Real Madrid are looking at Marcus Rashford and Cody Gakpo as their solutions up top in January, with their preference between the Manchester United and Liverpool forwards revealed by an insider…"
+   "url": "https://www.football365.com/news/liverpool-react-virgil-van-dijk-reaches-decision-future",
+   "iso": "2027-01-01T09:50:09.000Z",
+   "s": "🔴🇳🇱 The latest on Virgil van Dijk&#039;s future at Liverpool #LFC"
   }
  ],
  "gossip": [
@@ -108,14 +108,6 @@
    "url": "https://www.football365.com/news/real-madrid-choose-marcus-rashford-cody-gakpo",
    "iso": "2027-01-01T14:33:00.000Z",
    "s": "Real Madrid are looking at Marcus Rashford and Cody Gakpo as their solutions up top in January, with their preference between the Manchester United and Liverpool forwards revealed by an insider…",
-   "tag": "RUMOUR"
-  },
-  {
-   "h": "Liverpool react as Virgil van Dijk reaches decision on future",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-react-virgil-van-dijk-reaches-decision-future",
-   "iso": "2027-01-01T09:50:09.000Z",
-   "s": "🔴🇳🇱 The latest on Virgil van Dijk&#039;s future at Liverpool #LFC",
    "tag": "RUMOUR"
   },
   {
@@ -151,14 +143,6 @@
    "tag": "TRUSTED"
   },
   {
-   "h": "Liverpool star chooses next club ahead of January window despite Iraola future hint",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-chiesa-january-transfer-roma-iraola-future-hint",
-   "iso": "2027-01-01T01:09:23.000Z",
-   "s": "🤔Will Federico Chiesa still leave Liverpool after his goal on Wednesday?",
-   "tag": "RUMOUR"
-  },
-  {
    "h": "Liverpool reach decision on selling Jeremie Frimpong to Borussia Dortmund in January",
    "src": "Football365",
    "url": "https://www.football365.com/news/liverpool-will-not-jeremie-frimpong-to-borussia-dortmund-in-january",
@@ -175,27 +159,43 @@
    "tag": "TRUSTED"
   },
   {
+   "h": "Man Utd told to sign ex-Liverpool star in ‘surprise’ deal as Romano reveals chances of January transfer",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/man-utd-told-sign-ex-liverpool-star-surprise-deal-romano-chances-january-transfer",
+   "iso": "2026-12-31T07:01:00.000Z",
+   "s": "Manchester United have been told to pull off a “surprise” deal to sign ex-Liverpool star Jarell Quansah after an update by Fabrizio Romano. Quansah progressed through Liverpool’s academy, and the Reds…",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "Liverpool: Fabrizio Romano reveals what he’s just heard on Lamine Camara transfer",
+   "src": "TEAMtalk on MSN",
+   "url": "https://www.msn.com/en-za/sports/football/liverpool-fabrizio-romano-reveals-what-he-s-just-heard-on-lamine-camara-transfer/ar-AA2kH2uw",
+   "iso": "2026-12-31T05:24:24.000Z",
+   "s": "Lamine Camara is a hot topic for Liverpool on the eve of the January transfer window opening its doors, and Fabrizio Romano has revealed what he's hearing on the Monaco midfielder…",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "Liverpool: Romano reveals Camara ‘concrete’ update as decision reached amid transfer agreement",
+   "src": "Football365 on MSN",
+   "url": "https://www.msn.com/en-xl/news/other/liverpool-romano-reveals-camara-concrete-update-as-decision-reached-amid-transfer-agreement/ar-AA2kGydJ",
+   "iso": "2026-12-31T04:51:00.000Z",
+   "s": "Fabrizio Romano has confirmed that AS Monaco star Lamine Camara to Liverpool is a \"concrete topic\" heading into the January transfer window.",
+   "tag": "TRUSTED"
+  },
+  {
    "h": "Liverpool come from behind to win at Aston Villa, but Jamie Carragher still concerned about Andoni Iraola's side",
    "src": "Sky Sports",
    "url": "https://www.skysports.com/football/news/13628842/liverpool-come-from-behind-to-win-at-aston-villa-but-jamie-carragher-still-concerned-about-andoni-iraolas-side",
-   "iso": "2026-12-31T21:28:16.000Z",
+   "iso": "2026-12-31T03:43:00.000Z",
    "s": "Liverpool recovered from 2-0 down to win 5-2 at Aston Villa to end hosts 13-game unbeaten run; the Reds were helped by Tyrone Mings red card after a VAR review; despite the victory, Sky Sports Jamie Carragher says he is sill concerned by his former side after a disjointed first half",
    "tag": "TRUSTED"
   },
   {
-   "h": "Fabrizio Romano: Liverpool in direct talks over huge signing",
-   "src": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/soccer/articles/fabrizio-romano-liverpool-direct-talks-165000644.html",
-   "iso": "2026-12-31T16:50:00.000Z",
-   "s": "Liverpool transfer talks step up for Lamine Camara as Monaco discussions continueLiverpool are moving quickly ahead of the January window, with Fabrizio Romano on his YouTube channel reporting that Mo...",
-   "tag": "TRUSTED"
-  },
-  {
-   "h": "Liverpool merciless after Mings red and Arsenal end 2026 on top | Football Weekly Extra – video",
-   "src": "The Guardian",
-   "url": "https://www.theguardian.com/football/video/2026/dec/31/liverpool-merciless-after-mings-red-and-arsenal-end-2026-on-top-football-weekly-extra-video",
-   "iso": "2026-12-31T12:05:00.000Z",
-   "s": "!Image 2: Max Rushden is joined by Barry Glendenning, Lucy Ward and Seb Hutchinson to discuss the last action of 2026",
+   "h": "Match of the Day analysis: How Alisson and Trey Nyoni inspired Liverpool's comeback win over Aston Villa",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cq999pnzr3r7o",
+   "iso": "2026-12-30T23:59:26.000Z",
+   "s": "Match of the Day pundits Joe Hart and Stephen Warnock praise Alisson's \"never give up\" mentality and Trey Nyoni's ability to \"learn on the job\" as the duo inspire Liverpool to come from two goals down to beat Aston Villa 5-2 at Villa Park in the Premier League.",
    "tag": "TRUSTED"
   }
  ],

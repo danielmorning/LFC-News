@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T11:04:46.736Z",
+ "updated": "2027-01-02T11:59:11.467Z",
  "errors": [],
  "news": [
   {
@@ -27,7 +27,7 @@
    "h": "Liverpool F.C news, transfers, fixtures and results",
    "src": "Football365",
    "url": "https://www.football365.com/liverpool",
-   "iso": "2027-01-02T04:06:23.000Z",
+   "iso": "2027-01-02T08:08:44.000Z",
    "s": "Latest Liverpool news, transfer news, fixtures, results and features from Football365."
   },
   {
@@ -52,6 +52,13 @@
    "s": "Go behind the scenes at Villa Park and watch unseen footage from Liverpool's 5-2 win against Unai Emery's Aston Villa. The Reds trailed by two goals inside half an hour with an opener from Pau Torres followed by a John McGinn penalty. Tyrone Mings was sent off in the 40th minute, though, and Trey Nyoni reduced the deficit in added time at the end of the first half. Alexis Mac Allister levelled the contest after..."
   },
   {
+   "h": "Real Madrid choose between Marcus Rashford and Liverpool forward in shock transfer call",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/real-madrid-choose-marcus-rashford-cody-gakpo",
+   "iso": "2027-01-01T22:36:10.000Z",
+   "s": "Real Madrid are looking at Marcus Rashford and Cody Gakpo as their solutions up top in January, with their preference between the Manchester United and Liverpool forwards revealed by an insider…"
+  },
+  {
    "h": "In full | Virgil van Dijk's Liverpool v Coventry City programme notes",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/in-full-virgil-van-dijk-liverpool-v-coventry-city-programme-notes",
@@ -64,13 +71,6 @@
    "url": "https://www.liverpoolfc.com/news/liverpool-hopes-of-lamine-camara-deal-revealed-as-monaco-confirm-transfer-latest",
    "iso": "2027-01-01T14:55:06.000Z",
    "s": "Liverpool’s chances of signing Lamine Camara have been hit, with Monaco revealing their stance on the midfielder leaving during the January transfer window."
-  },
-  {
-   "h": "Real Madrid choose between Marcus Rashford and Liverpool forward in shock transfer call",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/real-madrid-choose-marcus-rashford-cody-gakpo",
-   "iso": "2027-01-01T14:33:00.000Z",
-   "s": "Real Madrid are looking at Marcus Rashford and Cody Gakpo as their solutions up top in January, with their preference between the Manchester United and Liverpool forwards revealed by an insider…"
   },
   {
    "h": "LFC injury update: News on Barcola, Gakpo, Munoz, Van Dijk and more",
@@ -103,6 +103,14 @@
  ],
  "gossip": [
   {
+   "h": "“My will is to stay”: Alisson Becker’s Liverpool contract talks making progress, reports Fabrizio Romano",
+   "src": "Sports Tiger",
+   "url": "https://www.sportstiger.com/football/my-will-is-to-stay-alisson-beckers-liverpool-contract-talks-making-progress-reports-fabrizio-romano/",
+   "iso": "2027-01-02T11:20:38.000Z",
+   "s": "Alisson Becker could soon end the doubts about his future at Liverpool. Transfer reporter Fabrizio Romano says the club are...",
+   "tag": "TRUSTED"
+  },
+  {
    "h": "Romano predicts Liverpool 'here we go' soon; bid launched for second deal as midfielder wants move",
    "src": "Football365",
    "url": "https://www.football365.com/news/romano-predicts-liverpool-here-we-go-soon-bid-launched-second-deal-midfielder-wants-move",
@@ -111,19 +119,19 @@
    "tag": "TRUSTED"
   },
   {
-   "h": "Real Madrid choose between Marcus Rashford and Liverpool forward in shock transfer call",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/real-madrid-choose-marcus-rashford-cody-gakpo",
-   "iso": "2027-01-02T09:37:35.000Z",
-   "s": "Real Madrid are looking at Marcus Rashford and Cody Gakpo as their solutions up top in January, with their preference between the Manchester United and Liverpool forwards revealed by an insider…",
-   "tag": "RUMOUR"
-  },
-  {
    "h": "Fabrizio Romano provides big update on Harvey Elliott’s Liverpool future",
    "src": "Read Liverpool",
    "url": "https://readliverpoolfc.com/transfers/fabrizio-romano-provides-big-update-on-harvey-elliotts-liverpool-future/",
    "iso": "2027-01-02T06:57:48.000Z",
    "s": "Fabrizio Romano has confirmed that Hull City are looking to sign Harvey Elliott, who will return to Liverpool from Valencia in January.",
+   "tag": "TRUSTED"
+  },
+  {
+   "h": "Fabrizio Romano shares superb Liverpool update",
+   "src": "Empire of the Kop",
+   "url": "https://www.empireofthekop.com/2027/01/02/fabrizio-romano-shares-superb-liverpool-update/",
+   "iso": "2027-01-02T03:09:00.000Z",
+   "s": "Alisson Becker&#8217;s contract talks with Liverpool are understood to be progressing smoothly, reports Fabrizio Romano. The beloved shotstopper&#8217;s current terms are set to expire this coming …",
    "tag": "TRUSTED"
   },
   {
@@ -137,18 +145,18 @@
   {
    "h": "Liverpool focusing their efforts on completely different things as Fabrizio Romano names two transfer targets",
    "src": "Lente Desportiva on MSN",
-   "url": "https://www.msn.com/en-gb/sport/football/liverpool-focusing-their-efforts-on-completely-different-things-as-fabrizio-romano-names-two-transfer-targets/ar-AA2kNQmY",
+   "url": "https://www.msn.com/en-sg/news/other/liverpool-focusing-their-efforts-on-completely-different-things-as-fabrizio-romano-names-two-transfer-targets/ar-AA2kNtj2",
    "iso": "2027-01-02T02:00:00.000Z",
    "s": "Two senior transfer reporters say Liverpool have no serious intention of signing the 27-year-old, who is entering the final months of his Newcastle contract, with Anfield’s January efforts said to lie…",
    "tag": "TRUSTED"
   },
   {
-   "h": "Fabrizio Romano shares superb Liverpool update",
-   "src": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/soccer/articles/fabrizio-romano-shares-superb-liverpool-094900049.html",
-   "iso": "2027-01-02T01:50:00.000Z",
-   "s": "Alisson Becker’s contract talks with Liverpool are understood to be progressing smoothly, reports Fabrizio Romano.The beloved shotstopper’s current terms are set to expire this coming summer.Howev...",
-   "tag": "TRUSTED"
+   "h": "Real Madrid choose between Marcus Rashford and Liverpool forward in shock transfer call",
+   "src": "Football365",
+   "url": "https://www.football365.com/news/real-madrid-choose-marcus-rashford-cody-gakpo",
+   "iso": "2027-01-01T14:33:00.000Z",
+   "s": "Real Madrid are looking at Marcus Rashford and Cody Gakpo as their solutions up top in January, with their preference between the Manchester United and Liverpool forwards revealed by an insider…",
+   "tag": "RUMOUR"
   },
   {
    "h": "Liverpool react as Virgil van Dijk reaches decision on future",
@@ -156,14 +164,6 @@
    "url": "https://www.football365.com/news/liverpool-react-virgil-van-dijk-reaches-decision-future",
    "iso": "2027-01-01T09:50:09.000Z",
    "s": "🔴🇳🇱 The latest on Virgil van Dijk&#039;s future at Liverpool #LFC",
-   "tag": "RUMOUR"
-  },
-  {
-   "h": "Liverpool reach decision on selling Jeremie Frimpong to Borussia Dortmund in January",
-   "src": "Football365",
-   "url": "https://www.football365.com/news/liverpool-will-not-jeremie-frimpong-to-borussia-dortmund-in-january",
-   "iso": "2027-01-01T08:18:09.000Z",
-   "s": "Reliable transfer journalist Ben Jacobs has now revealed that Liverpool have no plans to sell Frimpong in the January transfer window. READ MORE: Haaland, Rice and Fernandes among every Premier League…",
    "tag": "RUMOUR"
   },
   {
@@ -201,12 +201,6 @@
  ],
  "inj": [
   {
-   "h": "Team news: Liverpool update on SEVEN players",
-   "src": "Premier League",
-   "url": "https://www.premierleague.com/en/news/4815149/team-news-liverpool-update-on-seven-players",
-   "iso": "2027-01-01T14:19:11.000Z"
-  },
-  {
    "h": "LFC injury update: News on Barcola, Gakpo, Munoz, Van Dijk and more",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/lfc-injury-update-barcola-gakpo-munoz-van-dijk-more",
@@ -219,12 +213,6 @@
    "url": "https://www.premierleague.com/en/news/4811081/aston-villa-v-liverpool-team-news-form-guide-past-meetings",
    "iso": "2026-12-31T07:27:46.000Z",
    "s": "Everything you need to know ahead of tonight's encounter at Villa Park"
-  },
-  {
-   "h": "Highlights: Aston Villa 2-5 Liverpool | Five-star Reds comeback against 10-men Villa!",
-   "src": "Premier League",
-   "url": "https://www.premierleague.com/en/news/4814379/highlights-aston-villa-2-5-liverpool-five-star-reds-comeback-against-10-men-villa",
-   "iso": "2026-12-31T02:02:54.000Z"
   }
  ],
  "fix": [
